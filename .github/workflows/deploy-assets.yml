@@ -1,0 +1,119 @@
+name: Build Manifest and Deploy Assets
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate manifest and stage files
+        run: |
+          node -e '
+            const fs = require("fs");
+            const path = require("path");
+
+            const fullRepo = process.env.GITHUB_REPOSITORY || "";
+            const [owner = "", repo = ""] = fullRepo.split("/");
+            const ownerLower = owner.toLowerCase();
+            const baseUrl =
+              repo.toLowerCase() === `${ownerLower}.github.io`
+                ? `https://${ownerLower}.github.io/`
+                : `https://${ownerLower}.github.io/${repo}/`;
+
+            const siteDir = "_site";
+            fs.rmSync(siteDir, { recursive: true, force: true });
+            fs.mkdirSync(siteDir, { recursive: true });
+            fs.writeFileSync(path.join(siteDir, ".nojekyll"), "");
+
+            const EFFECT_EXTS = new Set([".webm", ".webp", ".png", ".gif", ".jpg", ".jpeg"]);
+            const SOUND_EXTS = new Set([".mp3", ".wav", ".ogg", ".m4a"]);
+
+            function walkFiles(dir) {
+              const results = [];
+              if (!fs.existsSync(dir)) return results;
+              for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+                const full = path.join(dir, entry.name);
+                if (entry.isDirectory()) {
+                  results.push(...walkFiles(full));
+                } else if (entry.isFile()) {
+                  results.push(full);
+                }
+              }
+              return results;
+            }
+
+            const assets = [];
+            if (fs.existsSync("effects")) {
+              fs.cpSync("effects", path.join(siteDir, "effects"), { recursive: true });
+              for (const filePath of walkFiles("effects")) {
+                const ext = path.extname(filePath).toLowerCase();
+                if (!EFFECT_EXTS.has(ext)) continue;
+                const posixPath = filePath.split(path.sep).join("/");
+                const relFromEffects = path.relative("effects", filePath).split(path.sep);
+                const category = relFromEffects.length > 1 ? relFromEffects[0] : "外部特效";
+                const rawName = path.basename(filePath, ext).replace(/[_-]+/g, " ").trim();
+                assets.push({
+                  name: rawName || path.basename(filePath, ext),
+                  url: posixPath,
+                  category
+                });
+              }
+            }
+
+            const sounds = [];
+            if (fs.existsSync("sounds")) {
+              fs.cpSync("sounds", path.join(siteDir, "sounds"), { recursive: true });
+              for (const filePath of walkFiles("sounds")) {
+                const ext = path.extname(filePath).toLowerCase();
+                if (!SOUND_EXTS.has(ext)) continue;
+                const posixPath = filePath.split(path.sep).join("/");
+                const rawName = path.basename(filePath, ext).replace(/[_-]+/g, " ").trim();
+                sounds.push({
+                  name: rawName || path.basename(filePath, ext),
+                  url: posixPath
+                });
+              }
+            }
+
+            const manifest = {
+              baseUrl,
+              generatedAt: new Date().toISOString(),
+              assets,
+              sounds
+            };
+            fs.writeFileSync(
+              path.join(siteDir, "manifest.json"),
+              JSON.stringify(manifest, null, 2)
+            );
+            console.log(`Generated manifest: ${assets.length} assets, ${sounds.length} sounds.`);
+          '
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
