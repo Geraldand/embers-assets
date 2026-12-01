@@ -1,0 +1,35 @@
+{
+  "baseUrl": "https://geraldand.github.io/embers-assets/",
+  "assets": [
+    {
+      "name": "火焰星爆",
+      "url": "effects/fire_nova.webm",
+      "category": "火焰",
+      "effectType": "CIRCLE",
+      "duration": 1800,
+      "width": 400,
+      "height": 400,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "paddingRatio": 0.85
+    },
+    {
+      "name": "冰霜飛彈",
+      "url": "effects/ice_bolt.webm",
+      "category": "寒冰",
+      "effectType": "TARGET",
+      "duration": 1200,
+      "width": 1200,
+      "height": 400,
+      "anchorX": 0.12,
+      "anchorY": 0.5,
+      "paddingRatio": 0.76
+    }
+  ],
+  "sounds": [
+    {
+      "name": "火焰爆裂音效",
+      "url": "sounds/fire_boom.mp3"
+    }
+  ]
+}
