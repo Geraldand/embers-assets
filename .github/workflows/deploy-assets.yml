@@ -53,7 +53,30 @@ jobs:
           fs.writeFileSync(path.join(siteDir, ".nojekyll"), "");
 
           const EFFECT_EXTS = new Set([".webm", ".webp", ".png", ".gif", ".jpg", ".jpeg"]);
-          const SOUND_EXTS = new Set([".mp3", ".wav", ".ogg", ".m4a"]);
+          const SOUND_EXTS = new Set([".mp3", ".wav", ".ogg", ".oga", ".opus", ".m4a", ".flac"]);
+
+          let catalog = { assets: {}, sounds: {} };
+          if (fs.existsSync("catalog.json")) {
+            try {
+              const parsed = JSON.parse(fs.readFileSync("catalog.json", "utf8"));
+              catalog = {
+                assets: parsed && typeof parsed.assets === "object" ? parsed.assets : {},
+                sounds: parsed && typeof parsed.sounds === "object" ? parsed.sounds : {}
+              };
+            } catch (err) {
+              console.warn("Failed to parse catalog.json, falling back to filenames:", err.message);
+            }
+          }
+
+          function formatFallbackName(baseName) {
+            return (
+              baseName
+                .replace(/[_-]?\d+x\d+$/i, "")
+                .replace(/[_-]?(Regular|Normal|OneShot|Complete)\b/gi, "")
+                .replace(/[_-]+/g, " ")
+                .trim() || baseName
+            );
+          }
 
           const RECOLOR_PRESETS = [
             { tag: "fire", label: "烈焰", hex: "#f97316", hue: 15, sat: 1.35 },
@@ -134,14 +157,17 @@ jobs:
               const topFolder = relParts.length > 1 ? relParts[0] : "";
               const isRecolorFolder =
                 topFolder.toLowerCase() === "recolor" || topFolder === "多色";
-              const category =
+              const folderCategory =
                 isRecolorFolder && relParts.length > 2
                   ? relParts[1]
                   : relParts.length > 1
                   ? relParts[0]
                   : "外部特效";
+              const catEntry = catalog.assets[posixPath];
+              const category = (catEntry && catEntry.category) || folderCategory;
               const baseName = path.basename(filePath, ext);
-              const displayName = baseName.replace(/[_-]+/g, " ").trim() || baseName;
+              const displayName = (catEntry && catEntry.name) || formatFallbackName(baseName);
+              const tags = catEntry && catEntry.tags ? catEntry.tags : undefined;
 
               if (isRecolorFolder && ext === ".webm") {
                 const colorGroup = `ext:${posixPath}`;
@@ -149,6 +175,7 @@ jobs:
                   name: displayName,
                   url: posixPath,
                   category,
+                  ...(tags ? { tags } : {}),
                   colorGroup,
                   colorTag: "original",
                   colorLabel: "原色",
@@ -168,6 +195,7 @@ jobs:
                       name: `${displayName}・${preset.label}`,
                       url: variantRel,
                       category,
+                      ...(tags ? { tags } : {}),
                       colorGroup,
                       colorTag: preset.tag,
                       colorLabel: preset.label,
@@ -181,7 +209,8 @@ jobs:
                 assets.push({
                   name: displayName,
                   url: posixPath,
-                  category
+                  category,
+                  ...(tags ? { tags } : {})
                 });
               }
             }
@@ -194,10 +223,18 @@ jobs:
               const ext = path.extname(filePath).toLowerCase();
               if (!SOUND_EXTS.has(ext)) continue;
               const posixPath = filePath.split(path.sep).join("/");
-              const rawName = path.basename(filePath, ext).replace(/[_-]+/g, " ").trim();
+              const relParts = path.relative("sounds", filePath).split(path.sep);
+              const folderCategory = relParts.length > 1 ? relParts[0] : "未分類";
+              const catEntry = catalog.sounds[posixPath];
+              const baseName = path.basename(filePath, ext);
+              const displayName = (catEntry && catEntry.name) || formatFallbackName(baseName);
+              const category = (catEntry && catEntry.category) || folderCategory;
+              const tags = catEntry && catEntry.tags ? catEntry.tags : undefined;
               sounds.push({
-                name: rawName || path.basename(filePath, ext),
-                url: posixPath
+                name: displayName,
+                url: posixPath,
+                category,
+                ...(tags ? { tags } : {})
               });
             }
           }

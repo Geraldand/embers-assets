@@ -1,0 +1,5742 @@
+{
+  "version": 1,
+  "assets": {
+    "effects/Casting_Arcane_01_Center_Loop_Blue.webm": {
+      "name": "奧術施法・身周循環",
+      "category": "施放",
+      "tags": "casting arcane center loop blue cast 施法 奧術"
+    },
+    "effects/Casting_Nature_01_Side_OneShot_Green.webm": {
+      "name": "自然施法・側向單次 (原檔)",
+      "category": "施放",
+      "tags": "casting nature side one shot green cast 施法 自然"
+    },
+    "effects/命中/Air_01_White.webm": {
+      "name": "氣流爆散・白",
+      "category": "命中",
+      "tags": "air white air wind 氣流"
+    },
+    "effects/命中/Casting_Air_01_Center_OneShot_White.webm": {
+      "name": "氣流施法・身周單次",
+      "category": "施放",
+      "tags": "casting air center one shot white cast 施法 氣流"
+    },
+    "effects/命中/Casting_Air_01_Side_OneShot_White.webm": {
+      "name": "氣流施法・側向單次",
+      "category": "施放",
+      "tags": "casting air side one shot white cast 施法 氣流"
+    },
+    "effects/命中/Casting_Divine_01_Center_Loop_Yellow.webm": {
+      "name": "神聖施法・身周循環",
+      "category": "施放",
+      "tags": "casting divine center loop yellow cast 施法 神聖"
+    },
+    "effects/命中/Casting_Divine_01_Center_OneShot_Yellow.webm": {
+      "name": "神聖施法・身周單次",
+      "category": "施放",
+      "tags": "casting divine center one shot yellow cast 施法 神聖"
+    },
+    "effects/命中/Casting_Nature_01_Center_OneShot_Green.webm": {
+      "name": "自然施法・身周單次",
+      "category": "施放",
+      "tags": "casting nature center one shot green cast 施法 自然"
+    },
+    "effects/命中/Casting_Physical_01_Center_Loop_White.webm": {
+      "name": "鬥氣施法・身周循環",
+      "category": "施放",
+      "tags": "casting physical center loop white cast 施法 鬥氣"
+    },
+    "effects/命中/Casting_Physical_01_Center_OneShot_White.webm": {
+      "name": "鬥氣施法・身周單次",
+      "category": "施放",
+      "tags": "casting physical center one shot white cast 施法 鬥氣"
+    },
+    "effects/命中/Claws_01_Regular_Red_400x400.webm": {
+      "name": "利爪抓痕・紅",
+      "category": "近戰",
+      "tags": "claws red claws beast 爪擊"
+    },
+    "effects/命中/Crashing_Weapon_Sword_01_Yellow.webm": {
+      "name": "重劍砸地・金",
+      "category": "近戰",
+      "tags": "crashing weapon sword yellow sword crash 重劍 斬"
+    },
+    "effects/命中/CureWounds_01_Blue_400x400.webm": {
+      "name": "治療傷口・藍光",
+      "category": "光環與增益",
+      "tags": "cure wounds blue cure wounds heal 治療"
+    },
+    "effects/命中/Cut_01.webm": {
+      "name": "俐落一刀斬",
+      "category": "近戰",
+      "tags": "cut cut slash 斬擊"
+    },
+    "effects/命中/Damage_Acid_01_Green.webm": {
+      "name": "酸液傷害濺射",
+      "category": "命中",
+      "tags": "damage acid green damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Bludgeoning_01_Yellow.webm": {
+      "name": "鈍擊重創火花",
+      "category": "命中",
+      "tags": "damage bludgeoning yellow damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Cold_01_Blue.webm": {
+      "name": "寒冰傷害凍結",
+      "category": "命中",
+      "tags": "damage cold blue damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Critical_01_Red.webm": {
+      "name": "重擊暴擊紅閃",
+      "category": "命中",
+      "tags": "damage critical red damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Electricity_01_Purple.webm": {
+      "name": "雷電傷害電弧",
+      "category": "命中",
+      "tags": "damage electricity purple damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Fire_01_Orange.webm": {
+      "name": "火焰傷害爆燃",
+      "category": "命中",
+      "tags": "damage fire orange damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Force_01_White.webm": {
+      "name": "力場傷害衝擊",
+      "category": "命中",
+      "tags": "damage force white damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Necrotic_01_Teal.webm": {
+      "name": "死靈傷害侵蝕",
+      "category": "命中",
+      "tags": "damage necrotic teal damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Piercing_01_Yellow.webm": {
+      "name": "穿刺傷害貫穿",
+      "category": "命中",
+      "tags": "damage piercing yellow damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Poison_01_Green.webm": {
+      "name": "毒素傷害毒霧",
+      "category": "命中",
+      "tags": "damage poison green damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Psychic_01_Pink.webm": {
+      "name": "心靈傷害波紋",
+      "category": "命中",
+      "tags": "damage psychic pink damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Radiant_01_Yellow.webm": {
+      "name": "光耀傷害金閃",
+      "category": "命中",
+      "tags": "damage radiant yellow damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Slashing_01_Yellow.webm": {
+      "name": "揮砍傷害血花",
+      "category": "命中",
+      "tags": "damage slashing yellow damage hit 傷害 命中"
+    },
+    "effects/命中/Damage_Thunder_01_Lightpurple.webm": {
+      "name": "雷鳴傷害震波",
+      "category": "命中",
+      "tags": "damage thunder lightpurple damage hit 傷害 命中"
+    },
+    "effects/命中/DivineSmiteReversed_01_Regular_BlueYellow_Caster_400x400.webm": {
+      "name": "至聖斬・施法爆發",
+      "category": "施放",
+      "tags": "divine smite reversed blue yellow caster divine smite paladin 至聖斬"
+    },
+    "effects/命中/DropShadow_01_Dark_Black_400x400.webm": {
+      "name": "暗影吞噬・黑影",
+      "category": "狀態與表情",
+      "tags": "drop shadow dark black shadow dark 暗影"
+    },
+    "effects/命中/Energy_Pulse_02_Yellow_Fast.webm": {
+      "name": "能量脈衝・快",
+      "category": "施放",
+      "tags": "energy pulse yellow fast pulse 能量 脈衝"
+    },
+    "effects/命中/Energy_Pulse_04_Yellow.webm": {
+      "name": "能量脈衝・擴散",
+      "category": "施放",
+      "tags": "energy pulse yellow pulse 能量 脈衝"
+    },
+    "effects/命中/Explosion_01_Orange_400x400.webm": {
+      "name": "烈焰爆炸・橘 01",
+      "category": "命中",
+      "tags": "explosion orange explosion fire 爆炸 火焰"
+    },
+    "effects/命中/Explosion_02_Blue_400x400.webm": {
+      "name": "烈焰爆炸・藍 02",
+      "category": "命中",
+      "tags": "explosion blue explosion fire 爆炸 火焰"
+    },
+    "effects/命中/Explosion_03_Regular_BlueYellow_400x400.webm": {
+      "name": "烈焰爆炸・藍金 03",
+      "category": "命中",
+      "tags": "explosion blue yellow explosion fire 爆炸 火焰"
+    },
+    "effects/命中/Explosion_04_Regular_Blue_400x400.webm": {
+      "name": "烈焰爆炸・藍 04",
+      "category": "命中",
+      "tags": "explosion blue explosion fire 爆炸 火焰"
+    },
+    "effects/命中/Explosion_05_Regular_Orange_400x400.webm": {
+      "name": "烈焰爆炸・橘 05",
+      "category": "命中",
+      "tags": "explosion 05 orange explosion fire 爆炸 火焰"
+    },
+    "effects/命中/FrostImpact_01_Regular_White_600x600.webm": {
+      "name": "寒冰重擊碎霜",
+      "category": "命中",
+      "tags": "frost impact white frost cold ice 寒冰 命中"
+    },
+    "effects/命中/GroundCrackFrostImpact_01_Regular_White_600x600.webm": {
+      "name": "冰霜裂地重擊",
+      "category": "命中",
+      "tags": "ground crack frost impact white ground crack frost 裂地 寒冰"
+    },
+    "effects/命中/GroundCrackImpact_01_Regular_Orange_600x600.webm": {
+      "name": "烈焰裂地重擊 01",
+      "category": "命中",
+      "tags": "ground crack impact orange ground crack 裂地 重擊"
+    },
+    "effects/命中/GroundCrackImpact_02_Regular_Orange_600x600.webm": {
+      "name": "烈焰裂地重擊 02",
+      "category": "命中",
+      "tags": "ground crack impact orange ground crack 裂地 重擊"
+    },
+    "effects/命中/GroundCrackImpact_03_Regular_Orange_600x600.webm": {
+      "name": "烈焰裂地重擊 03",
+      "category": "命中",
+      "tags": "ground crack impact orange ground crack 裂地 重擊"
+    },
+    "effects/命中/IceSpikesRadialBurst_01_Regular_White_1000x1000.webm": {
+      "name": "環狀冰刺爆發",
+      "category": "命中",
+      "tags": "ice spikes radial burst white ice spikes burst 冰刺 爆發"
+    },
+    "effects/命中/Impact013_001_OrangeYellow_400x400.webm": {
+      "name": "重擊爆閃 13-1",
+      "category": "命中",
+      "tags": "impact013 orange yellow impact hit 命中 重擊"
+    },
+    "effects/命中/Impact013_002_OrangeYellow_400x400.webm": {
+      "name": "重擊爆閃 13-2",
+      "category": "命中",
+      "tags": "impact013 orange yellow impact hit 命中 重擊"
+    },
+    "effects/命中/Impact013_003_OrangeYellow_400x400.webm": {
+      "name": "重擊爆閃 13-3",
+      "category": "命中",
+      "tags": "impact013 orange yellow impact hit 命中 重擊"
+    },
+    "effects/命中/Impact014_001_OrangeYellow_400x400.webm": {
+      "name": "重擊爆閃 14-1",
+      "category": "命中",
+      "tags": "impact014 orange yellow impact hit 命中 重擊"
+    },
+    "effects/命中/Impact014_002_OrangeYellow_400x400.webm": {
+      "name": "重擊爆閃 14-2",
+      "category": "命中",
+      "tags": "impact014 orange yellow impact hit 命中 重擊"
+    },
+    "effects/命中/Impact014_003_OrangeYellow_400x400.webm": {
+      "name": "重擊爆閃 14-3",
+      "category": "命中",
+      "tags": "impact014 orange yellow impact hit 命中 重擊"
+    },
+    "effects/命中/Impact014_004_OrangeYellow_400x400.webm": {
+      "name": "重擊爆閃 14-4",
+      "category": "命中",
+      "tags": "impact014 orange yellow impact hit 命中 重擊"
+    },
+    "effects/命中/ImpactFire01_01_Regular_Orange_600x600.webm": {
+      "name": "烈焰命中爆火",
+      "category": "命中",
+      "tags": "impact fire01 orange impact fire 火焰 命中"
+    },
+    "effects/命中/ImpactIceShard01_01_Regular_Blue_400x400.webm": {
+      "name": "冰晶命中碎裂",
+      "category": "命中",
+      "tags": "impact ice shard01 blue impact ice 冰晶 命中"
+    },
+    "effects/命中/ImpactWater02_01_Regular_Blue_600x600.webm": {
+      "name": "水花命中飛濺",
+      "category": "命中",
+      "tags": "impact water02 blue impact water 水花 命中"
+    },
+    "effects/命中/Impact_01_Regular_Blue_400x400.webm": {
+      "name": "打擊火花 01・藍",
+      "category": "命中",
+      "tags": "impact blue impact hit 命中 火花"
+    },
+    "effects/命中/Impact_02_Regular_Blue_400x400.webm": {
+      "name": "打擊火花 02・藍",
+      "category": "命中",
+      "tags": "impact blue impact hit 命中 火花"
+    },
+    "effects/命中/Impact_03_Regular_Blue_400x400.webm": {
+      "name": "打擊火花 03・藍",
+      "category": "命中",
+      "tags": "impact blue impact hit 命中 火花"
+    },
+    "effects/命中/Impact_04_Regular_Blue_400x400.webm": {
+      "name": "打擊火花 04・藍",
+      "category": "命中",
+      "tags": "impact blue impact hit 命中 火花"
+    },
+    "effects/命中/Impact_05_Regular_Orange_400x400.webm": {
+      "name": "打擊火花 05・橘",
+      "category": "命中",
+      "tags": "impact 05 orange impact hit 命中 火花"
+    },
+    "effects/命中/Impact_06_Regular_Yellow_400x400.webm": {
+      "name": "打擊火花 06・金",
+      "category": "命中",
+      "tags": "impact 06 yellow impact hit 命中 火花"
+    },
+    "effects/命中/Impact_07_Regular_Orange_400x400.webm": {
+      "name": "打擊火花 07・橘",
+      "category": "命中",
+      "tags": "impact 07 orange impact hit 命中 火花"
+    },
+    "effects/命中/Impact_07_Regular_Yellow_400x400.webm": {
+      "name": "打擊火花 07・金",
+      "category": "命中",
+      "tags": "impact 07 yellow impact hit 命中 火花"
+    },
+    "effects/命中/Impact_08_Regular_Orange_400x400.webm": {
+      "name": "打擊火花 08・橘",
+      "category": "命中",
+      "tags": "impact 08 orange impact hit 命中 火花"
+    },
+    "effects/命中/Impact_09_Regular_Orange_400x400.webm": {
+      "name": "打擊火花 09・橘",
+      "category": "命中",
+      "tags": "impact 09 orange impact hit 命中 火花"
+    },
+    "effects/命中/Impact_10_Regular_Orange_400x400.webm": {
+      "name": "打擊火花 10・橘",
+      "category": "命中",
+      "tags": "impact 10 orange impact hit 命中 火花"
+    },
+    "effects/命中/Impact_11_Regular_Blue_400x400.webm": {
+      "name": "打擊火花 11・藍",
+      "category": "命中",
+      "tags": "impact 11 blue impact hit 命中 火花"
+    },
+    "effects/命中/Impact_12_Regular_Blue_400x400.webm": {
+      "name": "打擊火花 12・藍",
+      "category": "命中",
+      "tags": "impact 12 blue impact hit 命中 火花"
+    },
+    "effects/命中/LightningStrike01_01_Regular_Blue_800x800.webm": {
+      "name": "天降雷擊・藍",
+      "category": "命中",
+      "tags": "lightning strike01 blue lightning strike 雷擊 閃電"
+    },
+    "effects/命中/LiquidSplash02_01_Regular_Red_500x500.webm": {
+      "name": "鮮血飛濺・紅",
+      "category": "命中",
+      "tags": "liquid splash02 red blood liquid splash 鮮血 濺血"
+    },
+    "effects/命中/MistyStep_02_Regular_Blue_400x400.webm": {
+      "name": "迷蹤步・藍霧",
+      "category": "施放",
+      "tags": "misty step blue misty step teleport 迷蹤步 傳送"
+    },
+    "effects/命中/OutPulse_01_Regular_BlueWhite_Burst_600x600.webm": {
+      "name": "能量外擴震波 01",
+      "category": "命中",
+      "tags": "out pulse blue white burst pulse shockwave 震波"
+    },
+    "effects/命中/OutPulse_02_Regular_BlueWhite_Burst_600x600.webm": {
+      "name": "能量外擴震波 02",
+      "category": "命中",
+      "tags": "out pulse blue white burst pulse shockwave 震波"
+    },
+    "effects/命中/PartSideImpactFastIceShard01_01_Regular_Blue_600x600.webm": {
+      "name": "側向飛濺冰屑",
+      "category": "命中",
+      "tags": "part side impact fast ice shard01 blue ice shard 側向 冰"
+    },
+    "effects/命中/PartSideImpactShockwave01_01_Regular_Blue_600x600.webm": {
+      "name": "側向衝擊氣波",
+      "category": "命中",
+      "tags": "part side impact shockwave01 blue shockwave 側向 衝擊波"
+    },
+    "effects/命中/PartSideImpactSlowSnowflake01_01_Regular_Blue_600x600.webm": {
+      "name": "側向飄散雪花",
+      "category": "命中",
+      "tags": "part side impact slow snowflake01 blue snow frost 側向 雪花"
+    },
+    "effects/命中/PartSideImpactSmoke01_01_Regular_Blue_600x600.webm": {
+      "name": "側向衝擊煙霧 01",
+      "category": "命中",
+      "tags": "part side impact smoke01 blue smoke impact 側向 煙霧"
+    },
+    "effects/命中/PartSideImpactSmoke02_01_Regular_Blue_600x600.webm": {
+      "name": "側向衝擊煙霧 02",
+      "category": "命中",
+      "tags": "part side impact smoke02 blue smoke impact 側向 煙霧"
+    },
+    "effects/命中/PartSideImpactSmoke03_01_Regular_Blue_600x600.webm": {
+      "name": "側向衝擊煙霧 03",
+      "category": "命中",
+      "tags": "part side impact smoke03 blue smoke impact 側向 煙霧"
+    },
+    "effects/命中/Particle_05_Orange.webm": {
+      "name": "火星飛散 01",
+      "category": "命中",
+      "tags": "particle 05 orange spark particle 火星 火花"
+    },
+    "effects/命中/Particle_06_Orange.webm": {
+      "name": "火星飛散 02",
+      "category": "命中",
+      "tags": "particle 06 orange spark particle 火星 火花"
+    },
+    "effects/命中/Poison_01_Green.webm": {
+      "name": "劇毒潑濺・綠",
+      "category": "命中",
+      "tags": "poison green poison acid 毒"
+    },
+    "effects/命中/Poison_Circle_01_Green.webm": {
+      "name": "毒霧擴散圈・綠",
+      "category": "命中",
+      "tags": "poison circle green poison circle 毒霧"
+    },
+    "effects/命中/Roar_01.webm": {
+      "name": "咆哮衝擊波",
+      "category": "地形與環境",
+      "tags": "roar roar shout 咆哮"
+    },
+    "effects/命中/SacredFlameTarget_01_Regular_Yellow_400x400.webm": {
+      "name": "聖火術・降臨命中",
+      "category": "命中",
+      "tags": "sacred flame target yellow sacred flame radiant 聖火"
+    },
+    "effects/命中/Shatter_01_Blue_400x400.webm": {
+      "name": "粉碎音波爆裂・藍",
+      "category": "命中",
+      "tags": "shatter blue shatter thunder 粉碎"
+    },
+    "effects/命中/ShrapnelBomb01_01_Regular_Black_800x800.webm": {
+      "name": "破片炸彈爆裂",
+      "category": "命中",
+      "tags": "shrapnel bomb01 black bomb shrapnel 炸彈 破片"
+    },
+    "effects/命中/SideExplosion01_01_Regular_Orange_600x600.webm": {
+      "name": "側向爆裂 01・橘",
+      "category": "命中",
+      "tags": "side explosion01 orange side explosion 側向 爆炸"
+    },
+    "effects/命中/SideExplosion01_02_Regular_Orange_600x600.webm": {
+      "name": "側向爆裂 02・橘",
+      "category": "命中",
+      "tags": "side explosion01 orange side explosion 側向 爆炸"
+    },
+    "effects/命中/SideExplosion01_03_Regular_Orange_600x600.webm": {
+      "name": "側向爆裂 03・橘",
+      "category": "命中",
+      "tags": "side explosion01 orange side explosion 側向 爆炸"
+    },
+    "effects/命中/SideFractureFlask01_01_800x400.webm": {
+      "name": "藥水瓶側向碎裂 01",
+      "category": "命中",
+      "tags": "side fracture flask01 flask bottle potion 藥水瓶 碎裂"
+    },
+    "effects/命中/SideFractureFlask01_02_400x400.webm": {
+      "name": "藥水瓶側向碎裂 02",
+      "category": "命中",
+      "tags": "side fracture flask01 flask bottle potion 藥水瓶 碎裂"
+    },
+    "effects/命中/SideImpactIceShard01_01_Regular_Blue_600x600.webm": {
+      "name": "側向冰晶碎擊",
+      "category": "命中",
+      "tags": "side impact ice shard01 blue ice shard 側向 冰"
+    },
+    "effects/命中/Smoke_01_White.webm": {
+      "name": "消散白煙 01",
+      "category": "地形與環境",
+      "tags": "smoke white smoke 煙霧"
+    },
+    "effects/命中/Smoke_06_White.webm": {
+      "name": "濃霧爆散 03",
+      "category": "地形與環境",
+      "tags": "smoke 06 white smoke 煙霧"
+    },
+    "effects/命中/Smoke_07_White.webm": {
+      "name": "煙塵擴散 04",
+      "category": "地形與環境",
+      "tags": "smoke 07 white smoke 煙霧"
+    },
+    "effects/命中/SwirlingSparkles_01_Regular_Blue_400x400.webm": {
+      "name": "旋繞星輝・藍",
+      "category": "光環與增益",
+      "tags": "swirling sparkles blue sparkles 閃耀 星光"
+    },
+    "effects/命中/Symbol_Evil_Face_01_Purple.webm": {
+      "name": "詛咒・邪惡鬼臉",
+      "category": "狀態與表情",
+      "tags": "symbol evil face purple curse evil 詛咒 恐懼"
+    },
+    "effects/命中/Symbol_Eye_01_Purple.webm": {
+      "name": "偵察・紫色魔眼",
+      "category": "狀態與表情",
+      "tags": "symbol eye purple eye scry 魔眼 偵察"
+    },
+    "effects/命中/Symbol_Skull_Poison_Green.webm": {
+      "name": "劇毒・骷髏毒印",
+      "category": "狀態與表情",
+      "tags": "symbol skull poison green skull poison 毒 骷髏"
+    },
+    "effects/命中/TollTheDeadShockwave_01_Regular_Green_400x400.webm": {
+      "name": "亡者喪鐘・震盪波",
+      "category": "命中",
+      "tags": "toll the dead shockwave green toll dead shockwave 喪鐘"
+    },
+    "effects/命中/TopFractureFlask01_01_400x400.webm": {
+      "name": "藥水瓶俯視碎裂",
+      "category": "命中",
+      "tags": "top fracture flask01 flask bottle potion 藥水瓶 碎裂"
+    },
+    "effects/命中/Twinkling_Star_02_White.webm": {
+      "name": "閃爍星芒・白",
+      "category": "光環與增益",
+      "tags": "twinkling star white star twinkle 星光"
+    },
+    "effects/命中/Velocity_01_White.webm": {
+      "name": "疾速破風衝擊",
+      "category": "命中",
+      "tags": "velocity white velocity wind 速度 衝擊"
+    },
+    "effects/地形/Nature_Vine_Normal_Circle_01_Physical_Green_10ft.webm": {
+      "name": "荊棘藤蔓區・10呎",
+      "category": "地形與環境",
+      "tags": "nature vine circle physical green 10ft vine entangle 藤蔓 地形"
+    },
+    "effects/地形/Nature_Vine_Normal_Circle_01_Physical_Green_20ft.webm": {
+      "name": "荊棘藤蔓區・20呎",
+      "category": "地形與環境",
+      "tags": "nature vine circle physical green 20ft vine entangle 藤蔓 地形"
+    },
+    "effects/效果/Aura_Fire_01_Orange.webm": {
+      "name": "烈焰光環",
+      "category": "光環與增益",
+      "tags": "aura fire orange aura fire 火焰 光環"
+    },
+    "effects/效果/Aura_Token_Ribbon_01_Purple.webm": {
+      "name": "紫絲帶護體光環",
+      "category": "光環與增益",
+      "tags": "aura token ribbon purple aura ribbon 絲帶 光環"
+    },
+    "effects/效果/Aura_Token_Twilight_01_Blue.webm": {
+      "name": "暮光棋子光環",
+      "category": "光環與增益",
+      "tags": "aura token twilight blue aura twilight 暮光 光環"
+    },
+    "effects/效果/Aura_Twilight_01_Blue.webm": {
+      "name": "暮光領域光環",
+      "category": "光環與增益",
+      "tags": "aura twilight blue aura twilight 暮光 領域"
+    },
+    "effects/效果/Aura_Water_01_Blue.webm": {
+      "name": "流水光環",
+      "category": "光環與增益",
+      "tags": "aura water blue aura water 水流 光環"
+    },
+    "effects/效果/Bless_01_Regular_Yellow_Intro_400x400.webm": {
+      "name": "祝福術・登場",
+      "category": "光環與增益",
+      "tags": "bless yellow intro bless 祝福 光環"
+    },
+    "effects/效果/Bless_01_Regular_Yellow_Loop_400x400.webm": {
+      "name": "祝福術・常駐循環",
+      "category": "光環與增益",
+      "tags": "bless yellow loop bless loop 祝福 常駐"
+    },
+    "effects/效果/Buff_Simple_Green.webm": {
+      "name": "翠綠增益光圈",
+      "category": "光環與增益",
+      "tags": "buff simple green buff heal 增益 回氣"
+    },
+    "effects/效果/Emote_Angry.webm": {
+      "name": "表情・生氣",
+      "category": "狀態與表情",
+      "tags": "emote angry emote 表情 angry 憤怒"
+    },
+    "effects/效果/Emote_Blush_Red.webm": {
+      "name": "表情・臉紅",
+      "category": "狀態與表情",
+      "tags": "emote blush red emote 表情 blush 害羞"
+    },
+    "effects/效果/Emote_DrunkBubbles.webm": {
+      "name": "表情・微醺泡泡",
+      "category": "狀態與表情",
+      "tags": "emote drunk bubbles emote 表情 drunk 醉酒"
+    },
+    "effects/效果/Emote_Laugh_Yellow.webm": {
+      "name": "表情・大笑",
+      "category": "狀態與表情",
+      "tags": "emote laugh yellow emote 表情 laugh 笑"
+    },
+    "effects/效果/Emote_Love.webm": {
+      "name": "表情・愛心",
+      "category": "狀態與表情",
+      "tags": "emote love emote 表情 love 喜歡"
+    },
+    "effects/效果/Emote_Shout.webm": {
+      "name": "表情・大喊",
+      "category": "狀態與表情",
+      "tags": "emote shout emote 表情 shout 吶喊"
+    },
+    "effects/效果/Emote_Surprised.webm": {
+      "name": "表情・驚訝",
+      "category": "狀態與表情",
+      "tags": "emote surprised emote 表情 surprised 驚訝"
+    },
+    "effects/效果/IconDrop_01_Regular_Red_200x200.webm": {
+      "name": "狀態・滴血",
+      "category": "狀態與表情",
+      "tags": "icon drop red status icon 狀態 bleed blood 流血"
+    },
+    "effects/效果/IconFear_01_Dark_Purple_200x200.webm": {
+      "name": "狀態・恐懼",
+      "category": "狀態與表情",
+      "tags": "icon fear dark purple status icon 狀態 fear 恐懼"
+    },
+    "effects/效果/IconHeart_01_Regular_Pink_200x200.webm": {
+      "name": "狀態・魅惑愛心",
+      "category": "狀態與表情",
+      "tags": "icon heart pink status icon 狀態 charm heart 魅惑"
+    },
+    "effects/效果/IconHorror_01_Regular_Purple_200x200.webm": {
+      "name": "狀態・驚駭",
+      "category": "狀態與表情",
+      "tags": "icon horror purple status icon 狀態 horror 驚嚇"
+    },
+    "effects/效果/IconMusicNote_01_Regular_Blue_200x200.webm": {
+      "name": "狀態・激勵音符",
+      "category": "狀態與表情",
+      "tags": "icon music note blue status icon 狀態 bard music 吟遊詩人 音符"
+    },
+    "effects/效果/IconMute_01_Dark_Red_200x200.webm": {
+      "name": "狀態・沉默禁言",
+      "category": "狀態與表情",
+      "tags": "icon mute dark red status icon 狀態 mute silence 沉默"
+    },
+    "effects/效果/IconPoison_01_Dark_Green_200x200.webm": {
+      "name": "狀態・中毒",
+      "category": "狀態與表情",
+      "tags": "icon poison dark green status icon 狀態 poison 中毒"
+    },
+    "effects/效果/IconRunes02_01_Regular_Orange_200x200.webm": {
+      "name": "狀態・符文標記 02",
+      "category": "狀態與表情",
+      "tags": "icon runes02 orange status icon 狀態 rune mark 符文"
+    },
+    "effects/效果/IconRunes03_01_Regular_Orange_200x200.webm": {
+      "name": "狀態・符文標記 03",
+      "category": "狀態與表情",
+      "tags": "icon runes03 orange status icon 狀態 rune mark 符文"
+    },
+    "effects/效果/IconRunes_01_Regular_Orange_200x200.webm": {
+      "name": "狀態・符文標記 01",
+      "category": "狀態與表情",
+      "tags": "icon runes orange status icon 狀態 rune mark 符文"
+    },
+    "effects/效果/IconShieldCracked_01_Regular_Purple_200x200.webm": {
+      "name": "狀態・破甲碎盾",
+      "category": "狀態與表情",
+      "tags": "icon shield cracked purple status icon 狀態 cracked broken 破甲"
+    },
+    "effects/效果/IconShield_01_Regular_Green_200x200.webm": {
+      "name": "狀態・護盾加值",
+      "category": "狀態與表情",
+      "tags": "icon shield green status icon 狀態 shield ac 護盾"
+    },
+    "effects/效果/IconSkull_01_Regular_Purple_200x200.webm": {
+      "name": "狀態・死亡標記",
+      "category": "狀態與表情",
+      "tags": "icon skull purple status icon 狀態 skull death 骷髏"
+    },
+    "effects/效果/IconSnowflake_01_Regular_Blue_200x200.webm": {
+      "name": "狀態・冰凍減速",
+      "category": "狀態與表情",
+      "tags": "icon snowflake blue status icon 狀態 cold freeze 冰凍"
+    },
+    "effects/效果/IconStun_01_Regular_Purple_200x200.webm": {
+      "name": "狀態・震懾暈眩",
+      "category": "狀態與表情",
+      "tags": "icon stun purple status icon 狀態 stun dizzy 暈眩"
+    },
+    "effects/效果/IcosahedronRuneAbove_01_Regular_BlueYellow_600x600.webm": {
+      "name": "懸浮二十面體符文",
+      "category": "光環與增益",
+      "tags": "icosahedron rune above blue yellow rune d20 符文"
+    },
+    "effects/效果/Nature_Flower_TokenMask_01_Reversed_Red.webm": {
+      "name": "紅花綻放遮罩",
+      "category": "光環與增益",
+      "tags": "nature flower token mask reversed red flower nature 花朵"
+    },
+    "effects/效果/Nature_Rose_01_Red.webm": {
+      "name": "紅玫瑰花瓣",
+      "category": "光環與增益",
+      "tags": "nature rose red rose flower 玫瑰"
+    },
+    "effects/效果/Nature_Vine_Normal_Token_01_Physical_Green.webm": {
+      "name": "束縛・藤蔓纏身",
+      "category": "狀態與表情",
+      "tags": "nature vine token physical green vine restrained 藤蔓 束縛"
+    },
+    "effects/效果/Objects_Chain_Token_01_Physical_Iron.webm": {
+      "name": "束縛・鐵鍊鎖身",
+      "category": "狀態與表情",
+      "tags": "objects chain token physical iron chain restrained 鐵鍊 束縛"
+    },
+    "effects/效果/Objects_Rope_Token_01_Physical_Yellow.webm": {
+      "name": "束縛・繩索捆綁",
+      "category": "狀態與表情",
+      "tags": "objects rope token physical yellow rope restrained 繩索 束縛"
+    },
+    "effects/效果/ParticlesOutward02_02_Regular_GreenYellow_400x400.webm": {
+      "name": "綠金粒子散逸",
+      "category": "光環與增益",
+      "tags": "particles outward02 green yellow particles heal 粒子 治療"
+    },
+    "effects/效果/Shield_01_Regular_Blue_Intro_400x400.webm": {
+      "name": "護盾術・展開",
+      "category": "光環與增益",
+      "tags": "shield blue intro shield intro 護盾"
+    },
+    "effects/效果/Shield_01_Regular_Blue_Loop_400x400.webm": {
+      "name": "護盾術・常駐循環",
+      "category": "光環與增益",
+      "tags": "shield blue loop shield loop 護盾 常駐"
+    },
+    "effects/效果/Shield_01_Regular_Blue_OutroExplode_400x400.webm": {
+      "name": "護盾術・碎裂結束",
+      "category": "光環與增益",
+      "tags": "shield blue outro explode shield outro 護盾 結束"
+    },
+    "effects/效果/Shimmer01_01_Regular_Blue_400x400.webm": {
+      "name": "微光閃耀・藍",
+      "category": "光環與增益",
+      "tags": "shimmer01 blue shimmer sparkle 閃光"
+    },
+    "effects/效果/SleepMarker01_01_Regular_Pink_400x400.webm": {
+      "name": "狀態・沉睡 Zzz",
+      "category": "狀態與表情",
+      "tags": "sleep marker01 pink sleep 催眠 沉睡"
+    },
+    "effects/效果/Sneak_Attack_Dark_Green_300x300.webm": {
+      "name": "偷襲標記・暗綠",
+      "category": "狀態與表情",
+      "tags": "sneak attack dark green sneak attack rogue 偷襲"
+    },
+    "effects/效果/StaticElectricity_02_Regular_Blue_400x400.webm": {
+      "name": "靜電纏繞 01",
+      "category": "光環與增益",
+      "tags": "static electricity blue static electricity 靜電 雷電"
+    },
+    "effects/效果/StaticElectricity_03_Regular_Blue_400x400.webm": {
+      "name": "靜電纏繞 02",
+      "category": "光環與增益",
+      "tags": "static electricity blue static electricity 靜電 雷電"
+    },
+    "effects/效果/SwirlingFeathersOutburst01_01_Regular_Textured_400x400.webm": {
+      "name": "飛羽綻放",
+      "category": "光環與增益",
+      "tags": "swirling feathers outburst01 textured feathers 羽毛"
+    },
+    "effects/效果/SwirlingLeavesComplete02_01_Regular_Green_400x400.webm": {
+      "name": "旋繞飛葉・綠",
+      "category": "光環與增益",
+      "tags": "swirling leaves complete02 green leaves nature 樹葉 自然"
+    },
+    "effects/效果/Symbol_Constellation_Stars_Only_Balance_Blue.webm": {
+      "name": "天秤星象法陣",
+      "category": "光環與增益",
+      "tags": "symbol constellation stars only balance blue constellation stars 星象"
+    },
+    "effects/效果/TollTheDeadSkullSmoke_01_Regular_Green_400x400.webm": {
+      "name": "亡者喪鐘・骷髏青煙",
+      "category": "狀態與表情",
+      "tags": "toll the dead skull smoke green toll dead necrotic 喪鐘 死靈"
+    },
+    "effects/施放/CastEarth01_01_Regular_BrownGreen_600x600.webm": {
+      "name": "大地施法",
+      "category": "施放",
+      "tags": "cast earth01 brown green earth 大地 施法"
+    },
+    "effects/施放/CastFire01_01_Regular_Orange_600x600.webm": {
+      "name": "烈焰施法",
+      "category": "施放",
+      "tags": "cast fire01 orange fire 火 施法"
+    },
+    "effects/施放/CastShapeCircle01_01_Regular_Blue_600x600.webm": {
+      "name": "圓形施法陣・藍",
+      "category": "施放",
+      "tags": "cast shape circle01 blue circle rune 法陣 施法"
+    },
+    "effects/施放/CastShapeCircleSingle01_01_Regular_Blue_600x600.webm": {
+      "name": "單環施法陣・藍",
+      "category": "施放",
+      "tags": "cast shape circle single01 blue circle rune 法陣 施法"
+    },
+    "effects/施放/CastShapeSquare01_01_Regular_Blue_600x600.webm": {
+      "name": "方形施法陣・藍",
+      "category": "施放",
+      "tags": "cast shape square01 blue square rune 方陣 施法"
+    },
+    "effects/施放/CastShapeSquareSingle01_01_Regular_Blue_600x600.webm": {
+      "name": "單框方陣・藍",
+      "category": "施放",
+      "tags": "cast shape square single01 blue square rune 方陣 施法"
+    },
+    "effects/施放/CastSideFire01_01_Regular_Orange_800x600.webm": {
+      "name": "烈焰側向噴發",
+      "category": "施放",
+      "tags": "cast side fire01 orange fire side 火 施法"
+    },
+    "effects/施放/CastSound01_01_Regular_PinkTeal_600x600.webm": {
+      "name": "音波施法",
+      "category": "施放",
+      "tags": "cast sound01 pink teal sound thunder 音波 施法"
+    },
+    "effects/施放/CastWater02_01_Regular_Blue_400x400.webm": {
+      "name": "水流施法",
+      "category": "施放",
+      "tags": "cast water02 blue water 水 施法"
+    },
+    "effects/施放/Casting_Arcane_01_Side_OneShot_Blue.webm": {
+      "name": "奧術施法・側向單次",
+      "category": "施放",
+      "tags": "casting arcane side one shot blue cast 施法 奧術"
+    },
+    "effects/施放/Casting_Divine_01_Side_OneShot_Yellow.webm": {
+      "name": "神聖施法・側向單次",
+      "category": "施放",
+      "tags": "casting divine side one shot yellow cast 施法 神聖"
+    },
+    "effects/施放/Casting_Nature_01_Side_OneShot_Green.webm": {
+      "name": "自然施法・側向單次",
+      "category": "施放",
+      "tags": "casting nature side one shot green cast 施法 自然"
+    },
+    "effects/施放/EnergyStrandIN01_03_Regular_Green_600x600.webm": {
+      "name": "能量匯聚吸入・綠",
+      "category": "施放",
+      "tags": "energy strand in01 green gather charge 蓄力 施法"
+    },
+    "effects/施放/Energy_Pulse_03_Yellow_Slow.webm": {
+      "name": "能量脈衝・慢",
+      "category": "施放",
+      "tags": "energy pulse yellow slow pulse 能量 脈衝"
+    },
+    "effects/施放/GenericCast01_01_Regular_Yellow_400x400.webm": {
+      "name": "通用施法光環・金",
+      "category": "施放",
+      "tags": "generic cast01 yellow cast 施法"
+    },
+    "effects/施放/GenericCast02_01_Regular_Blue_400x400.webm": {
+      "name": "通用施法光環・藍",
+      "category": "施放",
+      "tags": "generic cast02 blue cast 施法"
+    },
+    "effects/施放/GenericCast03_01_Blue_600x600.webm": {
+      "name": "通用施法聚能・藍",
+      "category": "施放",
+      "tags": "generic cast03 blue cast 施法"
+    },
+    "effects/施放/GustOfWind_01_White_1200x200.webm": {
+      "name": "狂風術氣流",
+      "category": "施放",
+      "tags": "gust of wind white wind gust 狂風"
+    },
+    "effects/施放/LightningBall_01_Regular_Blue_400x400.webm": {
+      "name": "蓄能電球・藍",
+      "category": "施放",
+      "tags": "lightning ball blue lightning ball 電球"
+    },
+    "effects/施放/Lightning_01_Blue.webm": {
+      "name": "電流弧光 01",
+      "category": "施放",
+      "tags": "lightning blue lightning 閃電 雷電"
+    },
+    "effects/施放/Lightning_02_Blue.webm": {
+      "name": "電流弧光 02",
+      "category": "施放",
+      "tags": "lightning blue lightning 閃電 雷電"
+    },
+    "effects/施放/Lightning_03_Blue.webm": {
+      "name": "電流弧光 03",
+      "category": "施放",
+      "tags": "lightning blue lightning 閃電 雷電"
+    },
+    "effects/施放/Lightning_04_Blue.webm": {
+      "name": "電流弧光 04",
+      "category": "施放",
+      "tags": "lightning blue lightning 閃電 雷電"
+    },
+    "effects/施放/MuzzleFlashSingle01_01_Regular_Yellow_600x300.webm": {
+      "name": "槍口火光",
+      "category": "施放",
+      "tags": "muzzle flash single01 yellow gun muzzle flash 槍口 開火"
+    },
+    "effects/施放/ParticleBurstCircle01_01_Regular_BluePurple_600x600.webm": {
+      "name": "星塵環爆・藍紫",
+      "category": "施放",
+      "tags": "particle burst circle01 blue purple burst sparkle 粒子"
+    },
+    "effects/施放/Particle_08_Orange.webm": {
+      "name": "火星飛散 03",
+      "category": "施放",
+      "tags": "particle 08 orange spark particle 火星 火花"
+    },
+    "effects/施放/PlantGrowthRing03_01_Regular_GreenYellow_500x500.webm": {
+      "name": "植物蔓生光環",
+      "category": "施放",
+      "tags": "plant growth ring03 green yellow plant nature 自然 植物"
+    },
+    "effects/施放/Pulse_Filigree_01_Yellow.webm": {
+      "name": "雕紋能量脈動・金",
+      "category": "施放",
+      "tags": "pulse filigree yellow filigree pulse 法陣"
+    },
+    "effects/施放/SacredFlameSource_01_Regular_Yellow_400x400.webm": {
+      "name": "聖火術・施法起手",
+      "category": "施放",
+      "tags": "sacred flame source yellow sacred flame radiant 聖火"
+    },
+    "effects/施放/SideImpactIceShard01_01_Regular_Blue_600x600.webm": {
+      "name": "側向冰晶碎擊 (施放資料夾)",
+      "category": "命中",
+      "tags": "side impact ice shard01 blue ice shard 側向 冰"
+    },
+    "effects/施放/SmokePuffSide01_02_Regular_Grey_400x400.webm": {
+      "name": "側向噴煙・灰",
+      "category": "施放",
+      "tags": "smoke puff side01 grey smoke puff 煙霧"
+    },
+    "effects/施放/Smoke_04_White.webm": {
+      "name": "飄散白煙 02",
+      "category": "地形與環境",
+      "tags": "smoke white smoke 煙霧"
+    },
+    "effects/施放/Teleport01_01_Regular_Blue_500x300.webm": {
+      "name": "空間傳送閃光・藍",
+      "category": "施放",
+      "tags": "teleport01 blue teleport blink 傳送 瞬移"
+    },
+    "effects/施放/TemplateCone5e001_001_PurpleRed_30ft_800x800.webm": {
+      "name": "扇形結界 5e・30呎",
+      "category": "施放",
+      "tags": "template cone5e001 purple red 30ft cone 扇形"
+    },
+    "effects/施放/TemplateConePF2e001_001_PurpleRed_30ft_800x1000.webm": {
+      "name": "扇形結界 PF2e・30呎",
+      "category": "施放",
+      "tags": "template cone pf2e001 purple red 30ft cone 扇形"
+    },
+    "effects/施放/Thunderwave_01_Bright_Blue_BMid_600x600.webm": {
+      "name": "雷鳴波震盪",
+      "category": "施放",
+      "tags": "thunderwave bright blue bmid thunderwave 雷鳴波"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Bludgeoning_Heavy_Yellow_Normal_01.webm": {
+      "name": "通用鈍擊重擊 01",
+      "category": "近戰",
+      "tags": "attack melee generic bludgeoning heavy yellow melee 近戰 鈍擊"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Bludgeoning_Heavy_Yellow_Normal_02.webm": {
+      "name": "通用鈍擊重擊 02",
+      "category": "近戰",
+      "tags": "attack melee generic bludgeoning heavy yellow melee 近戰 鈍擊"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Bludgeoning_Heavy_Yellow_Normal_03.webm": {
+      "name": "通用鈍擊重擊 03",
+      "category": "近戰",
+      "tags": "attack melee generic bludgeoning heavy yellow melee 近戰 鈍擊"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Bludgeoning_Light_Yellow_Normal_01.webm": {
+      "name": "通用鈍擊輕擊 01",
+      "category": "近戰",
+      "tags": "attack melee generic bludgeoning light yellow melee 近戰 鈍擊"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Bludgeoning_Light_Yellow_Normal_02.webm": {
+      "name": "通用鈍擊輕擊 02",
+      "category": "近戰",
+      "tags": "attack melee generic bludgeoning light yellow melee 近戰 鈍擊"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Bludgeoning_Light_Yellow_Normal_03.webm": {
+      "name": "通用鈍擊輕擊 03",
+      "category": "近戰",
+      "tags": "attack melee generic bludgeoning light yellow melee 近戰 鈍擊"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Bludgeoning_Medium_Yellow_Normal_01.webm": {
+      "name": "通用鈍擊中擊 01",
+      "category": "近戰",
+      "tags": "attack melee generic bludgeoning medium yellow melee 近戰 鈍擊"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Bludgeoning_Medium_Yellow_Normal_02.webm": {
+      "name": "通用鈍擊中擊 02",
+      "category": "近戰",
+      "tags": "attack melee generic bludgeoning medium yellow melee 近戰 鈍擊"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Bludgeoning_Medium_Yellow_Normal_03.webm": {
+      "name": "通用鈍擊中擊 03",
+      "category": "近戰",
+      "tags": "attack melee generic bludgeoning medium yellow melee 近戰 鈍擊"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Piercing_Heavy_Yellow_Normal_01.webm": {
+      "name": "通用穿刺重擊 01",
+      "category": "近戰",
+      "tags": "attack melee generic piercing heavy yellow melee 近戰 穿刺"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Piercing_Heavy_Yellow_Normal_02.webm": {
+      "name": "通用穿刺重擊 02",
+      "category": "近戰",
+      "tags": "attack melee generic piercing heavy yellow melee 近戰 穿刺"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Piercing_Light_Yellow_Normal_01.webm": {
+      "name": "通用穿刺輕擊 01",
+      "category": "近戰",
+      "tags": "attack melee generic piercing light yellow melee 近戰 穿刺"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Piercing_Light_Yellow_Normal_02.webm": {
+      "name": "通用穿刺輕擊 02",
+      "category": "近戰",
+      "tags": "attack melee generic piercing light yellow melee 近戰 穿刺"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Piercing_Medium_Yellow_Normal_01.webm": {
+      "name": "通用穿刺中擊 01",
+      "category": "近戰",
+      "tags": "attack melee generic piercing medium yellow melee 近戰 穿刺"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Piercing_Medium_Yellow_Normal_02.webm": {
+      "name": "通用穿刺中擊 02",
+      "category": "近戰",
+      "tags": "attack melee generic piercing medium yellow melee 近戰 穿刺"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Slashing_Heavy_Blue_Normal_01.webm": {
+      "name": "通用揮砍重擊 01",
+      "category": "近戰",
+      "tags": "attack melee generic slashing heavy blue melee 近戰 揮砍"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Slashing_Heavy_Blue_Normal_02.webm": {
+      "name": "通用揮砍重擊 02",
+      "category": "近戰",
+      "tags": "attack melee generic slashing heavy blue melee 近戰 揮砍"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Slashing_Heavy_Blue_Normal_03.webm": {
+      "name": "通用揮砍重擊 03",
+      "category": "近戰",
+      "tags": "attack melee generic slashing heavy blue melee 近戰 揮砍"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Slashing_Light_Blue_Normal_01.webm": {
+      "name": "通用揮砍輕擊 01",
+      "category": "近戰",
+      "tags": "attack melee generic slashing light blue melee 近戰 揮砍"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Slashing_Light_Blue_Normal_02.webm": {
+      "name": "通用揮砍輕擊 02",
+      "category": "近戰",
+      "tags": "attack melee generic slashing light blue melee 近戰 揮砍"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Slashing_Light_Blue_Normal_03.webm": {
+      "name": "通用揮砍輕擊 03",
+      "category": "近戰",
+      "tags": "attack melee generic slashing light blue melee 近戰 揮砍"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Slashing_Medium_Blue_Normal_01.webm": {
+      "name": "通用揮砍中擊 01",
+      "category": "近戰",
+      "tags": "attack melee generic slashing medium blue melee 近戰 揮砍"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Slashing_Medium_Blue_Normal_02.webm": {
+      "name": "通用揮砍中擊 02",
+      "category": "近戰",
+      "tags": "attack melee generic slashing medium blue melee 近戰 揮砍"
+    },
+    "effects/近戰/Attack_Melee_Generic_01_Slashing_Medium_Blue_Normal_03.webm": {
+      "name": "通用揮砍中擊 03",
+      "category": "近戰",
+      "tags": "attack melee generic slashing medium blue melee 近戰 揮砍"
+    },
+    "effects/近戰/Attack_Touch_Generic_01_Blue.webm": {
+      "name": "觸碰攻擊・藍",
+      "category": "近戰",
+      "tags": "attack touch generic blue touch melee 觸碰"
+    },
+    "effects/近戰/Bite_01_Regular_Red_400x400.webm": {
+      "name": "啃咬撕裂・紅",
+      "category": "近戰",
+      "tags": "bite red bite monster 啃咬"
+    },
+    "effects/近戰/CreatureAttackClaw_001_001_Red_800x600.webm": {
+      "name": "野獸爪擊 1-1・紅",
+      "category": "近戰",
+      "tags": "creature attack claw red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackClaw_001_002_Red_800x600.webm": {
+      "name": "野獸爪擊 1-2・紅",
+      "category": "近戰",
+      "tags": "creature attack claw red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackClaw_001_003_Red_800x600.webm": {
+      "name": "野獸爪擊 1-3・紅",
+      "category": "近戰",
+      "tags": "creature attack claw red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackClaw_001_004_Red_800x600.webm": {
+      "name": "野獸爪擊 1-4・紅",
+      "category": "近戰",
+      "tags": "creature attack claw red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackClaw_002_001_Red_800x600.webm": {
+      "name": "野獸爪擊 2-1・紅",
+      "category": "近戰",
+      "tags": "creature attack claw red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackClaw_002_002_Red_800x600.webm": {
+      "name": "野獸爪擊 2-2・紅",
+      "category": "近戰",
+      "tags": "creature attack claw red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackClaw_002_003_Red_800x600.webm": {
+      "name": "野獸爪擊 2-3・紅",
+      "category": "近戰",
+      "tags": "creature attack claw red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackClaw_002_004_Red_800x600.webm": {
+      "name": "野獸爪擊 2-4・紅",
+      "category": "近戰",
+      "tags": "creature attack claw red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackFist_001_001_Red_800x600.webm": {
+      "name": "怪物重拳 1-1・紅",
+      "category": "近戰",
+      "tags": "creature attack fist red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackFist_001_002_Red_800x600.webm": {
+      "name": "怪物重拳 1-2・紅",
+      "category": "近戰",
+      "tags": "creature attack fist red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackFist_001_003_Red_800x600.webm": {
+      "name": "怪物重拳 1-3・紅",
+      "category": "近戰",
+      "tags": "creature attack fist red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackFist_001_004_Red_800x600.webm": {
+      "name": "怪物重拳 1-4・紅",
+      "category": "近戰",
+      "tags": "creature attack fist red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackFist_002_001_Blue_800x600.webm": {
+      "name": "怪物重拳 2-1・藍",
+      "category": "近戰",
+      "tags": "creature attack fist blue creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackFist_002_002_Blue_800x600.webm": {
+      "name": "怪物重拳 2-2・藍",
+      "category": "近戰",
+      "tags": "creature attack fist blue creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackFist_002_003_Blue_800x600.webm": {
+      "name": "怪物重拳 2-3・藍",
+      "category": "近戰",
+      "tags": "creature attack fist blue creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackFist_002_004_Blue_800x600.webm": {
+      "name": "怪物重拳 2-4・藍",
+      "category": "近戰",
+      "tags": "creature attack fist blue creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackPincer_001_001_Red_800x600.webm": {
+      "name": "巨鉗夾擊 1-1・紅",
+      "category": "近戰",
+      "tags": "creature attack pincer red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackPincer_001_002_Red_800x600.webm": {
+      "name": "巨鉗夾擊 1-2・紅",
+      "category": "近戰",
+      "tags": "creature attack pincer red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackPincer_001_003_Red_800x600.webm": {
+      "name": "巨鉗夾擊 1-3・紅",
+      "category": "近戰",
+      "tags": "creature attack pincer red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackPincer_001_004_Red_800x600.webm": {
+      "name": "巨鉗夾擊 1-4・紅",
+      "category": "近戰",
+      "tags": "creature attack pincer red creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackPincer_002_001_Blue_800x600.webm": {
+      "name": "巨鉗夾擊 2-1・藍",
+      "category": "近戰",
+      "tags": "creature attack pincer blue creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackPincer_002_002_Blue_800x600.webm": {
+      "name": "巨鉗夾擊 2-2・藍",
+      "category": "近戰",
+      "tags": "creature attack pincer blue creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackPincer_002_003_Blue_800x600.webm": {
+      "name": "巨鉗夾擊 2-3・藍",
+      "category": "近戰",
+      "tags": "creature attack pincer blue creature monster 近戰"
+    },
+    "effects/近戰/CreatureAttackPincer_002_004_Blue_800x600.webm": {
+      "name": "巨鉗夾擊 2-4・藍",
+      "category": "近戰",
+      "tags": "creature attack pincer blue creature monster 近戰"
+    },
+    "effects/近戰/FlurryOfBlows_01_Regular_Blue_Magical01_800x600.webm": {
+      "name": "武僧氣勁連打 01",
+      "category": "近戰",
+      "tags": "flurry of blows blue magical01 monk flurry blows 武僧 連打"
+    },
+    "effects/近戰/FlurryOfBlows_01_Regular_Blue_Magical02_800x600.webm": {
+      "name": "武僧氣勁連打 02",
+      "category": "近戰",
+      "tags": "flurry of blows blue magical02 monk flurry blows 武僧 連打"
+    },
+    "effects/近戰/FlurryOfBlows_01_Regular_Blue_Physical01_800x600.webm": {
+      "name": "武僧疾風連打 01",
+      "category": "近戰",
+      "tags": "flurry of blows blue physical01 monk flurry blows 武僧 連打"
+    },
+    "effects/近戰/GenericSlash02_001_001_Blue_800x600.webm": {
+      "name": "俐落劍斬 1-1",
+      "category": "近戰",
+      "tags": "generic slash02 blue slash sword 斬擊 劍"
+    },
+    "effects/近戰/GenericSlash02_001_002_Blue_800x600.webm": {
+      "name": "俐落劍斬 1-2",
+      "category": "近戰",
+      "tags": "generic slash02 blue slash sword 斬擊 劍"
+    },
+    "effects/近戰/GenericSlash02_001_003_Blue_800x600.webm": {
+      "name": "俐落劍斬 1-3",
+      "category": "近戰",
+      "tags": "generic slash02 blue slash sword 斬擊 劍"
+    },
+    "effects/近戰/GenericSlash02_001_004_Blue_800x600.webm": {
+      "name": "俐落劍斬 1-4",
+      "category": "近戰",
+      "tags": "generic slash02 blue slash sword 斬擊 劍"
+    },
+    "effects/近戰/GenericSlash02_002_001_Blue_800x600.webm": {
+      "name": "俐落劍斬 2-1",
+      "category": "近戰",
+      "tags": "generic slash02 blue slash sword 斬擊 劍"
+    },
+    "effects/近戰/GenericSlash02_002_002_Blue_800x600.webm": {
+      "name": "俐落劍斬 2-2",
+      "category": "近戰",
+      "tags": "generic slash02 blue slash sword 斬擊 劍"
+    },
+    "effects/近戰/GenericSlash02_002_003_Blue_800x600.webm": {
+      "name": "俐落劍斬 2-3",
+      "category": "近戰",
+      "tags": "generic slash02 blue slash sword 斬擊 劍"
+    },
+    "effects/近戰/GenericSlash02_002_004_Blue_800x600.webm": {
+      "name": "俐落劍斬 2-4",
+      "category": "近戰",
+      "tags": "generic slash02 blue slash sword 斬擊 劍"
+    },
+    "effects/近戰/Maul01_01_Regular_White_800x600.webm": {
+      "name": "巨槌橫掃・白",
+      "category": "近戰",
+      "tags": "maul01 white maul hammer 巨槌"
+    },
+    "effects/近戰/MeleeAttack01_ButterflySword01_01_800x600.webm": {
+      "name": "蝴蝶刀揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack01 butterfly sword01 melee weapon 武器 近戰 蝴蝶刀"
+    },
+    "effects/近戰/MeleeAttack01_ButterflySword01_02_800x600.webm": {
+      "name": "蝴蝶刀揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack01 butterfly sword01 melee weapon 武器 近戰 蝴蝶刀"
+    },
+    "effects/近戰/MeleeAttack01_ButterflySword01_03_800x600.webm": {
+      "name": "蝴蝶刀揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack01 butterfly sword01 melee weapon 武器 近戰 蝴蝶刀"
+    },
+    "effects/近戰/MeleeAttack01_ButterflySword01_04_800x600.webm": {
+      "name": "蝴蝶刀揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack01 butterfly sword01 melee weapon 武器 近戰 蝴蝶刀"
+    },
+    "effects/近戰/MeleeAttack01_Chakram01_01_800x600.webm": {
+      "name": "飛輪環刃揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack01 chakram01 melee weapon 武器 近戰 飛輪環刃"
+    },
+    "effects/近戰/MeleeAttack01_Chakram01_02_800x600.webm": {
+      "name": "飛輪環刃揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack01 chakram01 melee weapon 武器 近戰 飛輪環刃"
+    },
+    "effects/近戰/MeleeAttack01_Chakram01_03_800x600.webm": {
+      "name": "飛輪環刃揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack01 chakram01 melee weapon 武器 近戰 飛輪環刃"
+    },
+    "effects/近戰/MeleeAttack01_Chakram01_04_800x600.webm": {
+      "name": "飛輪環刃揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack01 chakram01 melee weapon 武器 近戰 飛輪環刃"
+    },
+    "effects/近戰/MeleeAttack01_Flail01_01_800x600.webm": {
+      "name": "連枷揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack01 flail01 melee weapon 武器 近戰 連枷"
+    },
+    "effects/近戰/MeleeAttack01_Flail01_02_800x600.webm": {
+      "name": "連枷揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack01 flail01 melee weapon 武器 近戰 連枷"
+    },
+    "effects/近戰/MeleeAttack01_Flail01_03_800x600.webm": {
+      "name": "連枷揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack01 flail01 melee weapon 武器 近戰 連枷"
+    },
+    "effects/近戰/MeleeAttack01_Flail01_04_800x600.webm": {
+      "name": "連枷揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack01 flail01 melee weapon 武器 近戰 連枷"
+    },
+    "effects/近戰/MeleeAttack01_MagicSword01_01_Regular_Yellow_800x600.webm": {
+      "name": "魔法長劍揮擊 01・金",
+      "category": "近戰",
+      "tags": "melee attack01 magic sword01 yellow melee weapon 武器 近戰 魔法長劍"
+    },
+    "effects/近戰/MeleeAttack01_MagicSword01_02_Regular_Yellow_800x600.webm": {
+      "name": "魔法長劍揮擊 02・金",
+      "category": "近戰",
+      "tags": "melee attack01 magic sword01 yellow melee weapon 武器 近戰 魔法長劍"
+    },
+    "effects/近戰/MeleeAttack01_MagicSword01_03_Regular_Yellow_800x600.webm": {
+      "name": "魔法長劍揮擊 03・金",
+      "category": "近戰",
+      "tags": "melee attack01 magic sword01 yellow melee weapon 武器 近戰 魔法長劍"
+    },
+    "effects/近戰/MeleeAttack01_MagicSword01_04_Regular_Yellow_800x600.webm": {
+      "name": "魔法長劍揮擊 04・金",
+      "category": "近戰",
+      "tags": "melee attack01 magic sword01 yellow melee weapon 武器 近戰 魔法長劍"
+    },
+    "effects/近戰/MeleeAttack01_ShortSword01_01_800x600.webm": {
+      "name": "短劍揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack01 short sword01 melee weapon 武器 近戰 短劍"
+    },
+    "effects/近戰/MeleeAttack01_ShortSword01_02_800x600.webm": {
+      "name": "短劍揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack01 short sword01 melee weapon 武器 近戰 短劍"
+    },
+    "effects/近戰/MeleeAttack01_ShortSword01_03_800x600.webm": {
+      "name": "短劍揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack01 short sword01 melee weapon 武器 近戰 短劍"
+    },
+    "effects/近戰/MeleeAttack01_ShortSword01_04_800x600.webm": {
+      "name": "短劍揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack01 short sword01 melee weapon 武器 近戰 短劍"
+    },
+    "effects/近戰/MeleeAttack01_Sickle01_01_800x600.webm": {
+      "name": "鐮刀揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack01 sickle01 melee weapon 武器 近戰 鐮刀"
+    },
+    "effects/近戰/MeleeAttack01_Sickle01_02_800x600.webm": {
+      "name": "鐮刀揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack01 sickle01 melee weapon 武器 近戰 鐮刀"
+    },
+    "effects/近戰/MeleeAttack01_Sickle01_03_800x600.webm": {
+      "name": "鐮刀揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack01 sickle01 melee weapon 武器 近戰 鐮刀"
+    },
+    "effects/近戰/MeleeAttack01_Sickle01_04_800x600.webm": {
+      "name": "鐮刀揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack01 sickle01 melee weapon 武器 近戰 鐮刀"
+    },
+    "effects/近戰/MeleeAttack02_BattleAxe01_01_800x600.webm": {
+      "name": "戰斧揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack02 battle axe01 melee weapon 武器 近戰 戰斧"
+    },
+    "effects/近戰/MeleeAttack02_BattleAxe01_02_800x600.webm": {
+      "name": "戰斧揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack02 battle axe01 melee weapon 武器 近戰 戰斧"
+    },
+    "effects/近戰/MeleeAttack02_BattleAxe01_03_800x600.webm": {
+      "name": "戰斧揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack02 battle axe01 melee weapon 武器 近戰 戰斧"
+    },
+    "effects/近戰/MeleeAttack02_BattleAxe01_04_800x600.webm": {
+      "name": "戰斧揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack02 battle axe01 melee weapon 武器 近戰 戰斧"
+    },
+    "effects/近戰/MeleeAttack02_Bone01_01_800x600.webm": {
+      "name": "骨棒揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack02 bone01 melee weapon 武器 近戰 骨棒"
+    },
+    "effects/近戰/MeleeAttack02_Bone01_02_800x600.webm": {
+      "name": "骨棒揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack02 bone01 melee weapon 武器 近戰 骨棒"
+    },
+    "effects/近戰/MeleeAttack02_Bone01_03_800x600.webm": {
+      "name": "骨棒揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack02 bone01 melee weapon 武器 近戰 骨棒"
+    },
+    "effects/近戰/MeleeAttack02_Bone01_04_800x600.webm": {
+      "name": "骨棒揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack02 bone01 melee weapon 武器 近戰 骨棒"
+    },
+    "effects/近戰/MeleeAttack02_Club01_01_800x600.webm": {
+      "name": "木棒揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack02 club01 melee weapon 武器 近戰 木棒"
+    },
+    "effects/近戰/MeleeAttack02_Club01_02_800x600.webm": {
+      "name": "木棒揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack02 club01 melee weapon 武器 近戰 木棒"
+    },
+    "effects/近戰/MeleeAttack02_Club01_03_800x600.webm": {
+      "name": "木棒揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack02 club01 melee weapon 武器 近戰 木棒"
+    },
+    "effects/近戰/MeleeAttack02_Club01_04_800x600.webm": {
+      "name": "木棒揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack02 club01 melee weapon 武器 近戰 木棒"
+    },
+    "effects/近戰/MeleeAttack02_Hammer01_01_800x600.webm": {
+      "name": "戰鎚揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack02 hammer01 melee weapon 武器 近戰 戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Hammer01_02_800x600.webm": {
+      "name": "戰鎚揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack02 hammer01 melee weapon 武器 近戰 戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Hammer01_03_800x600.webm": {
+      "name": "戰鎚揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack02 hammer01 melee weapon 武器 近戰 戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Hammer01_04_800x600.webm": {
+      "name": "戰鎚揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack02 hammer01 melee weapon 武器 近戰 戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Hammer02_01_800x600.webm": {
+      "name": "戰鎚B揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack02 hammer02 melee weapon 武器 近戰 戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Hammer02_02_800x600.webm": {
+      "name": "戰鎚B揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack02 hammer02 melee weapon 武器 近戰 戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Hammer02_03_800x600.webm": {
+      "name": "戰鎚B揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack02 hammer02 melee weapon 武器 近戰 戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Hammer02_04_800x600.webm": {
+      "name": "戰鎚B揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack02 hammer02 melee weapon 武器 近戰 戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_HandAxe01_01_800x600.webm": {
+      "name": "手斧揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack02 hand axe01 melee weapon 武器 近戰 手斧"
+    },
+    "effects/近戰/MeleeAttack02_HandAxe01_02_800x600.webm": {
+      "name": "手斧揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack02 hand axe01 melee weapon 武器 近戰 手斧"
+    },
+    "effects/近戰/MeleeAttack02_HandAxe01_03_800x600.webm": {
+      "name": "手斧揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack02 hand axe01 melee weapon 武器 近戰 手斧"
+    },
+    "effects/近戰/MeleeAttack02_HandAxe01_04_800x600.webm": {
+      "name": "手斧揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack02 hand axe01 melee weapon 武器 近戰 手斧"
+    },
+    "effects/近戰/MeleeAttack02_Mace01_01_800x600.webm": {
+      "name": "釘頭鎚揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack02 mace01 melee weapon 武器 近戰 釘頭鎚"
+    },
+    "effects/近戰/MeleeAttack02_Mace01_02_800x600.webm": {
+      "name": "釘頭鎚揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack02 mace01 melee weapon 武器 近戰 釘頭鎚"
+    },
+    "effects/近戰/MeleeAttack02_Mace01_03_800x600.webm": {
+      "name": "釘頭鎚揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack02 mace01 melee weapon 武器 近戰 釘頭鎚"
+    },
+    "effects/近戰/MeleeAttack02_Mace01_04_800x600.webm": {
+      "name": "釘頭鎚揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack02 mace01 melee weapon 武器 近戰 釘頭鎚"
+    },
+    "effects/近戰/MeleeAttack02_Warhammer01_01_800x600.webm": {
+      "name": "重戰鎚揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack02 warhammer01 melee weapon 武器 近戰 重戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Warhammer01_02_800x600.webm": {
+      "name": "重戰鎚揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack02 warhammer01 melee weapon 武器 近戰 重戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Warhammer01_03_800x600.webm": {
+      "name": "重戰鎚揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack02 warhammer01 melee weapon 武器 近戰 重戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Warhammer01_04_800x600.webm": {
+      "name": "重戰鎚揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack02 warhammer01 melee weapon 武器 近戰 重戰鎚"
+    },
+    "effects/近戰/MeleeAttack02_Wrench01_01_800x600.webm": {
+      "name": "板手揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack02 wrench01 melee weapon 武器 近戰 板手"
+    },
+    "effects/近戰/MeleeAttack02_Wrench01_02_800x600.webm": {
+      "name": "板手揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack02 wrench01 melee weapon 武器 近戰 板手"
+    },
+    "effects/近戰/MeleeAttack02_Wrench01_03_800x600.webm": {
+      "name": "板手揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack02 wrench01 melee weapon 武器 近戰 板手"
+    },
+    "effects/近戰/MeleeAttack02_Wrench01_04_800x600.webm": {
+      "name": "板手揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack02 wrench01 melee weapon 武器 近戰 板手"
+    },
+    "effects/近戰/MeleeAttack03_GreatAxe01_01_800x600.webm": {
+      "name": "巨斧揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack03 great axe01 melee weapon 武器 近戰 巨斧"
+    },
+    "effects/近戰/MeleeAttack03_GreatAxe01_02_800x600.webm": {
+      "name": "巨斧揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack03 great axe01 melee weapon 武器 近戰 巨斧"
+    },
+    "effects/近戰/MeleeAttack03_GreatAxe01_03_800x600.webm": {
+      "name": "巨斧揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack03 great axe01 melee weapon 武器 近戰 巨斧"
+    },
+    "effects/近戰/MeleeAttack03_GreatAxe01_04_800x600.webm": {
+      "name": "巨斧揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack03 great axe01 melee weapon 武器 近戰 巨斧"
+    },
+    "effects/近戰/MeleeAttack03_GreatAxe02_01_Blue_800x600.webm": {
+      "name": "巨斧B揮擊 01・藍",
+      "category": "近戰",
+      "tags": "melee attack03 great axe02 blue melee weapon 武器 近戰 巨斧"
+    },
+    "effects/近戰/MeleeAttack03_GreatAxe02_02_Blue_800x600.webm": {
+      "name": "巨斧B揮擊 02・藍",
+      "category": "近戰",
+      "tags": "melee attack03 great axe02 blue melee weapon 武器 近戰 巨斧"
+    },
+    "effects/近戰/MeleeAttack03_GreatAxe02_03_Blue_800x600.webm": {
+      "name": "巨斧B揮擊 03・藍",
+      "category": "近戰",
+      "tags": "melee attack03 great axe02 blue melee weapon 武器 近戰 巨斧"
+    },
+    "effects/近戰/MeleeAttack03_GreatAxe02_04_Blue_800x600.webm": {
+      "name": "巨斧B揮擊 04・藍",
+      "category": "近戰",
+      "tags": "melee attack03 great axe02 blue melee weapon 武器 近戰 巨斧"
+    },
+    "effects/近戰/MeleeAttack03_GreatBone01_01_800x600.webm": {
+      "name": "巨骨棒揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack03 great bone01 melee weapon 武器 近戰 巨骨棒"
+    },
+    "effects/近戰/MeleeAttack03_GreatBone01_02_800x600.webm": {
+      "name": "巨骨棒揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack03 great bone01 melee weapon 武器 近戰 巨骨棒"
+    },
+    "effects/近戰/MeleeAttack03_GreatBone01_03_800x600.webm": {
+      "name": "巨骨棒揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack03 great bone01 melee weapon 武器 近戰 巨骨棒"
+    },
+    "effects/近戰/MeleeAttack03_GreatBone01_04_800x600.webm": {
+      "name": "巨骨棒揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack03 great bone01 melee weapon 武器 近戰 巨骨棒"
+    },
+    "effects/近戰/MeleeAttack03_GreatClub01_01_800x600.webm": {
+      "name": "巨木棒揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack03 great club01 melee weapon 武器 近戰 巨木棒"
+    },
+    "effects/近戰/MeleeAttack03_GreatClub01_02_800x600.webm": {
+      "name": "巨木棒揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack03 great club01 melee weapon 武器 近戰 巨木棒"
+    },
+    "effects/近戰/MeleeAttack03_GreatClub01_03_800x600.webm": {
+      "name": "巨木棒揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack03 great club01 melee weapon 武器 近戰 巨木棒"
+    },
+    "effects/近戰/MeleeAttack03_GreatClub01_04_800x600.webm": {
+      "name": "巨木棒揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack03 great club01 melee weapon 武器 近戰 巨木棒"
+    },
+    "effects/近戰/MeleeAttack03_GreatSword01_01_800x600.webm": {
+      "name": "巨劍揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack03 great sword01 melee weapon 武器 近戰 巨劍"
+    },
+    "effects/近戰/MeleeAttack03_GreatSword01_02_800x600.webm": {
+      "name": "巨劍揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack03 great sword01 melee weapon 武器 近戰 巨劍"
+    },
+    "effects/近戰/MeleeAttack03_GreatSword01_03_800x600.webm": {
+      "name": "巨劍揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack03 great sword01 melee weapon 武器 近戰 巨劍"
+    },
+    "effects/近戰/MeleeAttack03_GreatSword01_04_800x600.webm": {
+      "name": "巨劍揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack03 great sword01 melee weapon 武器 近戰 巨劍"
+    },
+    "effects/近戰/MeleeAttack03_KhyberSword01_01_800x600.webm": {
+      "name": "異刃巨劍揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack03 khyber sword01 melee weapon 武器 近戰 異刃巨劍"
+    },
+    "effects/近戰/MeleeAttack03_KhyberSword01_02_800x600.webm": {
+      "name": "異刃巨劍揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack03 khyber sword01 melee weapon 武器 近戰 異刃巨劍"
+    },
+    "effects/近戰/MeleeAttack03_KhyberSword01_03_800x600.webm": {
+      "name": "異刃巨劍揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack03 khyber sword01 melee weapon 武器 近戰 異刃巨劍"
+    },
+    "effects/近戰/MeleeAttack03_KhyberSword01_04_800x600.webm": {
+      "name": "異刃巨劍揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack03 khyber sword01 melee weapon 武器 近戰 異刃巨劍"
+    },
+    "effects/近戰/MeleeAttack03_MagicalGreatSword01_01_Regular_Orange_800x600.webm": {
+      "name": "魔焰巨劍揮擊 01・橘",
+      "category": "近戰",
+      "tags": "melee attack03 magical great sword01 orange melee weapon 武器 近戰 魔焰巨劍"
+    },
+    "effects/近戰/MeleeAttack03_MagicalGreatSword01_02_Regular_Orange_800x600.webm": {
+      "name": "魔焰巨劍揮擊 02・橘",
+      "category": "近戰",
+      "tags": "melee attack03 magical great sword01 orange melee weapon 武器 近戰 魔焰巨劍"
+    },
+    "effects/近戰/MeleeAttack03_MagicalGreatSword01_03_Regular_Orange_800x600.webm": {
+      "name": "魔焰巨劍揮擊 03・橘",
+      "category": "近戰",
+      "tags": "melee attack03 magical great sword01 orange melee weapon 武器 近戰 魔焰巨劍"
+    },
+    "effects/近戰/MeleeAttack03_MagicalGreatSword01_04_Regular_Orange_800x600.webm": {
+      "name": "魔焰巨劍揮擊 04・橘",
+      "category": "近戰",
+      "tags": "melee attack03 magical great sword01 orange melee weapon 武器 近戰 魔焰巨劍"
+    },
+    "effects/近戰/MeleeAttack03_Maul01_01_800x600.webm": {
+      "name": "重巨槌揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack03 maul01 melee weapon 武器 近戰 重巨槌"
+    },
+    "effects/近戰/MeleeAttack03_Maul01_02_800x600.webm": {
+      "name": "重巨槌揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack03 maul01 melee weapon 武器 近戰 重巨槌"
+    },
+    "effects/近戰/MeleeAttack03_Maul01_03_800x600.webm": {
+      "name": "重巨槌揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack03 maul01 melee weapon 武器 近戰 重巨槌"
+    },
+    "effects/近戰/MeleeAttack03_Maul01_04_800x600.webm": {
+      "name": "重巨槌揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack03 maul01 melee weapon 武器 近戰 重巨槌"
+    },
+    "effects/近戰/MeleeAttack04_Falchion01_01_800x600.webm": {
+      "name": "大彎刀揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack04 falchion01 melee weapon 武器 近戰 大彎刀"
+    },
+    "effects/近戰/MeleeAttack04_Falchion01_02_800x600.webm": {
+      "name": "大彎刀揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack04 falchion01 melee weapon 武器 近戰 大彎刀"
+    },
+    "effects/近戰/MeleeAttack04_Falchion01_03_800x600.webm": {
+      "name": "大彎刀揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack04 falchion01 melee weapon 武器 近戰 大彎刀"
+    },
+    "effects/近戰/MeleeAttack04_Falchion01_04_800x600.webm": {
+      "name": "大彎刀揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack04 falchion01 melee weapon 武器 近戰 大彎刀"
+    },
+    "effects/近戰/MeleeAttack04_Katana01_01_800x600.webm": {
+      "name": "武士刀揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack04 katana01 melee weapon 武器 近戰 武士刀"
+    },
+    "effects/近戰/MeleeAttack04_Katana01_02_800x600.webm": {
+      "name": "武士刀揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack04 katana01 melee weapon 武器 近戰 武士刀"
+    },
+    "effects/近戰/MeleeAttack04_Katana01_03_800x600.webm": {
+      "name": "武士刀揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack04 katana01 melee weapon 武器 近戰 武士刀"
+    },
+    "effects/近戰/MeleeAttack04_Katana01_04_800x600.webm": {
+      "name": "武士刀揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack04 katana01 melee weapon 武器 近戰 武士刀"
+    },
+    "effects/近戰/MeleeAttack04_Scimitar01_01_800x600.webm": {
+      "name": "彎刀揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack04 scimitar01 melee weapon 武器 近戰 彎刀"
+    },
+    "effects/近戰/MeleeAttack04_Scimitar01_02_800x600.webm": {
+      "name": "彎刀揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack04 scimitar01 melee weapon 武器 近戰 彎刀"
+    },
+    "effects/近戰/MeleeAttack04_Scimitar01_03_800x600.webm": {
+      "name": "彎刀揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack04 scimitar01 melee weapon 武器 近戰 彎刀"
+    },
+    "effects/近戰/MeleeAttack04_Scimitar01_04_800x600.webm": {
+      "name": "彎刀揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack04 scimitar01 melee weapon 武器 近戰 彎刀"
+    },
+    "effects/近戰/MeleeAttack05_Scythe01_01_800x600.webm": {
+      "name": "死神長鐮揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack05 scythe01 melee weapon 武器 近戰 死神長鐮"
+    },
+    "effects/近戰/MeleeAttack05_Scythe01_02_800x600.webm": {
+      "name": "死神長鐮揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack05 scythe01 melee weapon 武器 近戰 死神長鐮"
+    },
+    "effects/近戰/MeleeAttack05_Scythe01_03_800x600.webm": {
+      "name": "死神長鐮揮擊 03",
+      "category": "近戰",
+      "tags": "melee attack05 scythe01 melee weapon 武器 近戰 死神長鐮"
+    },
+    "effects/近戰/MeleeAttack05_Scythe01_04_800x600.webm": {
+      "name": "死神長鐮揮擊 04",
+      "category": "近戰",
+      "tags": "melee attack05 scythe01 melee weapon 武器 近戰 死神長鐮"
+    },
+    "effects/近戰/MeleeAttack06_Shield01_01_Regular_White_800x600.webm": {
+      "name": "盾牌猛擊揮擊 01",
+      "category": "近戰",
+      "tags": "melee attack06 shield01 white melee weapon 武器 近戰 盾牌猛擊"
+    },
+    "effects/近戰/MeleeAttack06_Shield01_02_Regular_White_800x600.webm": {
+      "name": "盾牌猛擊揮擊 02",
+      "category": "近戰",
+      "tags": "melee attack06 shield01 white melee weapon 武器 近戰 盾牌猛擊"
+    },
+    "effects/近戰/Piercing_Generic01_01_Regular_Orange_1000x400.webm": {
+      "name": "長槍直刺・橘",
+      "category": "近戰",
+      "tags": "piercing generic01 orange piercing spear thrust 穿刺 突刺"
+    },
+    "effects/近戰/TrailAttack01_01_01_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 1-1・藍金",
+      "category": "近戰",
+      "tags": "trail attack01 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack01_01_01_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 1-1・橘紅",
+      "category": "近戰",
+      "tags": "trail attack01 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack01_01_01_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 1-1・粉紫",
+      "category": "近戰",
+      "tags": "trail attack01 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack01_01_02_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 1-2・藍金",
+      "category": "近戰",
+      "tags": "trail attack01 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack01_01_02_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 1-2・橘紅",
+      "category": "近戰",
+      "tags": "trail attack01 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack01_01_02_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 1-2・粉紫",
+      "category": "近戰",
+      "tags": "trail attack01 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack01_01_03_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 1-3・藍金",
+      "category": "近戰",
+      "tags": "trail attack01 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack01_01_03_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 1-3・橘紅",
+      "category": "近戰",
+      "tags": "trail attack01 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack01_01_03_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 1-3・粉紫",
+      "category": "近戰",
+      "tags": "trail attack01 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack01_01_04_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 1-4・藍金",
+      "category": "近戰",
+      "tags": "trail attack01 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack01_01_04_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 1-4・橘紅",
+      "category": "近戰",
+      "tags": "trail attack01 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack01_01_04_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 1-4・粉紫",
+      "category": "近戰",
+      "tags": "trail attack01 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack02_01_01_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 2-1・藍金",
+      "category": "近戰",
+      "tags": "trail attack02 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack02_01_01_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 2-1・橘紅",
+      "category": "近戰",
+      "tags": "trail attack02 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack02_01_01_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 2-1・粉紫",
+      "category": "近戰",
+      "tags": "trail attack02 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack02_01_02_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 2-2・藍金",
+      "category": "近戰",
+      "tags": "trail attack02 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack02_01_02_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 2-2・橘紅",
+      "category": "近戰",
+      "tags": "trail attack02 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack02_01_02_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 2-2・粉紫",
+      "category": "近戰",
+      "tags": "trail attack02 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack02_01_03_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 2-3・藍金",
+      "category": "近戰",
+      "tags": "trail attack02 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack02_01_03_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 2-3・橘紅",
+      "category": "近戰",
+      "tags": "trail attack02 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack02_01_03_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 2-3・粉紫",
+      "category": "近戰",
+      "tags": "trail attack02 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack02_01_04_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 2-4・藍金",
+      "category": "近戰",
+      "tags": "trail attack02 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack02_01_04_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 2-4・橘紅",
+      "category": "近戰",
+      "tags": "trail attack02 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack02_01_04_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 2-4・粉紫",
+      "category": "近戰",
+      "tags": "trail attack02 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack03_01_01_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 3-1・藍金",
+      "category": "近戰",
+      "tags": "trail attack03 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack03_01_01_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 3-1・橘紅",
+      "category": "近戰",
+      "tags": "trail attack03 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack03_01_01_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 3-1・粉紫",
+      "category": "近戰",
+      "tags": "trail attack03 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack03_01_02_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 3-2・藍金",
+      "category": "近戰",
+      "tags": "trail attack03 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack03_01_02_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 3-2・橘紅",
+      "category": "近戰",
+      "tags": "trail attack03 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack03_01_02_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 3-2・粉紫",
+      "category": "近戰",
+      "tags": "trail attack03 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack03_01_03_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 3-3・藍金",
+      "category": "近戰",
+      "tags": "trail attack03 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack03_01_03_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 3-3・橘紅",
+      "category": "近戰",
+      "tags": "trail attack03 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack03_01_03_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 3-3・粉紫",
+      "category": "近戰",
+      "tags": "trail attack03 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack03_01_04_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 3-4・藍金",
+      "category": "近戰",
+      "tags": "trail attack03 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack03_01_04_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 3-4・橘紅",
+      "category": "近戰",
+      "tags": "trail attack03 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack03_01_04_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 3-4・粉紫",
+      "category": "近戰",
+      "tags": "trail attack03 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack04_01_01_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 4-1・藍金",
+      "category": "近戰",
+      "tags": "trail attack04 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack04_01_01_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 4-1・橘紅",
+      "category": "近戰",
+      "tags": "trail attack04 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack04_01_01_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 4-1・粉紫",
+      "category": "近戰",
+      "tags": "trail attack04 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack04_01_02_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 4-2・藍金",
+      "category": "近戰",
+      "tags": "trail attack04 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack04_01_02_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 4-2・橘紅",
+      "category": "近戰",
+      "tags": "trail attack04 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack04_01_02_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 4-2・粉紫",
+      "category": "近戰",
+      "tags": "trail attack04 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack04_01_03_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 4-3・藍金",
+      "category": "近戰",
+      "tags": "trail attack04 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack04_01_03_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 4-3・橘紅",
+      "category": "近戰",
+      "tags": "trail attack04 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack04_01_03_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 4-3・粉紫",
+      "category": "近戰",
+      "tags": "trail attack04 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack04_01_04_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 4-4・藍金",
+      "category": "近戰",
+      "tags": "trail attack04 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack04_01_04_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 4-4・橘紅",
+      "category": "近戰",
+      "tags": "trail attack04 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack04_01_04_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 4-4・粉紫",
+      "category": "近戰",
+      "tags": "trail attack04 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack05_01_01_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 5-1・藍金",
+      "category": "近戰",
+      "tags": "trail attack05 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack05_01_01_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 5-1・橘紅",
+      "category": "近戰",
+      "tags": "trail attack05 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack05_01_01_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 5-1・粉紫",
+      "category": "近戰",
+      "tags": "trail attack05 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack05_01_02_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 5-2・藍金",
+      "category": "近戰",
+      "tags": "trail attack05 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack05_01_02_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 5-2・橘紅",
+      "category": "近戰",
+      "tags": "trail attack05 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack05_01_02_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 5-2・粉紫",
+      "category": "近戰",
+      "tags": "trail attack05 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack05_01_03_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 5-3・藍金",
+      "category": "近戰",
+      "tags": "trail attack05 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack05_01_03_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 5-3・橘紅",
+      "category": "近戰",
+      "tags": "trail attack05 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack05_01_03_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 5-3・粉紫",
+      "category": "近戰",
+      "tags": "trail attack05 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/TrailAttack05_01_04_Regular_BlueYellow_800x600.webm": {
+      "name": "劍氣軌跡 5-4・藍金",
+      "category": "近戰",
+      "tags": "trail attack05 blue yellow trail slash arc 劍氣 軌跡 藍金"
+    },
+    "effects/近戰/TrailAttack05_01_04_Regular_OrangeRed_800x600.webm": {
+      "name": "劍氣軌跡 5-4・橘紅",
+      "category": "近戰",
+      "tags": "trail attack05 orange red trail slash arc 劍氣 軌跡 橘紅"
+    },
+    "effects/近戰/TrailAttack05_01_04_Regular_PinkPurple_800x600.webm": {
+      "name": "劍氣軌跡 5-4・粉紫",
+      "category": "近戰",
+      "tags": "trail attack05 pink purple trail slash arc 劍氣 軌跡 粉紫"
+    },
+    "effects/近戰/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm": {
+      "name": "真氣徒手擊 01",
+      "category": "近戰",
+      "tags": "unarmed strike blue magical01 unarmed punch monk 徒手 拳擊"
+    },
+    "effects/近戰/UnarmedStrike_01_Regular_Blue_Magical02_800x600.webm": {
+      "name": "真氣徒手擊 02",
+      "category": "近戰",
+      "tags": "unarmed strike blue magical02 unarmed punch monk 徒手 拳擊"
+    },
+    "effects/近戰/UnarmedStrike_01_Regular_Blue_Physical01_800x600.webm": {
+      "name": "徒手重擊 01",
+      "category": "近戰",
+      "tags": "unarmed strike blue physical01 unarmed punch monk 徒手 拳擊"
+    },
+    "effects/近戰/UnarmedStrike_01_Regular_Blue_Physical02_800x600.webm": {
+      "name": "徒手重擊 02",
+      "category": "近戰",
+      "tags": "unarmed strike blue physical02 unarmed punch monk 徒手 拳擊"
+    },
+    "effects/近戰/VolleyProjectileBullet001_001_01_Line_OrangeYellow_30ft_1600x400.webm": {
+      "name": "連發子彈彈道",
+      "category": "遠程",
+      "tags": "volley projectile bullet001 line orange yellow 30ft bullet gun 槍 子彈 彈道"
+    },
+    "effects/遠程/Air_Ranged_01_White_30ft.webm": {
+      "name": "疾風彈道",
+      "category": "遠程",
+      "tags": "air ranged white 30ft air wind 風 彈道"
+    },
+    "effects/遠程/Air_Ray_01_OneShot_White_30ft.webm": {
+      "name": "氣流射線",
+      "category": "遠程",
+      "tags": "air ray one shot white 30ft air ray wind 氣流 光束"
+    },
+    "effects/遠程/Attack_Ranged_Arrow_01_Physical_Medium_Blue_Normal_30ft.webm": {
+      "name": "弓箭射擊彈道",
+      "category": "遠程",
+      "tags": "attack ranged arrow physical medium blue 30ft arrow bow 箭 弓箭"
+    },
+    "effects/遠程/Beam001_02_Regular_Orange_30ft_1600x400.webm": {
+      "name": "烈焰光束・橘",
+      "category": "遠程",
+      "tags": "beam001 orange 30ft beam fire 光束 火焰"
+    },
+    "effects/遠程/EldritchBlast_01_Regular_Purple_30ft_1600x400.webm": {
+      "name": "魔能爆・紫",
+      "category": "遠程",
+      "tags": "eldritch blast purple 30ft eldritch blast warlock 魔能爆"
+    },
+    "effects/遠程/EnergyStrand_Multiple01_Regular_Purple_30ft_1600x400.webm": {
+      "name": "多重能量絲束・紫",
+      "category": "遠程",
+      "tags": "energy strand multiple01 purple 30ft energy strand 能量 束"
+    },
+    "effects/遠程/EnergyStrand_Multiple02_Regular_BluePink_30ft_1600x400.webm": {
+      "name": "多重能量絲束・藍粉",
+      "category": "遠程",
+      "tags": "energy strand multiple02 blue pink 30ft energy strand 能量 束"
+    },
+    "effects/遠程/FireBolt_01_Regular_Orange_30ft_1600x400.webm": {
+      "name": "火焰箭",
+      "category": "遠程",
+      "tags": "fire bolt orange 30ft fire bolt 火焰箭"
+    },
+    "effects/遠程/FireJet_01_Orange_15ft_600x200.webm": {
+      "name": "噴射火舌・15呎",
+      "category": "遠程",
+      "tags": "fire jet orange 15ft fire jet 噴火"
+    },
+    "effects/遠程/GuidingBolt_01_Regular_BlueYellow_30ft_1600x400.webm": {
+      "name": "引導箭・藍金",
+      "category": "遠程",
+      "tags": "guiding bolt blue yellow 30ft guiding bolt radiant 引導箭"
+    },
+    "effects/遠程/LightningBolt_01_Regular_Blue_4000x400.webm": {
+      "name": "長程閃電束",
+      "category": "遠程",
+      "tags": "lightning bolt blue lightning bolt 閃電束"
+    },
+    "effects/遠程/Lightning_Bolt_Blue_30ft.webm": {
+      "name": "閃電束・30呎",
+      "category": "遠程",
+      "tags": "lightning bolt blue 30ft lightning bolt 閃電束"
+    },
+    "effects/遠程/MagicMissile_01_Regular_Purple_30ft_01_1600x400.webm": {
+      "name": "魔法飛彈・紫",
+      "category": "遠程",
+      "tags": "magic missile purple 30ft magic missile 魔法飛彈"
+    },
+    "effects/遠程/Nature_Vine_Normal_Ranged_01_Physical_Normal_Green_30ft.webm": {
+      "name": "荊棘鞭笞・遠程",
+      "category": "遠程",
+      "tags": "nature vine ranged physical green 30ft vine thorn whip 荊棘鞭"
+    },
+    "effects/遠程/Objects_Biological_Hand_Demon_Hand_Ranged_01_Physical_Normal_Red_30ft.webm": {
+      "name": "惡魔鬼手攫取・紅",
+      "category": "遠程",
+      "tags": "objects biological hand demon ranged physical red 30ft demon hand chill touch 鬼手"
+    },
+    "effects/遠程/Objects_Biological_Hand_Spectral_Hand_Ranged_01_Generic_Latch_Teal_30ft.webm": {
+      "name": "幽靈之手攫取・青",
+      "category": "遠程",
+      "tags": "objects biological hand spectral ranged generic latch teal 30ft spectral mage hand 幽靈手 法師之手"
+    },
+    "effects/遠程/OverchargedSphere01_01_Dark_Purple_30ft_1600x400.webm": {
+      "name": "過載暗影球・紫",
+      "category": "遠程",
+      "tags": "overcharged sphere01 dark purple 30ft sphere orb dark 能量球"
+    },
+    "effects/遠程/ProjectileIceShard01_01_Regular_Blue_30ft_1600x400.webm": {
+      "name": "寒冰飛刃・藍",
+      "category": "遠程",
+      "tags": "projectile ice shard01 blue 30ft ice shard cold 冰錐 冰刃"
+    },
+    "effects/遠程/RangedHelix001_01_Blue_30ft_1600x400.webm": {
+      "name": "螺旋奧術飛彈・藍",
+      "category": "遠程",
+      "tags": "ranged helix001 blue 30ft helix missile 螺旋 飛彈"
+    },
+    "effects/遠程/RangedMissile001_03_Blue_30ft_1600x400.webm": {
+      "name": "奧術飛彈・藍",
+      "category": "遠程",
+      "tags": "ranged missile001 blue 30ft missile 飛彈"
+    },
+    "effects/遠程/RangedProjectile02_01_Regular_Yellow_30ft_1600x400.webm": {
+      "name": "光彈投射・金",
+      "category": "遠程",
+      "tags": "ranged projectile02 yellow 30ft projectile 投射 光彈"
+    },
+    "effects/遠程/RangedProjectile03_01_Regular_BlueGreen_30ft_1600x400.webm": {
+      "name": "能量彈投射・藍綠",
+      "category": "遠程",
+      "tags": "ranged projectile03 blue green 30ft projectile 投射 能量彈"
+    },
+    "effects/遠程/RangedProjectile04_01_Regular_Green_30ft_1600x400.webm": {
+      "name": "毒能彈投射・綠",
+      "category": "遠程",
+      "tags": "ranged projectile04 green 30ft projectile poison 投射 毒彈"
+    },
+    "effects/遠程/Ranged_Projectile_Slash_Instant_001_001_Blue_30ft_1600x400.webm": {
+      "name": "遠程飛空斬擊・藍",
+      "category": "遠程",
+      "tags": "ranged projectile slash instant blue 30ft slash wave 劍氣 飛斬"
+    },
+    "effects/遠程/SwirlingLeaves01_01_Regular_GreenOrange_30ft_1600x400.webm": {
+      "name": "飛葉連射・綠橘",
+      "category": "遠程",
+      "tags": "swirling leaves01 green orange 30ft leaves nature 飛葉"
+    },
+    "effects/遠程/TemplateLineIce01_01_Regular_Blue_60ft_2800x400.webm": {
+      "name": "冰霜直線射線・60呎",
+      "category": "遠程",
+      "tags": "template line ice01 blue 60ft ice line cold 冰霜 直線"
+    },
+    "effects/遠程/Twilight_Ranged_01_Blue_30ft.webm": {
+      "name": "暮光飛彈・藍",
+      "category": "遠程",
+      "tags": "twilight ranged blue 30ft twilight ranged 暮光"
+    },
+    "effects/遠程/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm": {
+      "name": "真氣徒手擊 01 (遠程資料夾)",
+      "category": "近戰",
+      "tags": "unarmed strike blue magical01 unarmed punch monk 徒手 拳擊"
+    },
+    "effects/遠程/Void_Ranged_01_Purple_30ft.webm": {
+      "name": "虛空暗影箭 01",
+      "category": "遠程",
+      "tags": "void ranged purple 30ft void shadow 虛空 暗影"
+    },
+    "effects/遠程/Void_Ranged_02_Purple_30ft.webm": {
+      "name": "虛空暗影箭 02",
+      "category": "遠程",
+      "tags": "void ranged purple 30ft void shadow 虛空 暗影"
+    },
+    "effects/額外/DetectMagicCone_01_Regular_Blue_30ft_800x800.webm": {
+      "name": "偵測魔法・扇形掃描",
+      "category": "施放",
+      "tags": "detect magic cone blue 30ft detect magic cone 偵測魔法"
+    },
+    "effects/額外/Environment_Portal_Generic_01_Side_Loop_Purple.webm": {
+      "name": "異界傳送門・循環",
+      "category": "地形與環境",
+      "tags": "environment portal generic side loop purple portal 傳送門 常駐"
+    },
+    "effects/額外/Environment_Portal_Generic_01_Side_OneShot_Purple.webm": {
+      "name": "異界傳送門・開啟",
+      "category": "地形與環境",
+      "tags": "environment portal generic side one shot purple portal 傳送門"
+    },
+    "effects/額外/SmokePuffRing01_01_Regular_White_400x400.webm": {
+      "name": "圓環爆煙・白",
+      "category": "地形與環境",
+      "tags": "smoke puff ring01 white smoke ring 煙霧"
+    },
+    "effects/額外/SneakAttackText_01_Dark_Red_400x400.webm": {
+      "name": "偷襲字樣・暗紅",
+      "category": "狀態與表情",
+      "tags": "sneak attack text dark red sneak attack text rogue 偷襲"
+    },
+    "effects/額外/Soundwave01_01_Regular_Blue_600x600.webm": {
+      "name": "音波震盪波紋",
+      "category": "地形與環境",
+      "tags": "soundwave01 blue soundwave thunder 音波"
+    },
+    "effects/額外/SpiritGuardians_01_Light_BlueYellow_600x600.webm": {
+      "name": "靈體衛士・藍金光環",
+      "category": "光環與增益",
+      "tags": "spirit guardians light blue yellow spirit guardians 靈體衛士 常駐"
+    }
+  },
+  "sounds": {
+    "sounds/Gun.mp3": {
+      "name": "火槍擊發 01",
+      "category": "弓箭與槍械",
+      "tags": "gun gun firearm 槍 開火"
+    },
+    "sounds/abjuration-magic-sign-circle-complete.ogg": {
+      "name": "防護法陣・完整",
+      "category": "施法與法陣",
+      "tags": "abjuration magic sign circle complete magic sign 法陣 符文"
+    },
+    "sounds/abjuration-magic-sign-circle-intro-fade.ogg": {
+      "name": "防護法陣・淡入",
+      "category": "施法與法陣",
+      "tags": "abjuration magic sign circle intro fade magic sign 法陣 符文"
+    },
+    "sounds/abjuration-magic-sign-circle-intro.ogg": {
+      "name": "防護法陣・展開",
+      "category": "施法與法陣",
+      "tags": "abjuration magic sign circle intro magic sign 法陣 符文"
+    },
+    "sounds/abjuration-magic-sign-circle-loop.ogg": {
+      "name": "防護法陣・循環",
+      "category": "施法與法陣",
+      "tags": "abjuration magic sign circle loop magic sign 法陣 符文"
+    },
+    "sounds/abjuration-magic-sign-circle-outro.ogg": {
+      "name": "防護法陣・消散",
+      "category": "施法與法陣",
+      "tags": "abjuration magic sign circle outro magic sign 法陣 符文"
+    },
+    "sounds/abjuration-magic-sign-rune-complete.ogg": {
+      "name": "防護符文・完整",
+      "category": "施法與法陣",
+      "tags": "abjuration magic sign rune complete magic sign 法陣 符文"
+    },
+    "sounds/abjuration-magic-sign-rune-intro-fade.ogg": {
+      "name": "防護符文・淡入",
+      "category": "施法與法陣",
+      "tags": "abjuration magic sign rune intro fade magic sign 法陣 符文"
+    },
+    "sounds/abjuration-magic-sign-rune-intro.ogg": {
+      "name": "防護符文・展開",
+      "category": "施法與法陣",
+      "tags": "abjuration magic sign rune intro magic sign 法陣 符文"
+    },
+    "sounds/abjuration-magic-sign-rune-loop.ogg": {
+      "name": "防護符文・循環",
+      "category": "施法與法陣",
+      "tags": "abjuration magic sign rune loop magic sign 法陣 符文"
+    },
+    "sounds/abjuration-magic-sign-rune-outro.ogg": {
+      "name": "防護符文・消散",
+      "category": "施法與法陣",
+      "tags": "abjuration magic sign rune outro magic sign 法陣 符文"
+    },
+    "sounds/acid-splash-003-05ft.ogg": {
+      "name": "酸液飛濺・05ft",
+      "category": "元素與攻擊法術",
+      "tags": "acid splash 05ft acid splash 酸液"
+    },
+    "sounds/acid-splash-003-15ft.ogg": {
+      "name": "酸液飛濺・15ft",
+      "category": "元素與攻擊法術",
+      "tags": "acid splash 15ft acid splash 酸液"
+    },
+    "sounds/acid-splash-003-30ft.ogg": {
+      "name": "酸液飛濺・30ft",
+      "category": "元素與攻擊法術",
+      "tags": "acid splash 30ft acid splash 酸液"
+    },
+    "sounds/acid-splash-003-60ft.ogg": {
+      "name": "酸液飛濺・60ft",
+      "category": "元素與攻擊法術",
+      "tags": "acid splash 60ft acid splash 酸液"
+    },
+    "sounds/acid-splash-003-90ft.ogg": {
+      "name": "酸液飛濺・90ft",
+      "category": "元素與攻擊法術",
+      "tags": "acid splash 90ft acid splash 酸液"
+    },
+    "sounds/acid.mp3": {
+      "name": "酸液腐蝕",
+      "category": "元素與攻擊法術",
+      "tags": "acid acid 酸液"
+    },
+    "sounds/angry-noises-1.mp3": {
+      "name": "憤怒怒吼 01",
+      "category": "人物與動作",
+      "tags": "angry noises 1 angry 憤怒"
+    },
+    "sounds/angry-noises-2.mp3": {
+      "name": "憤怒怒吼 02",
+      "category": "人物與動作",
+      "tags": "angry noises 2 angry 憤怒"
+    },
+    "sounds/ardor-exsurge-commanding.ogg": {
+      "name": "烈焰詠唱・熾熱覺醒・威嚴",
+      "category": "咒語詠唱",
+      "tags": "ardor exsurge commanding chant incantation fire 詠唱 咒語"
+    },
+    "sounds/ardor-exsurge-rushed.ogg": {
+      "name": "烈焰詠唱・熾熱覺醒・急促",
+      "category": "咒語詠唱",
+      "tags": "ardor exsurge rushed chant incantation fire 詠唱 咒語"
+    },
+    "sounds/ardor-exsurge-slow.ogg": {
+      "name": "烈焰詠唱・熾熱覺醒・緩慢",
+      "category": "咒語詠唱",
+      "tags": "ardor exsurge slow chant incantation fire 詠唱 咒語"
+    },
+    "sounds/ardor-exsurge-whisper.ogg": {
+      "name": "烈焰詠唱・熾熱覺醒・低語",
+      "category": "咒語詠唱",
+      "tags": "ardor exsurge whisper chant incantation fire 詠唱 咒語"
+    },
+    "sounds/armorhit.mp3": {
+      "name": "護甲受擊鏗鏘",
+      "category": "近戰與打擊",
+      "tags": "armorhit armor hit 護甲 命中"
+    },
+    "sounds/arms-of-hadar-00.ogg": {
+      "name": "哈達之臂",
+      "category": "元素與攻擊法術",
+      "tags": "arms of hadar hadar necrotic shadow 暗影 觸手"
+    },
+    "sounds/arrow-fly-by-1.mp3": {
+      "name": "箭矢破空飛過 01",
+      "category": "弓箭與槍械",
+      "tags": "arrow fly by 1 arrow fly 箭"
+    },
+    "sounds/arrow-fly-by-2.mp3": {
+      "name": "箭矢破空飛過 02",
+      "category": "弓箭與槍械",
+      "tags": "arrow fly by 2 arrow fly 箭"
+    },
+    "sounds/arrow-fly-by-3.mp3": {
+      "name": "箭矢破空飛過 03",
+      "category": "弓箭與槍械",
+      "tags": "arrow fly by 3 arrow fly 箭"
+    },
+    "sounds/arrow-impact-1.mp3": {
+      "name": "箭矢命中釘入 01",
+      "category": "弓箭與槍械",
+      "tags": "arrow impact 1 arrow impact 箭 命中"
+    },
+    "sounds/arrow-impact-2.mp3": {
+      "name": "箭矢命中釘入 02",
+      "category": "弓箭與槍械",
+      "tags": "arrow impact 2 arrow impact 箭 命中"
+    },
+    "sounds/arrow-impact-3.mp3": {
+      "name": "箭矢命中釘入 03",
+      "category": "弓箭與槍械",
+      "tags": "arrow impact 3 arrow impact 箭 命中"
+    },
+    "sounds/arrow-impact-4.mp3": {
+      "name": "箭矢命中釘入 04",
+      "category": "弓箭與槍械",
+      "tags": "arrow impact 4 arrow impact 箭 命中"
+    },
+    "sounds/arrow-impact-5.mp3": {
+      "name": "箭矢命中釘入 05",
+      "category": "弓箭與槍械",
+      "tags": "arrow impact 5 arrow impact 箭 命中"
+    },
+    "sounds/arrow.mp3": {
+      "name": "弓箭射出",
+      "category": "弓箭與槍械",
+      "tags": "arrow arrow bow 箭 弓箭"
+    },
+    "sounds/attack.mp3": {
+      "name": "俐落揮擊",
+      "category": "近戰與打擊",
+      "tags": "attack melee hit 近戰"
+    },
+    "sounds/bardicInspiration-layer-keyOfC-001.ogg": {
+      "name": "吟遊詩人激勵・和弦",
+      "category": "施法與法陣",
+      "tags": "bardic inspiration layer key of c bard inspiration 激勵"
+    },
+    "sounds/battle-cry-1.mp3": {
+      "name": "戰吼吶喊 01",
+      "category": "人物與動作",
+      "tags": "battle cry 1 battle cry 戰吼 吶喊"
+    },
+    "sounds/battle-cry-2.mp3": {
+      "name": "戰吼吶喊 02",
+      "category": "人物與動作",
+      "tags": "battle cry 2 battle cry 戰吼 吶喊"
+    },
+    "sounds/battle-cry-3.mp3": {
+      "name": "戰吼吶喊 03",
+      "category": "人物與動作",
+      "tags": "battle cry 3 battle cry 戰吼 吶喊"
+    },
+    "sounds/battle-cry-4.mp3": {
+      "name": "戰吼吶喊 04",
+      "category": "人物與動作",
+      "tags": "battle cry 4 battle cry 戰吼 吶喊"
+    },
+    "sounds/battle-cry-5.mp3": {
+      "name": "戰吼吶喊 05",
+      "category": "人物與動作",
+      "tags": "battle cry 5 battle cry 戰吼 吶喊"
+    },
+    "sounds/battle-cry-6.mp3": {
+      "name": "戰吼吶喊 06",
+      "category": "人物與動作",
+      "tags": "battle cry 6 battle cry 戰吼 吶喊"
+    },
+    "sounds/bear-groan-1.mp3": {
+      "name": "巨熊低吼 01",
+      "category": "怪物與野獸",
+      "tags": "bear groan 1 bear 熊"
+    },
+    "sounds/bear-groan-2.mp3": {
+      "name": "巨熊低吼 02",
+      "category": "怪物與野獸",
+      "tags": "bear groan 2 bear 熊"
+    },
+    "sounds/bear-groan-3.mp3": {
+      "name": "巨熊低吼 03",
+      "category": "怪物與野獸",
+      "tags": "bear groan 3 bear 熊"
+    },
+    "sounds/beating-wings-small-001.ogg": {
+      "name": "小翼拍動飛行",
+      "category": "怪物與野獸",
+      "tags": "beating wings small wings fly 翅膀"
+    },
+    "sounds/bite.mp3": {
+      "name": "猛獸啃咬",
+      "category": "近戰與打擊",
+      "tags": "bite melee hit 近戰"
+    },
+    "sounds/blacksmith-1.mp3": {
+      "name": "鐵匠打鐵叮噹 01",
+      "category": "道具與場景",
+      "tags": "blacksmith 1 blacksmith forge 打鐵 鐵匠"
+    },
+    "sounds/blacksmith-2.mp3": {
+      "name": "鐵匠打鐵叮噹 02",
+      "category": "道具與場景",
+      "tags": "blacksmith 2 blacksmith forge 打鐵 鐵匠"
+    },
+    "sounds/blacksmith-3.mp3": {
+      "name": "鐵匠打鐵叮噹 03",
+      "category": "道具與場景",
+      "tags": "blacksmith 3 blacksmith forge 打鐵 鐵匠"
+    },
+    "sounds/bless-v1-001.ogg": {
+      "name": "祝福術 01",
+      "category": "施法與法陣",
+      "tags": "bless bless buff 祝福"
+    },
+    "sounds/bless-v1-002.ogg": {
+      "name": "祝福術 02",
+      "category": "施法與法陣",
+      "tags": "bless bless buff 祝福"
+    },
+    "sounds/bless-v1-003.ogg": {
+      "name": "祝福術 03",
+      "category": "施法與法陣",
+      "tags": "bless bless buff 祝福"
+    },
+    "sounds/bless-v1-004.ogg": {
+      "name": "祝福術 04",
+      "category": "施法與法陣",
+      "tags": "bless bless buff 祝福"
+    },
+    "sounds/bless-v1-005.ogg": {
+      "name": "祝福術 05",
+      "category": "施法與法陣",
+      "tags": "bless 005 bless buff 祝福"
+    },
+    "sounds/bloodscream.mp3": {
+      "name": "嗜血尖嘯",
+      "category": "怪物與野獸",
+      "tags": "bloodscream scream monster 尖嘯"
+    },
+    "sounds/boon-001-01.ogg": {
+      "name": "增益祝福 01",
+      "category": "施法與法陣",
+      "tags": "boon boon buff 增益"
+    },
+    "sounds/boon-002-01.ogg": {
+      "name": "增益祝福 02",
+      "category": "施法與法陣",
+      "tags": "boon boon buff 增益"
+    },
+    "sounds/boon-003-01.ogg": {
+      "name": "增益祝福 03",
+      "category": "施法與法陣",
+      "tags": "boon boon buff 增益"
+    },
+    "sounds/boon-004-01.ogg": {
+      "name": "增益祝福 04",
+      "category": "施法與法陣",
+      "tags": "boon boon buff 增益"
+    },
+    "sounds/boon-005-01.ogg": {
+      "name": "增益祝福 05",
+      "category": "施法與法陣",
+      "tags": "boon 005 boon buff 增益"
+    },
+    "sounds/boon-006-01.ogg": {
+      "name": "增益祝福 06",
+      "category": "施法與法陣",
+      "tags": "boon 006 boon buff 增益"
+    },
+    "sounds/breath-attack-small-cold-001.ogg": {
+      "name": "小型吐息・寒冰",
+      "category": "怪物與野獸",
+      "tags": "breath attack small cold breath cold dragon 吐息 冰"
+    },
+    "sounds/breath-attack-small-fire-001.ogg": {
+      "name": "小型吐息・烈焰",
+      "category": "怪物與野獸",
+      "tags": "breath attack small fire breath fire dragon 吐息 火"
+    },
+    "sounds/breathein.mp3": {
+      "name": "深吸一口氣",
+      "category": "人物與動作",
+      "tags": "breathein breathe 呼吸"
+    },
+    "sounds/burning-hands-01.ogg": {
+      "name": "燃燒之手",
+      "category": "元素與攻擊法術",
+      "tags": "burning hands burning hands fire 火焰"
+    },
+    "sounds/burrow-breach-001-03.ogg": {
+      "name": "破土鑽出",
+      "category": "怪物與野獸",
+      "tags": "burrow breach burrow ground 鑽地 破土"
+    },
+    "sounds/burrow-ranged-001-05ft-03.ogg": {
+      "name": "地底潛行推進・05ft",
+      "category": "怪物與野獸",
+      "tags": "burrow ranged 05ft burrow tunnel 鑽地 潛行"
+    },
+    "sounds/burrow-ranged-001-15ft-03.ogg": {
+      "name": "地底潛行推進・15ft",
+      "category": "怪物與野獸",
+      "tags": "burrow ranged 15ft burrow tunnel 鑽地 潛行"
+    },
+    "sounds/burrow-ranged-001-30ft-03.ogg": {
+      "name": "地底潛行推進・30ft",
+      "category": "怪物與野獸",
+      "tags": "burrow ranged 30ft burrow tunnel 鑽地 潛行"
+    },
+    "sounds/burrow-ranged-001-60ft-03.ogg": {
+      "name": "地底潛行推進・60ft",
+      "category": "怪物與野獸",
+      "tags": "burrow ranged 60ft burrow tunnel 鑽地 潛行"
+    },
+    "sounds/burrow-ranged-001-90ft-03.ogg": {
+      "name": "地底潛行推進・90ft",
+      "category": "怪物與野獸",
+      "tags": "burrow ranged 90ft burrow tunnel 鑽地 潛行"
+    },
+    "sounds/burstmagic.mp3": {
+      "name": "魔力驟爆",
+      "category": "施法與法陣",
+      "tags": "burstmagic magic 魔法"
+    },
+    "sounds/call-lightning-001.ogg": {
+      "name": "召雷術",
+      "category": "元素與攻擊法術",
+      "tags": "call lightning call lightning thunder 召雷 閃電"
+    },
+    "sounds/cast-earth-03.ogg": {
+      "name": "大地施法",
+      "category": "施法與法陣",
+      "tags": "cast earth earth 大地 施法"
+    },
+    "sounds/cast-fire-03.ogg": {
+      "name": "烈焰施法",
+      "category": "施法與法陣",
+      "tags": "cast fire fire 火 施法"
+    },
+    "sounds/cast-fire-side-03.ogg": {
+      "name": "烈焰側向施法",
+      "category": "施法與法陣",
+      "tags": "cast fire side fire 火 施法"
+    },
+    "sounds/cast-generic-001-01.ogg": {
+      "name": "通用施法B 01",
+      "category": "施法與法陣",
+      "tags": "cast generic cast magic 施法"
+    },
+    "sounds/cast-generic-001-03.ogg": {
+      "name": "通用施法B 03",
+      "category": "施法與法陣",
+      "tags": "cast generic cast magic 施法"
+    },
+    "sounds/cast-generic-01.ogg": {
+      "name": "通用施法 01",
+      "category": "施法與法陣",
+      "tags": "cast generic cast magic 施法"
+    },
+    "sounds/cast-generic-02.ogg": {
+      "name": "通用施法 02",
+      "category": "施法與法陣",
+      "tags": "cast generic cast magic 施法"
+    },
+    "sounds/cast-generic-03.ogg": {
+      "name": "通用施法 03",
+      "category": "施法與法陣",
+      "tags": "cast generic cast magic 施法"
+    },
+    "sounds/cast-generic-04.ogg": {
+      "name": "通用施法 04",
+      "category": "施法與法陣",
+      "tags": "cast generic cast magic 施法"
+    },
+    "sounds/cast-generic-05.ogg": {
+      "name": "通用施法 05",
+      "category": "施法與法陣",
+      "tags": "cast generic 05 cast magic 施法"
+    },
+    "sounds/cast-sound-03.ogg": {
+      "name": "音波施法",
+      "category": "施法與法陣",
+      "tags": "cast sound sound thunder 音波 施法"
+    },
+    "sounds/cast-water-03.ogg": {
+      "name": "水流施法",
+      "category": "施法與法陣",
+      "tags": "cast water water 水 施法"
+    },
+    "sounds/chain-lightning-secondary-strike-5ft-00.ogg": {
+      "name": "連鎖閃電・彈跳 01",
+      "category": "元素與攻擊法術",
+      "tags": "chain lightning secondary strike 5ft chain lightning 連鎖閃電"
+    },
+    "sounds/chain-lightning-secondary-strike-5ft-01.ogg": {
+      "name": "連鎖閃電・彈跳 02",
+      "category": "元素與攻擊法術",
+      "tags": "chain lightning secondary strike 5ft chain lightning 連鎖閃電"
+    },
+    "sounds/chain-lightning-secondary-strike-5ft-02.ogg": {
+      "name": "連鎖閃電・彈跳 03",
+      "category": "元素與攻擊法術",
+      "tags": "chain lightning secondary strike 5ft chain lightning 連鎖閃電"
+    },
+    "sounds/chain-lightning-secondary-strike-5ft-03.ogg": {
+      "name": "連鎖閃電・彈跳 04",
+      "category": "元素與攻擊法術",
+      "tags": "chain lightning secondary strike 5ft chain lightning 連鎖閃電"
+    },
+    "sounds/chain-lightning-secondary-strike-5ft-04.ogg": {
+      "name": "連鎖閃電・彈跳 05",
+      "category": "元素與攻擊法術",
+      "tags": "chain lightning secondary strike 5ft chain lightning 連鎖閃電"
+    },
+    "sounds/clawattack.mp3": {
+      "name": "利爪揮抓",
+      "category": "近戰與打擊",
+      "tags": "clawattack melee hit 近戰"
+    },
+    "sounds/concrema-omnia-commanding.ogg": {
+      "name": "烈焰詠唱・焚盡萬物・威嚴",
+      "category": "咒語詠唱",
+      "tags": "concrema omnia commanding chant incantation fire 詠唱 咒語"
+    },
+    "sounds/concrema-omnia-rushed.ogg": {
+      "name": "烈焰詠唱・焚盡萬物・急促",
+      "category": "咒語詠唱",
+      "tags": "concrema omnia rushed chant incantation fire 詠唱 咒語"
+    },
+    "sounds/concrema-omnia-slow.ogg": {
+      "name": "烈焰詠唱・焚盡萬物・緩慢",
+      "category": "咒語詠唱",
+      "tags": "concrema omnia slow chant incantation fire 詠唱 咒語"
+    },
+    "sounds/concrema-omnia-whisper.ogg": {
+      "name": "烈焰詠唱・焚盡萬物・低語",
+      "category": "咒語詠唱",
+      "tags": "concrema omnia whisper chant incantation fire 詠唱 咒語"
+    },
+    "sounds/cone-of-cold-00.ogg": {
+      "name": "寒冰錐",
+      "category": "元素與攻擊法術",
+      "tags": "cone of cold cone cold ice 寒冰錐"
+    },
+    "sounds/conjuration-magic-sign-circle-complete.ogg": {
+      "name": "咒法法陣・完整",
+      "category": "施法與法陣",
+      "tags": "conjuration magic sign circle complete magic sign 法陣 符文"
+    },
+    "sounds/conjuration-magic-sign-circle-intro-fade.ogg": {
+      "name": "咒法法陣・淡入",
+      "category": "施法與法陣",
+      "tags": "conjuration magic sign circle intro fade magic sign 法陣 符文"
+    },
+    "sounds/conjuration-magic-sign-circle-intro.ogg": {
+      "name": "咒法法陣・展開",
+      "category": "施法與法陣",
+      "tags": "conjuration magic sign circle intro magic sign 法陣 符文"
+    },
+    "sounds/conjuration-magic-sign-circle-loop.ogg": {
+      "name": "咒法法陣・循環",
+      "category": "施法與法陣",
+      "tags": "conjuration magic sign circle loop magic sign 法陣 符文"
+    },
+    "sounds/conjuration-magic-sign-circle-outro.ogg": {
+      "name": "咒法法陣・消散",
+      "category": "施法與法陣",
+      "tags": "conjuration magic sign circle outro magic sign 法陣 符文"
+    },
+    "sounds/conjuration-magic-sign-rune-complete.ogg": {
+      "name": "咒法符文・完整",
+      "category": "施法與法陣",
+      "tags": "conjuration magic sign rune complete magic sign 法陣 符文"
+    },
+    "sounds/conjuration-magic-sign-rune-intro-fade.ogg": {
+      "name": "咒法符文・淡入",
+      "category": "施法與法陣",
+      "tags": "conjuration magic sign rune intro fade magic sign 法陣 符文"
+    },
+    "sounds/conjuration-magic-sign-rune-intro.ogg": {
+      "name": "咒法符文・展開",
+      "category": "施法與法陣",
+      "tags": "conjuration magic sign rune intro magic sign 法陣 符文"
+    },
+    "sounds/conjuration-magic-sign-rune-loop.ogg": {
+      "name": "咒法符文・循環",
+      "category": "施法與法陣",
+      "tags": "conjuration magic sign rune loop magic sign 法陣 符文"
+    },
+    "sounds/conjuration-magic-sign-rune-outro.ogg": {
+      "name": "咒法符文・消散",
+      "category": "施法與法陣",
+      "tags": "conjuration magic sign rune outro magic sign 法陣 符文"
+    },
+    "sounds/consumable-consume-drink-sip-polite-01.ogg": {
+      "name": "飲用餐飲・小口啜飲",
+      "category": "道具與場景",
+      "tags": "consumable consume drink sip polite drink potion 喝藥水"
+    },
+    "sounds/consumable-consume-food-bite-soft-01.ogg": {
+      "name": "進食・咬一口",
+      "category": "道具與場景",
+      "tags": "consumable consume food bite soft food bite 吃東西"
+    },
+    "sounds/consumable-consume-food-chew-soft-01.ogg": {
+      "name": "進食・咀嚼",
+      "category": "道具與場景",
+      "tags": "consumable consume food chew soft food chew 吃東西"
+    },
+    "sounds/consumable-consume-food-swallow-masc-01.ogg": {
+      "name": "進食・吞嚥",
+      "category": "道具與場景",
+      "tags": "consumable consume food swallow masc swallow drink 吞嚥"
+    },
+    "sounds/consumable-open-bag-zip-01.ogg": {
+      "name": "拉開背包拉鍊",
+      "category": "道具與場景",
+      "tags": "consumable open bag zip bag pouch 背包"
+    },
+    "sounds/consumable-open-glassbottle-twistcap-01.ogg": {
+      "name": "轉開玻璃藥瓶",
+      "category": "道具與場景",
+      "tags": "consumable open glassbottle twistcap bottle potion 藥瓶"
+    },
+    "sounds/consumable-reaction-ahh-masc-01.ogg": {
+      "name": "喝完舒暢嘆氣",
+      "category": "道具與場景",
+      "tags": "consumable reaction ahh masc drink ahh 藥水"
+    },
+    "sounds/cork-bottle-002.ogg": {
+      "name": "拔開軟木塞",
+      "category": "道具與場景",
+      "tags": "cork bottle cork bottle potion 軟木塞 藥水"
+    },
+    "sounds/cow-moo-1.mp3": {
+      "name": "牛哞聲 01",
+      "category": "怪物與野獸",
+      "tags": "cow moo 1 cow 牛"
+    },
+    "sounds/cow-moo-2.mp3": {
+      "name": "牛哞聲 02",
+      "category": "怪物與野獸",
+      "tags": "cow moo 2 cow 牛"
+    },
+    "sounds/cow-moo-3.mp3": {
+      "name": "牛哞聲 03",
+      "category": "怪物與野獸",
+      "tags": "cow moo 3 cow 牛"
+    },
+    "sounds/create-bonfire-001.ogg": {
+      "name": "創造篝火 01",
+      "category": "元素與攻擊法術",
+      "tags": "create bonfire bonfire fire 篝火 火焰"
+    },
+    "sounds/create-bonfire-002.ogg": {
+      "name": "創造篝火 02",
+      "category": "元素與攻擊法術",
+      "tags": "create bonfire bonfire fire 篝火 火焰"
+    },
+    "sounds/creatureroar.mp3": {
+      "name": "異獸嘶吼",
+      "category": "怪物與野獸",
+      "tags": "creatureroar creature roar 怪物 咆哮"
+    },
+    "sounds/creepybite.mp3": {
+      "name": "詭異噬咬",
+      "category": "怪物與野獸",
+      "tags": "creepybite creepy bite 啃咬"
+    },
+    "sounds/crossbow.mp3": {
+      "name": "十字弩發射",
+      "category": "弓箭與槍械",
+      "tags": "crossbow crossbow 弩 十字弩"
+    },
+    "sounds/cure-wounds-00.ogg": {
+      "name": "治療傷口",
+      "category": "施法與法陣",
+      "tags": "cure wounds cure wounds heal 治療"
+    },
+    "sounds/cutinflesh.mp3": {
+      "name": "刀刃砍肉",
+      "category": "近戰與打擊",
+      "tags": "cutinflesh melee hit 近戰"
+    },
+    "sounds/dagger1.mp3": {
+      "name": "匕首突刺 01",
+      "category": "近戰與打擊",
+      "tags": "dagger1 dagger 匕首"
+    },
+    "sounds/dagger2.mp3": {
+      "name": "匕首突刺 02",
+      "category": "近戰與打擊",
+      "tags": "dagger2 dagger 匕首"
+    },
+    "sounds/dagger3.mp3": {
+      "name": "匕首突刺 03",
+      "category": "近戰與打擊",
+      "tags": "dagger3 dagger 匕首"
+    },
+    "sounds/dancing-lights-00.ogg": {
+      "name": "舞光術 01",
+      "category": "施法與法陣",
+      "tags": "dancing lights dancing lights 舞光術"
+    },
+    "sounds/dancing-lights-01.ogg": {
+      "name": "舞光術 02",
+      "category": "施法與法陣",
+      "tags": "dancing lights dancing lights 舞光術"
+    },
+    "sounds/dancing-lights-02.ogg": {
+      "name": "舞光術 03",
+      "category": "施法與法陣",
+      "tags": "dancing lights dancing lights 舞光術"
+    },
+    "sounds/dancing-lights-03.ogg": {
+      "name": "舞光術 04",
+      "category": "施法與法陣",
+      "tags": "dancing lights dancing lights 舞光術"
+    },
+    "sounds/dancing-lights-04.ogg": {
+      "name": "舞光術 05",
+      "category": "施法與法陣",
+      "tags": "dancing lights dancing lights 舞光術"
+    },
+    "sounds/dark.mp3": {
+      "name": "暗影籠罩",
+      "category": "元素與攻擊法術",
+      "tags": "dark dark shadow 暗影"
+    },
+    "sounds/darkrelease.mp3": {
+      "name": "暗影釋放 01",
+      "category": "元素與攻擊法術",
+      "tags": "darkrelease dark shadow 暗影"
+    },
+    "sounds/darkrelease2.mp3": {
+      "name": "暗影釋放 02",
+      "category": "元素與攻擊法術",
+      "tags": "darkrelease2 dark shadow 暗影"
+    },
+    "sounds/death1.mp3": {
+      "name": "倒地瀕死哀嚎 01",
+      "category": "人物與動作",
+      "tags": "death1 death scream 死亡 慘叫"
+    },
+    "sounds/death2.mp3": {
+      "name": "倒地瀕死哀嚎 02",
+      "category": "人物與動作",
+      "tags": "death2 death scream 死亡 慘叫"
+    },
+    "sounds/death3.mp3": {
+      "name": "倒地瀕死哀嚎 03",
+      "category": "人物與動作",
+      "tags": "death3 death scream 死亡 慘叫"
+    },
+    "sounds/detect-magic-001.ogg": {
+      "name": "偵測魔法 02",
+      "category": "施法與法陣",
+      "tags": "detect magic detect magic 偵測魔法"
+    },
+    "sounds/detect.mp3": {
+      "name": "魔法偵測 01",
+      "category": "施法與法陣",
+      "tags": "detect detect 偵測"
+    },
+    "sounds/detectweird.mp3": {
+      "name": "詭異靈感偵測",
+      "category": "施法與法陣",
+      "tags": "detectweird detect weird 偵測"
+    },
+    "sounds/dissonant-whispers-001-03.ogg": {
+      "name": "不諧低語 01",
+      "category": "元素與攻擊法術",
+      "tags": "dissonant whispers dissonant whispers psychic 心靈 低語"
+    },
+    "sounds/dissonant-whispers-002.ogg": {
+      "name": "不諧低語 02",
+      "category": "元素與攻擊法術",
+      "tags": "dissonant whispers dissonant whispers psychic 心靈 低語"
+    },
+    "sounds/dissonant-whispers-003-03.ogg": {
+      "name": "不諧低語 03",
+      "category": "元素與攻擊法術",
+      "tags": "dissonant whispers dissonant whispers psychic 心靈 低語"
+    },
+    "sounds/dissonant-whispers-004-03.ogg": {
+      "name": "不諧低語 04",
+      "category": "元素與攻擊法術",
+      "tags": "dissonant whispers dissonant whispers psychic 心靈 低語"
+    },
+    "sounds/divination-magic-sign-circle-complete.ogg": {
+      "name": "預言法陣・完整",
+      "category": "施法與法陣",
+      "tags": "divination magic sign circle complete magic sign 法陣 符文"
+    },
+    "sounds/divination-magic-sign-circle-intro-fade.ogg": {
+      "name": "預言法陣・淡入",
+      "category": "施法與法陣",
+      "tags": "divination magic sign circle intro fade magic sign 法陣 符文"
+    },
+    "sounds/divination-magic-sign-circle-intro.ogg": {
+      "name": "預言法陣・展開",
+      "category": "施法與法陣",
+      "tags": "divination magic sign circle intro magic sign 法陣 符文"
+    },
+    "sounds/divination-magic-sign-circle-loop.ogg": {
+      "name": "預言法陣・循環",
+      "category": "施法與法陣",
+      "tags": "divination magic sign circle loop magic sign 法陣 符文"
+    },
+    "sounds/divination-magic-sign-circle-outro.ogg": {
+      "name": "預言法陣・消散",
+      "category": "施法與法陣",
+      "tags": "divination magic sign circle outro magic sign 法陣 符文"
+    },
+    "sounds/divination-magic-sign-rune-complete.ogg": {
+      "name": "預言符文・完整",
+      "category": "施法與法陣",
+      "tags": "divination magic sign rune complete magic sign 法陣 符文"
+    },
+    "sounds/divination-magic-sign-rune-intro-fade.ogg": {
+      "name": "預言符文・淡入",
+      "category": "施法與法陣",
+      "tags": "divination magic sign rune intro fade magic sign 法陣 符文"
+    },
+    "sounds/divination-magic-sign-rune-intro.ogg": {
+      "name": "預言符文・展開",
+      "category": "施法與法陣",
+      "tags": "divination magic sign rune intro magic sign 法陣 符文"
+    },
+    "sounds/divination-magic-sign-rune-loop.ogg": {
+      "name": "預言符文・循環",
+      "category": "施法與法陣",
+      "tags": "divination magic sign rune loop magic sign 法陣 符文"
+    },
+    "sounds/divination-magic-sign-rune-outro.ogg": {
+      "name": "預言符文・消散",
+      "category": "施法與法陣",
+      "tags": "divination magic sign rune outro magic sign 法陣 符文"
+    },
+    "sounds/divine-smite-caster-01.ogg": {
+      "name": "至聖斬・蓄能",
+      "category": "施法與法陣",
+      "tags": "divine smite caster divine smite paladin 至聖斬"
+    },
+    "sounds/divine-smite-target-01.ogg": {
+      "name": "至聖斬・重擊",
+      "category": "施法與法陣",
+      "tags": "divine smite target divine smite paladin 至聖斬"
+    },
+    "sounds/dog-howl-1.mp3": {
+      "name": "犬嚎 01",
+      "category": "怪物與野獸",
+      "tags": "dog howl 1 dog 狗"
+    },
+    "sounds/dog-howl-2.mp3": {
+      "name": "犬嚎 02",
+      "category": "怪物與野獸",
+      "tags": "dog howl 2 dog 狗"
+    },
+    "sounds/donkey-1.mp3": {
+      "name": "驢叫聲",
+      "category": "怪物與野獸",
+      "tags": "donkey 1 donkey 驢"
+    },
+    "sounds/door-close-1.mp3": {
+      "name": "重門關閉 01",
+      "category": "道具與場景",
+      "tags": "door close 1 door close 關門"
+    },
+    "sounds/door-close-2.mp3": {
+      "name": "重門關閉 02",
+      "category": "道具與場景",
+      "tags": "door close 2 door close 關門"
+    },
+    "sounds/door-open-1.mp3": {
+      "name": "重門打開 01",
+      "category": "道具與場景",
+      "tags": "door open 1 door open 開門"
+    },
+    "sounds/door-open-2.mp3": {
+      "name": "重門打開 02",
+      "category": "道具與場景",
+      "tags": "door open 2 door open 開門"
+    },
+    "sounds/door-open-3.mp3": {
+      "name": "重門打開 03",
+      "category": "道具與場景",
+      "tags": "door open 3 door open 開門"
+    },
+    "sounds/dragon-roar-small-001.ogg": {
+      "name": "幼龍低吼",
+      "category": "怪物與野獸",
+      "tags": "dragon roar small dragon roar 龍 吼叫"
+    },
+    "sounds/dragonroar.mp3": {
+      "name": "巨龍咆哮",
+      "category": "怪物與野獸",
+      "tags": "dragonroar dragon roar 龍 咆哮"
+    },
+    "sounds/drawblade.mp3": {
+      "name": "拔刃出鞘 02",
+      "category": "近戰與打擊",
+      "tags": "drawblade blade draw 拔刀"
+    },
+    "sounds/drink-liquid-002.ogg": {
+      "name": "咕嚕飲用藥水",
+      "category": "道具與場景",
+      "tags": "drink liquid drink potion 喝藥水"
+    },
+    "sounds/eldritch-blast-001.ogg": {
+      "name": "魔能爆 01",
+      "category": "元素與攻擊法術",
+      "tags": "eldritch blast eldritch blast warlock 魔能爆"
+    },
+    "sounds/eldritch-blast-002.ogg": {
+      "name": "魔能爆 02",
+      "category": "元素與攻擊法術",
+      "tags": "eldritch blast eldritch blast warlock 魔能爆"
+    },
+    "sounds/eldritch-blast-003.ogg": {
+      "name": "魔能爆 03",
+      "category": "元素與攻擊法術",
+      "tags": "eldritch blast eldritch blast warlock 魔能爆"
+    },
+    "sounds/eldritch-blast-004.ogg": {
+      "name": "魔能爆 04",
+      "category": "元素與攻擊法術",
+      "tags": "eldritch blast eldritch blast warlock 魔能爆"
+    },
+    "sounds/eldritch-blast-005.ogg": {
+      "name": "魔能爆 05",
+      "category": "元素與攻擊法術",
+      "tags": "eldritch blast 005 eldritch blast warlock 魔能爆"
+    },
+    "sounds/energy.mp3": {
+      "name": "能量匯聚脈動",
+      "category": "元素與攻擊法術",
+      "tags": "energy energy 能量"
+    },
+    "sounds/energyhit.mp3": {
+      "name": "能量重擊命中",
+      "category": "元素與攻擊法術",
+      "tags": "energyhit energy hit 能量 命中"
+    },
+    "sounds/entangle-intro.ogg": {
+      "name": "糾纏術・藤蔓竄出",
+      "category": "元素與攻擊法術",
+      "tags": "entangle intro entangle vine nature 糾纏 藤蔓"
+    },
+    "sounds/entangle-outro.ogg": {
+      "name": "糾纏術・藤蔓退散",
+      "category": "元素與攻擊法術",
+      "tags": "entangle outro entangle vine nature 糾纏 結束"
+    },
+    "sounds/exuro-invictum-commanding.ogg": {
+      "name": "烈焰詠唱・不滅焦炎・威嚴",
+      "category": "咒語詠唱",
+      "tags": "exuro invictum commanding chant incantation fire 詠唱 咒語"
+    },
+    "sounds/exuro-invictum-rushed.ogg": {
+      "name": "烈焰詠唱・不滅焦炎・急促",
+      "category": "咒語詠唱",
+      "tags": "exuro invictum rushed chant incantation fire 詠唱 咒語"
+    },
+    "sounds/exuro-invictum-slow.ogg": {
+      "name": "烈焰詠唱・不滅焦炎・緩慢",
+      "category": "咒語詠唱",
+      "tags": "exuro invictum slow chant incantation fire 詠唱 咒語"
+    },
+    "sounds/exuro-invictum-whisper.ogg": {
+      "name": "烈焰詠唱・不滅焦炎・低語",
+      "category": "咒語詠唱",
+      "tags": "exuro invictum whisper chant incantation fire 詠唱 咒語"
+    },
+    "sounds/fight-yells-1.mp3": {
+      "name": "搏鬥喝聲 01",
+      "category": "人物與動作",
+      "tags": "fight yells 1 fight yell 戰鬥 喝聲"
+    },
+    "sounds/fight-yells-2.mp3": {
+      "name": "搏鬥喝聲 02",
+      "category": "人物與動作",
+      "tags": "fight yells 2 fight yell 戰鬥 喝聲"
+    },
+    "sounds/fire-1.mp3": {
+      "name": "烈焰燃燒B 01",
+      "category": "元素與攻擊法術",
+      "tags": "fire 1 fire flame 火 火焰"
+    },
+    "sounds/fire-2.mp3": {
+      "name": "烈焰燃燒B 02",
+      "category": "元素與攻擊法術",
+      "tags": "fire 2 fire flame 火 火焰"
+    },
+    "sounds/fire-3.mp3": {
+      "name": "烈焰燃燒B 03",
+      "category": "元素與攻擊法術",
+      "tags": "fire 3 fire flame 火 火焰"
+    },
+    "sounds/fire-bolt-001-05ft.ogg": {
+      "name": "火焰箭 1・05ft",
+      "category": "元素與攻擊法術",
+      "tags": "fire bolt 05ft fire bolt 火焰箭"
+    },
+    "sounds/fire-bolt-001-15ft.ogg": {
+      "name": "火焰箭 1・15ft",
+      "category": "元素與攻擊法術",
+      "tags": "fire bolt 15ft fire bolt 火焰箭"
+    },
+    "sounds/fire-bolt-001-30ft.ogg": {
+      "name": "火焰箭 1・30ft",
+      "category": "元素與攻擊法術",
+      "tags": "fire bolt 30ft fire bolt 火焰箭"
+    },
+    "sounds/fire-bolt-001-60ft.ogg": {
+      "name": "火焰箭 1・60ft",
+      "category": "元素與攻擊法術",
+      "tags": "fire bolt 60ft fire bolt 火焰箭"
+    },
+    "sounds/fire-bolt-001-90ft.ogg": {
+      "name": "火焰箭 1・90ft",
+      "category": "元素與攻擊法術",
+      "tags": "fire bolt 90ft fire bolt 火焰箭"
+    },
+    "sounds/fire-bolt-002-05ft.ogg": {
+      "name": "火焰箭 2・05ft",
+      "category": "元素與攻擊法術",
+      "tags": "fire bolt 05ft fire bolt 火焰箭"
+    },
+    "sounds/fire-bolt-002-15ft.ogg": {
+      "name": "火焰箭 2・15ft",
+      "category": "元素與攻擊法術",
+      "tags": "fire bolt 15ft fire bolt 火焰箭"
+    },
+    "sounds/fire-bolt-002-30ft.ogg": {
+      "name": "火焰箭 2・30ft",
+      "category": "元素與攻擊法術",
+      "tags": "fire bolt 30ft fire bolt 火焰箭"
+    },
+    "sounds/fire-bolt-002-60ft.ogg": {
+      "name": "火焰箭 2・60ft",
+      "category": "元素與攻擊法術",
+      "tags": "fire bolt 60ft fire bolt 火焰箭"
+    },
+    "sounds/fire-bolt-002-90ft.ogg": {
+      "name": "火焰箭 2・90ft",
+      "category": "元素與攻擊法術",
+      "tags": "fire bolt 90ft fire bolt 火焰箭"
+    },
+    "sounds/fire1.mp3": {
+      "name": "烈焰燃燒 01",
+      "category": "元素與攻擊法術",
+      "tags": "fire1 fire flame 火 火焰"
+    },
+    "sounds/fire2.mp3": {
+      "name": "烈焰燃燒 02",
+      "category": "元素與攻擊法術",
+      "tags": "fire2 fire flame 火 火焰"
+    },
+    "sounds/fire3.mp3": {
+      "name": "烈焰燃燒 03",
+      "category": "元素與攻擊法術",
+      "tags": "fire3 fire flame 火 火焰"
+    },
+    "sounds/fireball-beam-01.ogg": {
+      "name": "火球術・飛行軌跡",
+      "category": "元素與攻擊法術",
+      "tags": "fireball beam fireball fire 火球"
+    },
+    "sounds/fireball-explosion-01.ogg": {
+      "name": "火球術・劇烈爆炸",
+      "category": "元素與攻擊法術",
+      "tags": "fireball explosion fireball explosion 火球 爆炸"
+    },
+    "sounds/fizzz.mp3": {
+      "name": "氣體嘶嘶作響",
+      "category": "道具與場景",
+      "tags": "fizzz fizz acid poison 嘶嘶"
+    },
+    "sounds/flamma-vocabitur-commanding.ogg": {
+      "name": "烈焰詠唱・喚火之名・威嚴",
+      "category": "咒語詠唱",
+      "tags": "flamma vocabitur commanding chant incantation fire 詠唱 咒語"
+    },
+    "sounds/flamma-vocabitur-rushed.ogg": {
+      "name": "烈焰詠唱・喚火之名・急促",
+      "category": "咒語詠唱",
+      "tags": "flamma vocabitur rushed chant incantation fire 詠唱 咒語"
+    },
+    "sounds/flamma-vocabitur-slow.ogg": {
+      "name": "烈焰詠唱・喚火之名・緩慢",
+      "category": "咒語詠唱",
+      "tags": "flamma vocabitur slow chant incantation fire 詠唱 咒語"
+    },
+    "sounds/flamma-vocabitur-whisper.ogg": {
+      "name": "烈焰詠唱・喚火之名・低語",
+      "category": "咒語詠唱",
+      "tags": "flamma vocabitur whisper chant incantation fire 詠唱 咒語"
+    },
+    "sounds/fleshhit.mp3": {
+      "name": "肉體打擊",
+      "category": "近戰與打擊",
+      "tags": "fleshhit melee hit 近戰"
+    },
+    "sounds/footsteps-sequence-outdoors-001.ogg": {
+      "name": "戶外連續腳步 01",
+      "category": "人物與動作",
+      "tags": "footsteps sequence outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-sequence-outdoors-002.ogg": {
+      "name": "戶外連續腳步 02",
+      "category": "人物與動作",
+      "tags": "footsteps sequence outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-001-00.ogg": {
+      "name": "戶外單步聲 1-1",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-001-01.ogg": {
+      "name": "戶外單步聲 1-2",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-001-02.ogg": {
+      "name": "戶外單步聲 1-3",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-001-03.ogg": {
+      "name": "戶外單步聲 1-4",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-001-04.ogg": {
+      "name": "戶外單步聲 1-5",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-001-05.ogg": {
+      "name": "戶外單步聲 1-6",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors 05 footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-001-06.ogg": {
+      "name": "戶外單步聲 1-7",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors 06 footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-001-07.ogg": {
+      "name": "戶外單步聲 1-8",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors 07 footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-002-00.ogg": {
+      "name": "戶外單步聲 2-1",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-002-01.ogg": {
+      "name": "戶外單步聲 2-2",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-002-02.ogg": {
+      "name": "戶外單步聲 2-3",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-002-03.ogg": {
+      "name": "戶外單步聲 2-4",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-002-04.ogg": {
+      "name": "戶外單步聲 2-5",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-002-05.ogg": {
+      "name": "戶外單步聲 2-6",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors 05 footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-002-06.ogg": {
+      "name": "戶外單步聲 2-7",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors 06 footsteps walk 腳步"
+    },
+    "sounds/footsteps-single-outdoors-002-07.ogg": {
+      "name": "戶外單步聲 2-8",
+      "category": "人物與動作",
+      "tags": "footsteps single outdoors 07 footsteps walk 腳步"
+    },
+    "sounds/forest-day-1.mp3": {
+      "name": "白晝森林蟲鳴鳥叫 01",
+      "category": "自然與環境",
+      "tags": "forest day 1 forest day 森林 白天"
+    },
+    "sounds/forest-day-2.mp3": {
+      "name": "白晝森林蟲鳴鳥叫 02",
+      "category": "自然與環境",
+      "tags": "forest day 2 forest day 森林 白天"
+    },
+    "sounds/forest-day-3.mp3": {
+      "name": "白晝森林蟲鳴鳥叫 03",
+      "category": "自然與環境",
+      "tags": "forest day 3 forest day 森林 白天"
+    },
+    "sounds/forest-day-4.mp3": {
+      "name": "白晝森林蟲鳴鳥叫 04",
+      "category": "自然與環境",
+      "tags": "forest day 4 forest day 森林 白天"
+    },
+    "sounds/forest-night-1.mp3": {
+      "name": "夜間森林蟲鳴 01",
+      "category": "自然與環境",
+      "tags": "forest night 1 forest night 森林 夜晚"
+    },
+    "sounds/forest-night-2.mp3": {
+      "name": "夜間森林蟲鳴 02",
+      "category": "自然與環境",
+      "tags": "forest night 2 forest night 森林 夜晚"
+    },
+    "sounds/forest-night-3.mp3": {
+      "name": "夜間森林蟲鳴 03",
+      "category": "自然與環境",
+      "tags": "forest night 3 forest night 森林 夜晚"
+    },
+    "sounds/forest-night-4.mp3": {
+      "name": "夜間森林蟲鳴 04",
+      "category": "自然與環境",
+      "tags": "forest night 4 forest night 森林 夜晚"
+    },
+    "sounds/generic-layer-002.ogg": {
+      "name": "魔法能量鋪底",
+      "category": "施法與法陣",
+      "tags": "generic layer magic layer 魔法"
+    },
+    "sounds/glassshatter.mp3": {
+      "name": "玻璃瓶碎裂",
+      "category": "道具與場景",
+      "tags": "glassshatter glass shatter 玻璃 碎裂"
+    },
+    "sounds/growl-1.mp3": {
+      "name": "野獸低吼 01",
+      "category": "怪物與野獸",
+      "tags": "growl 1 growl 低吼"
+    },
+    "sounds/growl-2.mp3": {
+      "name": "野獸低吼 02",
+      "category": "怪物與野獸",
+      "tags": "growl 2 growl 低吼"
+    },
+    "sounds/growl-3.mp3": {
+      "name": "野獸低吼 03",
+      "category": "怪物與野獸",
+      "tags": "growl 3 growl 低吼"
+    },
+    "sounds/growl-4.mp3": {
+      "name": "野獸低吼 04",
+      "category": "怪物與野獸",
+      "tags": "growl 4 growl 低吼"
+    },
+    "sounds/growl-5.mp3": {
+      "name": "野獸低吼 05",
+      "category": "怪物與野獸",
+      "tags": "growl 5 growl 低吼"
+    },
+    "sounds/growl-6.mp3": {
+      "name": "野獸低吼 06",
+      "category": "怪物與野獸",
+      "tags": "growl 6 growl 低吼"
+    },
+    "sounds/gust-001.ogg": {
+      "name": "疾風術",
+      "category": "元素與攻擊法術",
+      "tags": "gust gust wind 狂風 疾風"
+    },
+    "sounds/hit.mp3": {
+      "name": "重擊命中 01",
+      "category": "近戰與打擊",
+      "tags": "hit melee hit 近戰"
+    },
+    "sounds/hit4.mp3": {
+      "name": "重擊命中 02",
+      "category": "近戰與打擊",
+      "tags": "hit4 melee hit 近戰"
+    },
+    "sounds/hitwithrock.mp3": {
+      "name": "石塊重擊",
+      "category": "近戰與打擊",
+      "tags": "hitwithrock melee hit 近戰"
+    },
+    "sounds/holy1.mp3": {
+      "name": "聖光降臨 01",
+      "category": "施法與法陣",
+      "tags": "holy1 holy radiant 聖光"
+    },
+    "sounds/holytime.mp3": {
+      "name": "神聖鐘鳴光輝",
+      "category": "施法與法陣",
+      "tags": "holytime holy radiant 神聖"
+    },
+    "sounds/horse-galop-1.mp3": {
+      "name": "駿馬奔騰馬蹄",
+      "category": "怪物與野獸",
+      "tags": "horse galop 1 horse gallop 馬蹄"
+    },
+    "sounds/horse-whinny-1.mp3": {
+      "name": "馬匹嘶鳴 01",
+      "category": "怪物與野獸",
+      "tags": "horse whinny 1 horse 馬"
+    },
+    "sounds/horse-whinny-2.mp3": {
+      "name": "馬匹嘶鳴 02",
+      "category": "怪物與野獸",
+      "tags": "horse whinny 2 horse 馬"
+    },
+    "sounds/horse-whinny-3.mp3": {
+      "name": "馬匹嘶鳴 03",
+      "category": "怪物與野獸",
+      "tags": "horse whinny 3 horse 馬"
+    },
+    "sounds/horse-whinny-4.mp3": {
+      "name": "馬匹嘶鳴 04",
+      "category": "怪物與野獸",
+      "tags": "horse whinny 4 horse 馬"
+    },
+    "sounds/ice1.mp3": {
+      "name": "寒冰結凍 01",
+      "category": "元素與攻擊法術",
+      "tags": "ice1 ice cold 寒冰"
+    },
+    "sounds/ice2.mp3": {
+      "name": "寒冰結凍 02",
+      "category": "元素與攻擊法術",
+      "tags": "ice2 ice cold 寒冰"
+    },
+    "sounds/ignis-imperium-commanding.ogg": {
+      "name": "烈焰詠唱・火焰敕令・威嚴",
+      "category": "咒語詠唱",
+      "tags": "ignis imperium commanding chant incantation fire 詠唱 咒語"
+    },
+    "sounds/ignis-imperium-rushed.ogg": {
+      "name": "烈焰詠唱・火焰敕令・急促",
+      "category": "咒語詠唱",
+      "tags": "ignis imperium rushed chant incantation fire 詠唱 咒語"
+    },
+    "sounds/ignis-imperium-slow.ogg": {
+      "name": "烈焰詠唱・火焰敕令・緩慢",
+      "category": "咒語詠唱",
+      "tags": "ignis imperium slow chant incantation fire 詠唱 咒語"
+    },
+    "sounds/ignis-imperium-whisper.ogg": {
+      "name": "烈焰詠唱・火焰敕令・低語",
+      "category": "咒語詠唱",
+      "tags": "ignis imperium whisper chant incantation fire 詠唱 咒語"
+    },
+    "sounds/ignis-veritatis-commanding.ogg": {
+      "name": "烈焰詠唱・真炎之語・威嚴",
+      "category": "咒語詠唱",
+      "tags": "ignis veritatis commanding chant incantation fire 詠唱 咒語"
+    },
+    "sounds/ignis-veritatis-rushed.ogg": {
+      "name": "烈焰詠唱・真炎之語・急促",
+      "category": "咒語詠唱",
+      "tags": "ignis veritatis rushed chant incantation fire 詠唱 咒語"
+    },
+    "sounds/ignis-veritatis-slow.ogg": {
+      "name": "烈焰詠唱・真炎之語・緩慢",
+      "category": "咒語詠唱",
+      "tags": "ignis veritatis slow chant incantation fire 詠唱 咒語"
+    },
+    "sounds/ignis-veritatis-whisper.ogg": {
+      "name": "烈焰詠唱・真炎之語・低語",
+      "category": "咒語詠唱",
+      "tags": "ignis veritatis whisper chant incantation fire 詠唱 咒語"
+    },
+    "sounds/impact-1.mp3": {
+      "name": "沉重撞擊 01",
+      "category": "近戰與打擊",
+      "tags": "impact 1 impact hit 撞擊 重擊"
+    },
+    "sounds/impact-2.mp3": {
+      "name": "沉重撞擊 02",
+      "category": "近戰與打擊",
+      "tags": "impact 2 impact hit 撞擊 重擊"
+    },
+    "sounds/impact-3.mp3": {
+      "name": "沉重撞擊 03",
+      "category": "近戰與打擊",
+      "tags": "impact 3 impact hit 撞擊 重擊"
+    },
+    "sounds/impact-4.mp3": {
+      "name": "沉重撞擊 04",
+      "category": "近戰與打擊",
+      "tags": "impact 4 impact hit 撞擊 重擊"
+    },
+    "sounds/impact-5.mp3": {
+      "name": "沉重撞擊 05",
+      "category": "近戰與打擊",
+      "tags": "impact 5 impact hit 撞擊 重擊"
+    },
+    "sounds/impact-6.mp3": {
+      "name": "沉重撞擊 06",
+      "category": "近戰與打擊",
+      "tags": "impact 6 impact hit 撞擊 重擊"
+    },
+    "sounds/impact-magicaleffects-generic-001-03.ogg": {
+      "name": "通用魔法命中",
+      "category": "元素與攻擊法術",
+      "tags": "impact magicaleffects generic magic impact 魔法 命中"
+    },
+    "sounds/incantation-feminine001-demonic-harm-007.ogg": {
+      "name": "咒語詠唱・女聲攻擊(惡魔音)",
+      "category": "咒語詠唱",
+      "tags": "incantation feminine001 demonic harm 007 incantation chant 詠唱 咒語 女聲 攻擊"
+    },
+    "sounds/incantation-feminine001-demonic-help-008.ogg": {
+      "name": "咒語詠唱・女聲輔助(惡魔音)",
+      "category": "咒語詠唱",
+      "tags": "incantation feminine001 demonic help 008 incantation chant 詠唱 咒語 女聲 輔助"
+    },
+    "sounds/incantation-feminine001-demonic-summon-009.ogg": {
+      "name": "咒語詠唱・女聲召喚(惡魔音)",
+      "category": "咒語詠唱",
+      "tags": "incantation feminine001 demonic summon 009 incantation chant 詠唱 咒語 女聲 召喚"
+    },
+    "sounds/incantation-feminine001-dry-harm-007.ogg": {
+      "name": "咒語詠唱・女聲攻擊(原聲)",
+      "category": "咒語詠唱",
+      "tags": "incantation feminine001 dry harm 007 incantation chant 詠唱 咒語 女聲 攻擊"
+    },
+    "sounds/incantation-feminine001-dry-help-008.ogg": {
+      "name": "咒語詠唱・女聲輔助(原聲)",
+      "category": "咒語詠唱",
+      "tags": "incantation feminine001 dry help 008 incantation chant 詠唱 咒語 女聲 輔助"
+    },
+    "sounds/incantation-feminine001-dry-summon-009.ogg": {
+      "name": "咒語詠唱・女聲召喚(原聲)",
+      "category": "咒語詠唱",
+      "tags": "incantation feminine001 dry summon 009 incantation chant 詠唱 咒語 女聲 召喚"
+    },
+    "sounds/incantation-feminine001-reverb-harm-007.ogg": {
+      "name": "咒語詠唱・女聲攻擊(迴音)",
+      "category": "咒語詠唱",
+      "tags": "incantation feminine001 reverb harm 007 incantation chant 詠唱 咒語 女聲 攻擊"
+    },
+    "sounds/incantation-feminine001-reverb-help-008.ogg": {
+      "name": "咒語詠唱・女聲輔助(迴音)",
+      "category": "咒語詠唱",
+      "tags": "incantation feminine001 reverb help 008 incantation chant 詠唱 咒語 女聲 輔助"
+    },
+    "sounds/incantation-feminine001-reverb-summon-009.ogg": {
+      "name": "咒語詠唱・女聲召喚(迴音)",
+      "category": "咒語詠唱",
+      "tags": "incantation feminine001 reverb summon 009 incantation chant 詠唱 咒語 女聲 召喚"
+    },
+    "sounds/incantation-masculine001-demonic-harm-001.ogg": {
+      "name": "咒語詠唱・男聲攻擊(惡魔音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine001 demonic harm incantation chant 詠唱 咒語 男聲 攻擊"
+    },
+    "sounds/incantation-masculine001-demonic-help-002.ogg": {
+      "name": "咒語詠唱・男聲輔助(惡魔音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine001 demonic help incantation chant 詠唱 咒語 男聲 輔助"
+    },
+    "sounds/incantation-masculine001-demonic-summon-003.ogg": {
+      "name": "咒語詠唱・男聲召喚(惡魔音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine001 demonic summon incantation chant 詠唱 咒語 男聲 召喚"
+    },
+    "sounds/incantation-masculine001-dry-harm-001.ogg": {
+      "name": "咒語詠唱・男聲攻擊(原聲)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine001 dry harm incantation chant 詠唱 咒語 男聲 攻擊"
+    },
+    "sounds/incantation-masculine001-dry-help-002.ogg": {
+      "name": "咒語詠唱・男聲輔助(原聲)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine001 dry help incantation chant 詠唱 咒語 男聲 輔助"
+    },
+    "sounds/incantation-masculine001-dry-summon-003.ogg": {
+      "name": "咒語詠唱・男聲召喚(原聲)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine001 dry summon incantation chant 詠唱 咒語 男聲 召喚"
+    },
+    "sounds/incantation-masculine001-reverb-harm-001.ogg": {
+      "name": "咒語詠唱・男聲攻擊(迴音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine001 reverb harm incantation chant 詠唱 咒語 男聲 攻擊"
+    },
+    "sounds/incantation-masculine001-reverb-help-002.ogg": {
+      "name": "咒語詠唱・男聲輔助(迴音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine001 reverb help incantation chant 詠唱 咒語 男聲 輔助"
+    },
+    "sounds/incantation-masculine001-reverb-summon-003.ogg": {
+      "name": "咒語詠唱・男聲召喚(迴音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine001 reverb summon incantation chant 詠唱 咒語 男聲 召喚"
+    },
+    "sounds/incantation-masculine002-demonic-harm-004.ogg": {
+      "name": "咒語詠唱・男聲B攻擊(惡魔音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine002 demonic harm incantation chant 詠唱 咒語 男聲B 攻擊"
+    },
+    "sounds/incantation-masculine002-demonic-help-005.ogg": {
+      "name": "咒語詠唱・男聲B輔助(惡魔音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine002 demonic help 005 incantation chant 詠唱 咒語 男聲B 輔助"
+    },
+    "sounds/incantation-masculine002-demonic-summon-006.ogg": {
+      "name": "咒語詠唱・男聲B召喚(惡魔音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine002 demonic summon 006 incantation chant 詠唱 咒語 男聲B 召喚"
+    },
+    "sounds/incantation-masculine002-dry-harm-004.ogg": {
+      "name": "咒語詠唱・男聲B攻擊(原聲)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine002 dry harm incantation chant 詠唱 咒語 男聲B 攻擊"
+    },
+    "sounds/incantation-masculine002-dry-help-005.ogg": {
+      "name": "咒語詠唱・男聲B輔助(原聲)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine002 dry help 005 incantation chant 詠唱 咒語 男聲B 輔助"
+    },
+    "sounds/incantation-masculine002-dry-summon-006.ogg": {
+      "name": "咒語詠唱・男聲B召喚(原聲)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine002 dry summon 006 incantation chant 詠唱 咒語 男聲B 召喚"
+    },
+    "sounds/incantation-masculine002-reverb-harm-004.ogg": {
+      "name": "咒語詠唱・男聲B攻擊(迴音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine002 reverb harm incantation chant 詠唱 咒語 男聲B 攻擊"
+    },
+    "sounds/incantation-masculine002-reverb-help-005.ogg": {
+      "name": "咒語詠唱・男聲B輔助(迴音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine002 reverb help 005 incantation chant 詠唱 咒語 男聲B 輔助"
+    },
+    "sounds/incantation-masculine002-reverb-summon-006.ogg": {
+      "name": "咒語詠唱・男聲B召喚(迴音)",
+      "category": "咒語詠唱",
+      "tags": "incantation masculine002 reverb summon 006 incantation chant 詠唱 咒語 男聲B 召喚"
+    },
+    "sounds/incantations-whispers-masc-001-forward-standard-001.ogg": {
+      "name": "低語念咒 01",
+      "category": "咒語詠唱",
+      "tags": "incantations whispers masc forward standard whisper chant 低語 咒語"
+    },
+    "sounds/incantations-whispers-masc-001-forward-standard-002.ogg": {
+      "name": "低語念咒 02",
+      "category": "咒語詠唱",
+      "tags": "incantations whispers masc forward standard whisper chant 低語 咒語"
+    },
+    "sounds/incantations-whispers-masc-001-forward-standard-003.ogg": {
+      "name": "低語念咒 03",
+      "category": "咒語詠唱",
+      "tags": "incantations whispers masc forward standard whisper chant 低語 咒語"
+    },
+    "sounds/incantations-whispers-masc-001-forward-standard-004.ogg": {
+      "name": "低語念咒 04",
+      "category": "咒語詠唱",
+      "tags": "incantations whispers masc forward standard whisper chant 低語 咒語"
+    },
+    "sounds/incantations-whispers-masc-001-forward-standard-005.ogg": {
+      "name": "低語念咒 05",
+      "category": "咒語詠唱",
+      "tags": "incantations whispers masc forward standard 005 whisper chant 低語 咒語"
+    },
+    "sounds/incantations-whispers-masc-001-forward-standard-006.ogg": {
+      "name": "低語念咒 06",
+      "category": "咒語詠唱",
+      "tags": "incantations whispers masc forward standard 006 whisper chant 低語 咒語"
+    },
+    "sounds/incantations-whispers-masc-001-forward-standard-007.ogg": {
+      "name": "低語念咒 07",
+      "category": "咒語詠唱",
+      "tags": "incantations whispers masc forward standard 007 whisper chant 低語 咒語"
+    },
+    "sounds/incantations-whispers-masc-001-forward-standard-008.ogg": {
+      "name": "低語念咒 08",
+      "category": "咒語詠唱",
+      "tags": "incantations whispers masc forward standard 008 whisper chant 低語 咒語"
+    },
+    "sounds/incantations-whispers-masc-001-forward-standard-009.ogg": {
+      "name": "低語念咒 09",
+      "category": "咒語詠唱",
+      "tags": "incantations whispers masc forward standard 009 whisper chant 低語 咒語"
+    },
+    "sounds/incantations-whispers-masc-001-forward-standard-010.ogg": {
+      "name": "低語念咒 10",
+      "category": "咒語詠唱",
+      "tags": "incantations whispers masc forward standard 010 whisper chant 低語 咒語"
+    },
+    "sounds/incectbite.mp3": {
+      "name": "蟲族啃咬",
+      "category": "怪物與野獸",
+      "tags": "incectbite insect bite 蟲"
+    },
+    "sounds/incendium-aeternum-commanding.ogg": {
+      "name": "烈焰詠唱・永恆焚火・威嚴",
+      "category": "咒語詠唱",
+      "tags": "incendium aeternum commanding chant incantation fire 詠唱 咒語"
+    },
+    "sounds/incendium-aeternum-rushed.ogg": {
+      "name": "烈焰詠唱・永恆焚火・急促",
+      "category": "咒語詠唱",
+      "tags": "incendium aeternum rushed chant incantation fire 詠唱 咒語"
+    },
+    "sounds/incendium-aeternum-whisper.ogg": {
+      "name": "烈焰詠唱・永恆焚火・低語",
+      "category": "咒語詠唱",
+      "tags": "incendium aeternum whisper chant incantation fire 詠唱 咒語"
+    },
+    "sounds/inferna-aperiuntur-commanding.ogg": {
+      "name": "烈焰詠唱・煉獄開啟・威嚴",
+      "category": "咒語詠唱",
+      "tags": "inferna aperiuntur commanding chant incantation fire 詠唱 咒語"
+    },
+    "sounds/inferna-aperiuntur-rushed.ogg": {
+      "name": "烈焰詠唱・煉獄開啟・急促",
+      "category": "咒語詠唱",
+      "tags": "inferna aperiuntur rushed chant incantation fire 詠唱 咒語"
+    },
+    "sounds/inferna-aperiuntur-slow.ogg": {
+      "name": "烈焰詠唱・煉獄開啟・緩慢",
+      "category": "咒語詠唱",
+      "tags": "inferna aperiuntur slow chant incantation fire 詠唱 咒語"
+    },
+    "sounds/inferna-aperiuntur-whisper.ogg": {
+      "name": "烈焰詠唱・煉獄開啟・低語",
+      "category": "咒語詠唱",
+      "tags": "inferna aperiuntur whisper chant incantation fire 詠唱 咒語"
+    },
+    "sounds/judge.mp3": {
+      "name": "莊嚴審判敲擊",
+      "category": "人物與動作",
+      "tags": "judge judge gavel 審判"
+    },
+    "sounds/knot.mp3": {
+      "name": "繩索綁緊拉扯",
+      "category": "道具與場景",
+      "tags": "knot rope knot 繩索"
+    },
+    "sounds/landing-impact-small-001.ogg": {
+      "name": "輕巧落地聲",
+      "category": "人物與動作",
+      "tags": "landing impact small landing jump 落地"
+    },
+    "sounds/largemonsterattack.mp3": {
+      "name": "巨型怪物猛擊",
+      "category": "怪物與野獸",
+      "tags": "largemonsterattack large monster 巨怪"
+    },
+    "sounds/laugh.mp3": {
+      "name": "陰森笑聲",
+      "category": "人物與動作",
+      "tags": "laugh laugh 笑聲"
+    },
+    "sounds/light-00.ogg": {
+      "name": "光亮術 01",
+      "category": "施法與法陣",
+      "tags": "light light 光亮術"
+    },
+    "sounds/light-01.ogg": {
+      "name": "光亮術 02",
+      "category": "施法與法陣",
+      "tags": "light light 光亮術"
+    },
+    "sounds/light-02.ogg": {
+      "name": "光亮術 03",
+      "category": "施法與法陣",
+      "tags": "light light 光亮術"
+    },
+    "sounds/light-03.ogg": {
+      "name": "光亮術 04",
+      "category": "施法與法陣",
+      "tags": "light light 光亮術"
+    },
+    "sounds/light-04.ogg": {
+      "name": "光亮術 05",
+      "category": "施法與法陣",
+      "tags": "light light 光亮術"
+    },
+    "sounds/light.mp3": {
+      "name": "光芒閃現",
+      "category": "施法與法陣",
+      "tags": "light light 光"
+    },
+    "sounds/lightgone.mp3": {
+      "name": "光芒消逝",
+      "category": "施法與法陣",
+      "tags": "lightgone light fade 消散"
+    },
+    "sounds/lighting4.mp3": {
+      "name": "雷電劈擊 04",
+      "category": "元素與攻擊法術",
+      "tags": "lighting4 lightning 閃電 雷電"
+    },
+    "sounds/lightining1.mp3": {
+      "name": "雷電劈擊 01",
+      "category": "元素與攻擊法術",
+      "tags": "lightining1 lightning 閃電 雷電"
+    },
+    "sounds/lightining2.mp3": {
+      "name": "雷電劈擊 02",
+      "category": "元素與攻擊法術",
+      "tags": "lightining2 lightning 閃電 雷電"
+    },
+    "sounds/lightining3.mp3": {
+      "name": "雷電劈擊 03",
+      "category": "元素與攻擊法術",
+      "tags": "lightining3 lightning 閃電 雷電"
+    },
+    "sounds/lightning-strike-001.ogg": {
+      "name": "落雷重擊",
+      "category": "元素與攻擊法術",
+      "tags": "lightning strike lightning strike 雷擊 閃電"
+    },
+    "sounds/lightopen2.mp3": {
+      "name": "光幕展開",
+      "category": "施法與法陣",
+      "tags": "lightopen2 light open 光"
+    },
+    "sounds/longbow-003-05ft.ogg": {
+      "name": "長弓射擊・05ft",
+      "category": "弓箭與槍械",
+      "tags": "longbow 05ft longbow arrow bow 長弓 箭"
+    },
+    "sounds/longbow-003-15ft.ogg": {
+      "name": "長弓射擊・15ft",
+      "category": "弓箭與槍械",
+      "tags": "longbow 15ft longbow arrow bow 長弓 箭"
+    },
+    "sounds/longbow-003-30ft.ogg": {
+      "name": "長弓射擊・30ft",
+      "category": "弓箭與槍械",
+      "tags": "longbow 30ft longbow arrow bow 長弓 箭"
+    },
+    "sounds/longbow-003-60ft.ogg": {
+      "name": "長弓射擊・60ft",
+      "category": "弓箭與槍械",
+      "tags": "longbow 60ft longbow arrow bow 長弓 箭"
+    },
+    "sounds/longbow-003-90ft.ogg": {
+      "name": "長弓射擊・90ft",
+      "category": "弓箭與槍械",
+      "tags": "longbow 90ft longbow arrow bow 長弓 箭"
+    },
+    "sounds/lute-C6-strum.ogg": {
+      "name": "魯特琴撥弦・C6",
+      "category": "道具與場景",
+      "tags": "lute c6 strum lute bard music 魯特琴"
+    },
+    "sounds/lute-C7-strum.ogg": {
+      "name": "魯特琴撥弦・C7",
+      "category": "道具與場景",
+      "tags": "lute c7 strum lute bard music 魯特琴"
+    },
+    "sounds/lute-Cadd9-strum-tremolo.ogg": {
+      "name": "魯特琴顫音・Cadd9",
+      "category": "道具與場景",
+      "tags": "lute cadd9 strum tremolo lute bard music 魯特琴"
+    },
+    "sounds/lute-Cm6-strum-tremolo.ogg": {
+      "name": "魯特琴顫音・Cm6",
+      "category": "道具與場景",
+      "tags": "lute cm6 strum tremolo lute bard music 魯特琴"
+    },
+    "sounds/magic-missile-001-05ft.ogg": {
+      "name": "魔法飛彈・05ft",
+      "category": "元素與攻擊法術",
+      "tags": "magic missile 05ft magic missile 魔法飛彈"
+    },
+    "sounds/magic-missile-001-15ft.ogg": {
+      "name": "魔法飛彈・15ft",
+      "category": "元素與攻擊法術",
+      "tags": "magic missile 15ft magic missile 魔法飛彈"
+    },
+    "sounds/magic-missile-001-30ft.ogg": {
+      "name": "魔法飛彈・30ft",
+      "category": "元素與攻擊法術",
+      "tags": "magic missile 30ft magic missile 魔法飛彈"
+    },
+    "sounds/magic-missile-001-60ft.ogg": {
+      "name": "魔法飛彈・60ft",
+      "category": "元素與攻擊法術",
+      "tags": "magic missile 60ft magic missile 魔法飛彈"
+    },
+    "sounds/magic-missile-001-90ft.ogg": {
+      "name": "魔法飛彈・90ft",
+      "category": "元素與攻擊法術",
+      "tags": "magic missile 90ft magic missile 魔法飛彈"
+    },
+    "sounds/magicback.mp3": {
+      "name": "魔力回流",
+      "category": "施法與法陣",
+      "tags": "magicback magic 魔法"
+    },
+    "sounds/magicburst.mp3": {
+      "name": "魔力爆發 01",
+      "category": "施法與法陣",
+      "tags": "magicburst magic 魔法"
+    },
+    "sounds/magicburst2.mp3": {
+      "name": "魔力爆發 02",
+      "category": "施法與法陣",
+      "tags": "magicburst2 magic 魔法"
+    },
+    "sounds/magicburst3.mp3": {
+      "name": "魔力爆發 03",
+      "category": "施法與法陣",
+      "tags": "magicburst3 magic 魔法"
+    },
+    "sounds/magiceat.mp3": {
+      "name": "魔力吞噬",
+      "category": "施法與法陣",
+      "tags": "magiceat magic 魔法"
+    },
+    "sounds/magicflow.mp3": {
+      "name": "魔力流動",
+      "category": "施法與法陣",
+      "tags": "magicflow magic 魔法"
+    },
+    "sounds/magicform.mp3": {
+      "name": "法陣凝聚",
+      "category": "施法與法陣",
+      "tags": "magicform magic 魔法"
+    },
+    "sounds/magichit.mp3": {
+      "name": "魔法命中",
+      "category": "施法與法陣",
+      "tags": "magichit magic 魔法"
+    },
+    "sounds/magicmissle.mp3": {
+      "name": "魔法飛彈・簡版",
+      "category": "元素與攻擊法術",
+      "tags": "magicmissle magic missile 魔法飛彈"
+    },
+    "sounds/magicopen.mp3": {
+      "name": "法印開啟",
+      "category": "施法與法陣",
+      "tags": "magicopen magic 魔法"
+    },
+    "sounds/magicrelease.mp3": {
+      "name": "魔力釋放",
+      "category": "施法與法陣",
+      "tags": "magicrelease magic 魔法"
+    },
+    "sounds/manscream.mp3": {
+      "name": "男子慘叫",
+      "category": "人物與動作",
+      "tags": "manscream scream 慘叫"
+    },
+    "sounds/market-1.mp3": {
+      "name": "熱鬧市集人聲 01",
+      "category": "自然與環境",
+      "tags": "market 1 market town 市集 城鎮"
+    },
+    "sounds/market-2.mp3": {
+      "name": "熱鬧市集人聲 02",
+      "category": "自然與環境",
+      "tags": "market 2 market town 市集 城鎮"
+    },
+    "sounds/market-3.mp3": {
+      "name": "熱鬧市集人聲 03",
+      "category": "自然與環境",
+      "tags": "market 3 market town 市集 城鎮"
+    },
+    "sounds/market-4.mp3": {
+      "name": "熱鬧市集人聲 04",
+      "category": "自然與環境",
+      "tags": "market 4 market town 市集 城鎮"
+    },
+    "sounds/melee-hit-1.mp3": {
+      "name": "近戰命中 01",
+      "category": "近戰與打擊",
+      "tags": "melee hit 1 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-10.mp3": {
+      "name": "近戰命中 10",
+      "category": "近戰與打擊",
+      "tags": "melee hit 10 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-11.mp3": {
+      "name": "近戰命中 11",
+      "category": "近戰與打擊",
+      "tags": "melee hit 11 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-12.mp3": {
+      "name": "近戰命中 12",
+      "category": "近戰與打擊",
+      "tags": "melee hit 12 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-13.mp3": {
+      "name": "近戰命中 13",
+      "category": "近戰與打擊",
+      "tags": "melee hit 13 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-2.mp3": {
+      "name": "近戰命中 02",
+      "category": "近戰與打擊",
+      "tags": "melee hit 2 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-3.mp3": {
+      "name": "近戰命中 03",
+      "category": "近戰與打擊",
+      "tags": "melee hit 3 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-4.mp3": {
+      "name": "近戰命中 04",
+      "category": "近戰與打擊",
+      "tags": "melee hit 4 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-5.mp3": {
+      "name": "近戰命中 05",
+      "category": "近戰與打擊",
+      "tags": "melee hit 5 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-6.mp3": {
+      "name": "近戰命中 06",
+      "category": "近戰與打擊",
+      "tags": "melee hit 6 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-7.mp3": {
+      "name": "近戰命中 07",
+      "category": "近戰與打擊",
+      "tags": "melee hit 7 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-8.mp3": {
+      "name": "近戰命中 08",
+      "category": "近戰與打擊",
+      "tags": "melee hit 8 melee hit 近戰 命中"
+    },
+    "sounds/melee-hit-9.mp3": {
+      "name": "近戰命中 09",
+      "category": "近戰與打擊",
+      "tags": "melee hit 9 melee hit 近戰 命中"
+    },
+    "sounds/melee-miss-1.mp3": {
+      "name": "近戰揮空",
+      "category": "近戰與打擊",
+      "tags": "melee miss 1 melee miss 揮空"
+    },
+    "sounds/meleeattack-impacts-bludgeoning-00.ogg": {
+      "name": "近戰鈍擊命中 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts bludgeoning melee impact 鈍擊命中"
+    },
+    "sounds/meleeattack-impacts-bludgeoning-01.ogg": {
+      "name": "近戰鈍擊命中 02",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts bludgeoning melee impact 鈍擊命中"
+    },
+    "sounds/meleeattack-impacts-bludgeoning-02.ogg": {
+      "name": "近戰鈍擊命中 03",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts bludgeoning melee impact 鈍擊命中"
+    },
+    "sounds/meleeattack-impacts-bludgeoning-03.ogg": {
+      "name": "近戰鈍擊命中 04",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts bludgeoning melee impact 鈍擊命中"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-cold-00.ogg": {
+      "name": "附魔命中・寒冰 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects cold melee magical impact 附魔 寒冰"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-fire-00.ogg": {
+      "name": "附魔命中・烈焰 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects fire melee magical impact 附魔 烈焰"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-lightning-00.ogg": {
+      "name": "附魔命中・雷電 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects lightning melee magical impact 附魔 雷電"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-lightning-01.ogg": {
+      "name": "附魔命中・雷電 02",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects lightning melee magical impact 附魔 雷電"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-lightning-02.ogg": {
+      "name": "附魔命中・雷電 03",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects lightning melee magical impact 附魔 雷電"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-lightning-03.ogg": {
+      "name": "附魔命中・雷電 04",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects lightning melee magical impact 附魔 雷電"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-lightning-04.ogg": {
+      "name": "附魔命中・雷電 05",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects lightning melee magical impact 附魔 雷電"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-necrotic-00.ogg": {
+      "name": "附魔命中・死靈 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects necrotic melee magical impact 附魔 死靈"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-psychic-00.ogg": {
+      "name": "附魔命中・心靈 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects psychic melee magical impact 附魔 心靈"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-psychic-01.ogg": {
+      "name": "附魔命中・心靈 02",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects psychic melee magical impact 附魔 心靈"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-psychic-02.ogg": {
+      "name": "附魔命中・心靈 03",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects psychic melee magical impact 附魔 心靈"
+    },
+    "sounds/meleeattack-impacts-magicaleffects-psychic-03.ogg": {
+      "name": "附魔命中・心靈 04",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts magicaleffects psychic melee magical impact 附魔 心靈"
+    },
+    "sounds/meleeattack-impacts-slashing-00.ogg": {
+      "name": "近戰揮砍命中 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts slashing melee impact 揮砍命中"
+    },
+    "sounds/meleeattack-impacts-slashing-01.ogg": {
+      "name": "近戰揮砍命中 02",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts slashing melee impact 揮砍命中"
+    },
+    "sounds/meleeattack-impacts-slashing-02.ogg": {
+      "name": "近戰揮砍命中 03",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts slashing melee impact 揮砍命中"
+    },
+    "sounds/meleeattack-impacts-slashing-03.ogg": {
+      "name": "近戰揮砍命中 04",
+      "category": "近戰與打擊",
+      "tags": "meleeattack impacts slashing melee impact 揮砍命中"
+    },
+    "sounds/meleeattack-swoosh-heavy-group01-00.ogg": {
+      "name": "武器重揮 1-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group01 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group01-01.ogg": {
+      "name": "武器重揮 1-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group01 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group01-02.ogg": {
+      "name": "武器重揮 1-3",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group01 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group01-03.ogg": {
+      "name": "武器重揮 1-4",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group01 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group02-00.ogg": {
+      "name": "武器重揮 2-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group02 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group02-01.ogg": {
+      "name": "武器重揮 2-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group02 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group02-02.ogg": {
+      "name": "武器重揮 2-3",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group02 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group02-03.ogg": {
+      "name": "武器重揮 2-4",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group02 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group03-00.ogg": {
+      "name": "武器重揮 3-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group03 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group03-01.ogg": {
+      "name": "武器重揮 3-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group03 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group03-02.ogg": {
+      "name": "武器重揮 3-3",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group03 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group03-03.ogg": {
+      "name": "武器重揮 3-4",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group03 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group04-00.ogg": {
+      "name": "武器重揮 4-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group04 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group04-01.ogg": {
+      "name": "武器重揮 4-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group04 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group04-02.ogg": {
+      "name": "武器重揮 4-3",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group04 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group04-03.ogg": {
+      "name": "武器重揮 4-4",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group04 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group05-00.ogg": {
+      "name": "武器重揮 5-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group05 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group05-01.ogg": {
+      "name": "武器重揮 5-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group05 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group05-02.ogg": {
+      "name": "武器重揮 5-3",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group05 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group05-03.ogg": {
+      "name": "武器重揮 5-4",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group05 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group06-00.ogg": {
+      "name": "武器重揮 6-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group06 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-heavy-group06-01.ogg": {
+      "name": "武器重揮 6-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh heavy group06 melee swoosh swing 揮擊 重揮"
+    },
+    "sounds/meleeattack-swoosh-light-group01-00.ogg": {
+      "name": "武器輕揮 1-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group01 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group01-01.ogg": {
+      "name": "武器輕揮 1-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group01 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group01-02.ogg": {
+      "name": "武器輕揮 1-3",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group01 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group01-03.ogg": {
+      "name": "武器輕揮 1-4",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group01 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group02-00.ogg": {
+      "name": "武器輕揮 2-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group02 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group02-01.ogg": {
+      "name": "武器輕揮 2-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group02 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group02-02.ogg": {
+      "name": "武器輕揮 2-3",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group02 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group02-03.ogg": {
+      "name": "武器輕揮 2-4",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group02 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group03-00.ogg": {
+      "name": "武器輕揮 3-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group03 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group03-01.ogg": {
+      "name": "武器輕揮 3-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group03 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group03-02.ogg": {
+      "name": "武器輕揮 3-3",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group03 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group03-03.ogg": {
+      "name": "武器輕揮 3-4",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group03 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group04-00.ogg": {
+      "name": "武器輕揮 4-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group04 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group04-01.ogg": {
+      "name": "武器輕揮 4-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group04 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group04-02.ogg": {
+      "name": "武器輕揮 4-3",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group04 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group04-03.ogg": {
+      "name": "武器輕揮 4-4",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group04 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group05-00.ogg": {
+      "name": "武器輕揮 5-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group05 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group05-01.ogg": {
+      "name": "武器輕揮 5-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group05 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group05-02.ogg": {
+      "name": "武器輕揮 5-3",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group05 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group05-03.ogg": {
+      "name": "武器輕揮 5-4",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group05 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group06-00.ogg": {
+      "name": "武器輕揮 6-1",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group06 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-light-group06-01.ogg": {
+      "name": "武器輕揮 6-2",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh light group06 melee swoosh swing 揮擊 輕揮"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-cold-00.ogg": {
+      "name": "附魔揮擊・寒冰 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 cold melee swoosh magical 附魔揮擊 寒冰"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-cold-01.ogg": {
+      "name": "附魔揮擊・寒冰 02",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 cold melee swoosh magical 附魔揮擊 寒冰"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-cold-02.ogg": {
+      "name": "附魔揮擊・寒冰 03",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 cold melee swoosh magical 附魔揮擊 寒冰"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-cold-03.ogg": {
+      "name": "附魔揮擊・寒冰 04",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 cold melee swoosh magical 附魔揮擊 寒冰"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-fire-00.ogg": {
+      "name": "附魔揮擊・烈焰 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 fire melee swoosh magical 附魔揮擊 烈焰"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-fire-01.ogg": {
+      "name": "附魔揮擊・烈焰 02",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 fire melee swoosh magical 附魔揮擊 烈焰"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-fire-02.ogg": {
+      "name": "附魔揮擊・烈焰 03",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 fire melee swoosh magical 附魔揮擊 烈焰"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-fire-03.ogg": {
+      "name": "附魔揮擊・烈焰 04",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 fire melee swoosh magical 附魔揮擊 烈焰"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-lightning-00.ogg": {
+      "name": "附魔揮擊・雷電 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 lightning melee swoosh magical 附魔揮擊 雷電"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-lightning-01.ogg": {
+      "name": "附魔揮擊・雷電 02",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 lightning melee swoosh magical 附魔揮擊 雷電"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-lightning-02.ogg": {
+      "name": "附魔揮擊・雷電 03",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 lightning melee swoosh magical 附魔揮擊 雷電"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-lightning-03.ogg": {
+      "name": "附魔揮擊・雷電 04",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 lightning melee swoosh magical 附魔揮擊 雷電"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-necrotic-00.ogg": {
+      "name": "附魔揮擊・死靈 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 necrotic melee swoosh magical 附魔揮擊 死靈"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-necrotic-01.ogg": {
+      "name": "附魔揮擊・死靈 02",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 necrotic melee swoosh magical 附魔揮擊 死靈"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-necrotic-02.ogg": {
+      "name": "附魔揮擊・死靈 03",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 necrotic melee swoosh magical 附魔揮擊 死靈"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-necrotic-03.ogg": {
+      "name": "附魔揮擊・死靈 04",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 necrotic melee swoosh magical 附魔揮擊 死靈"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-psychic-00.ogg": {
+      "name": "附魔揮擊・心靈 01",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 psychic melee swoosh magical 附魔揮擊 心靈"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-psychic-01.ogg": {
+      "name": "附魔揮擊・心靈 02",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 psychic melee swoosh magical 附魔揮擊 心靈"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-psychic-02.ogg": {
+      "name": "附魔揮擊・心靈 03",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 psychic melee swoosh magical 附魔揮擊 心靈"
+    },
+    "sounds/meleeattack-swoosh-magicaleffect-group01-psychic-03.ogg": {
+      "name": "附魔揮擊・心靈 04",
+      "category": "近戰與打擊",
+      "tags": "meleeattack swoosh magicaleffect group01 psychic melee swoosh magical 附魔揮擊 心靈"
+    },
+    "sounds/mending-with-cast-001.ogg": {
+      "name": "修復術",
+      "category": "施法與法陣",
+      "tags": "mending with cast mending repair 修復"
+    },
+    "sounds/mgicbreak.mp3": {
+      "name": "法術反制碎裂",
+      "category": "施法與法陣",
+      "tags": "mgicbreak magic 魔法"
+    },
+    "sounds/mind-sliver-001.ogg": {
+      "name": "心靈裂片",
+      "category": "元素與攻擊法術",
+      "tags": "mind sliver mind sliver psychic 心靈"
+    },
+    "sounds/misty-step-complete-generic-001.ogg": {
+      "name": "迷蹤步・完整",
+      "category": "施法與法陣",
+      "tags": "misty step complete generic misty step teleport 迷蹤步"
+    },
+    "sounds/misty-step-intro-generic-001.ogg": {
+      "name": "迷蹤步・起點霧散",
+      "category": "施法與法陣",
+      "tags": "misty step intro generic misty step teleport 迷蹤步"
+    },
+    "sounds/misty-step-outro-generic-001.ogg": {
+      "name": "迷蹤步・落點現身",
+      "category": "施法與法陣",
+      "tags": "misty step outro generic misty step teleport 迷蹤步"
+    },
+    "sounds/moan-1.mp3": {
+      "name": "痛苦呻吟 01",
+      "category": "人物與動作",
+      "tags": "moan 1 moan 呻吟"
+    },
+    "sounds/moan-2.mp3": {
+      "name": "痛苦呻吟 02",
+      "category": "人物與動作",
+      "tags": "moan 2 moan 呻吟"
+    },
+    "sounds/monsterattack.mp3": {
+      "name": "怪物撲擊",
+      "category": "怪物與野獸",
+      "tags": "monsterattack monster attack 怪物"
+    },
+    "sounds/moonbeam-intro-v1-001.ogg": {
+      "name": "月華之光・降臨 01",
+      "category": "施法與法陣",
+      "tags": "moonbeam intro moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-intro-v1-002.ogg": {
+      "name": "月華之光・降臨 02",
+      "category": "施法與法陣",
+      "tags": "moonbeam intro moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-intro-v1-003.ogg": {
+      "name": "月華之光・降臨 03",
+      "category": "施法與法陣",
+      "tags": "moonbeam intro moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-intro-v1-004.ogg": {
+      "name": "月華之光・降臨 04",
+      "category": "施法與法陣",
+      "tags": "moonbeam intro moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-intro-v1-005.ogg": {
+      "name": "月華之光・降臨 05",
+      "category": "施法與法陣",
+      "tags": "moonbeam intro 005 moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-intro_no_pulse-v1-001.ogg": {
+      "name": "月華之光・降臨無脈動 01",
+      "category": "施法與法陣",
+      "tags": "moonbeam intro no pulse moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-intro_no_pulse-v1-002.ogg": {
+      "name": "月華之光・降臨無脈動 02",
+      "category": "施法與法陣",
+      "tags": "moonbeam intro no pulse moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-intro_no_pulse-v1-003.ogg": {
+      "name": "月華之光・降臨無脈動 03",
+      "category": "施法與法陣",
+      "tags": "moonbeam intro no pulse moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-intro_no_pulse-v1-004.ogg": {
+      "name": "月華之光・降臨無脈動 04",
+      "category": "施法與法陣",
+      "tags": "moonbeam intro no pulse moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-intro_no_pulse-v1-005.ogg": {
+      "name": "月華之光・降臨無脈動 05",
+      "category": "施法與法陣",
+      "tags": "moonbeam intro no pulse 005 moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-outro-v1-001.ogg": {
+      "name": "月華之光・消散 01",
+      "category": "施法與法陣",
+      "tags": "moonbeam outro moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-outro-v1-002.ogg": {
+      "name": "月華之光・消散 02",
+      "category": "施法與法陣",
+      "tags": "moonbeam outro moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-outro-v1-003.ogg": {
+      "name": "月華之光・消散 03",
+      "category": "施法與法陣",
+      "tags": "moonbeam outro moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-outro-v1-004.ogg": {
+      "name": "月華之光・消散 04",
+      "category": "施法與法陣",
+      "tags": "moonbeam outro moonbeam 月光 月華"
+    },
+    "sounds/moonbeam-outro-v1-005.ogg": {
+      "name": "月華之光・消散 05",
+      "category": "施法與法陣",
+      "tags": "moonbeam outro 005 moonbeam 月光 月華"
+    },
+    "sounds/multibleswing.mp3": {
+      "name": "連續快揮",
+      "category": "近戰與打擊",
+      "tags": "multibleswing melee hit 近戰"
+    },
+    "sounds/normalroar.mp3": {
+      "name": "猛獸咆哮",
+      "category": "怪物與野獸",
+      "tags": "normalroar roar beast 咆哮"
+    },
+    "sounds/ocean-1.mp3": {
+      "name": "海浪拍岸 01",
+      "category": "自然與環境",
+      "tags": "ocean 1 ocean sea wave 海浪"
+    },
+    "sounds/ocean-2.mp3": {
+      "name": "海浪拍岸 02",
+      "category": "自然與環境",
+      "tags": "ocean 2 ocean sea wave 海浪"
+    },
+    "sounds/ocean-3.mp3": {
+      "name": "海浪拍岸 03",
+      "category": "自然與環境",
+      "tags": "ocean 3 ocean sea wave 海浪"
+    },
+    "sounds/ocean-4.mp3": {
+      "name": "海浪拍岸 04",
+      "category": "自然與環境",
+      "tags": "ocean 4 ocean sea wave 海浪"
+    },
+    "sounds/ominous-bell-001.ogg": {
+      "name": "不祥古鐘鳴響",
+      "category": "道具與場景",
+      "tags": "ominous bell bell ominous 鐘聲"
+    },
+    "sounds/open-fire-001.ogg": {
+      "name": "齊射開火 01",
+      "category": "弓箭與槍械",
+      "tags": "open fire fire gun 開火"
+    },
+    "sounds/open-fire-002.ogg": {
+      "name": "齊射開火 02",
+      "category": "弓箭與槍械",
+      "tags": "open fire fire gun 開火"
+    },
+    "sounds/pactum-flammarum-commanding.ogg": {
+      "name": "烈焰詠唱・火焰契約・威嚴",
+      "category": "咒語詠唱",
+      "tags": "pactum flammarum commanding chant incantation fire 詠唱 咒語"
+    },
+    "sounds/pactum-flammarum-rushed.ogg": {
+      "name": "烈焰詠唱・火焰契約・急促",
+      "category": "咒語詠唱",
+      "tags": "pactum flammarum rushed chant incantation fire 詠唱 咒語"
+    },
+    "sounds/pactum-flammarum-slow.ogg": {
+      "name": "烈焰詠唱・火焰契約・緩慢",
+      "category": "咒語詠唱",
+      "tags": "pactum flammarum slow chant incantation fire 詠唱 咒語"
+    },
+    "sounds/pactum-flammarum-whisper.ogg": {
+      "name": "烈焰詠唱・火焰契約・低語",
+      "category": "咒語詠唱",
+      "tags": "pactum flammarum whisper chant incantation fire 詠唱 咒語"
+    },
+    "sounds/poison-spray-001.ogg": {
+      "name": "毒氣噴灑",
+      "category": "元素與攻擊法術",
+      "tags": "poison spray poison spray 毒霧"
+    },
+    "sounds/punch.mp3": {
+      "name": "重拳擊打",
+      "category": "近戰與打擊",
+      "tags": "punch melee hit 近戰"
+    },
+    "sounds/pyri-dominatus-commanding.ogg": {
+      "name": "烈焰詠唱・火炎支配・威嚴",
+      "category": "咒語詠唱",
+      "tags": "pyri dominatus commanding chant incantation fire 詠唱 咒語"
+    },
+    "sounds/pyri-dominatus-rushed.ogg": {
+      "name": "烈焰詠唱・火炎支配・急促",
+      "category": "咒語詠唱",
+      "tags": "pyri dominatus rushed chant incantation fire 詠唱 咒語"
+    },
+    "sounds/pyri-dominatus-slow.ogg": {
+      "name": "烈焰詠唱・火炎支配・緩慢",
+      "category": "咒語詠唱",
+      "tags": "pyri dominatus slow chant incantation fire 詠唱 咒語"
+    },
+    "sounds/pyri-dominatus-whisper.ogg": {
+      "name": "烈焰詠唱・火炎支配・低語",
+      "category": "咒語詠唱",
+      "tags": "pyri dominatus whisper chant incantation fire 詠唱 咒語"
+    },
+    "sounds/rain-1.mp3": {
+      "name": "下雨雨聲 01",
+      "category": "自然與環境",
+      "tags": "rain 1 rain 雨聲"
+    },
+    "sounds/rain-2.mp3": {
+      "name": "下雨雨聲 02",
+      "category": "自然與環境",
+      "tags": "rain 2 rain 雨聲"
+    },
+    "sounds/rain-3.mp3": {
+      "name": "下雨雨聲 03",
+      "category": "自然與環境",
+      "tags": "rain 3 rain 雨聲"
+    },
+    "sounds/ranged-magic-beam-001-03.ogg": {
+      "name": "遠程魔法光束",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic beam magic beam 光束"
+    },
+    "sounds/ranged-magic-energy-strands-001-05ft.ogg": {
+      "name": "能量絲束射出・05ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic energy strands 05ft energy strand 能量束"
+    },
+    "sounds/ranged-magic-energy-strands-001-15ft.ogg": {
+      "name": "能量絲束射出・15ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic energy strands 15ft energy strand 能量束"
+    },
+    "sounds/ranged-magic-energy-strands-001-30ft.ogg": {
+      "name": "能量絲束射出・30ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic energy strands 30ft energy strand 能量束"
+    },
+    "sounds/ranged-magic-energy-strands-001-60ft.ogg": {
+      "name": "能量絲束射出・60ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic energy strands 60ft energy strand 能量束"
+    },
+    "sounds/ranged-magic-energy-strands-001-90ft.ogg": {
+      "name": "能量絲束射出・90ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic energy strands 90ft energy strand 能量束"
+    },
+    "sounds/ranged-magic-instant-001-03.ogg": {
+      "name": "瞬發奧術彈",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic instant magic instant 奧術"
+    },
+    "sounds/ranged-magic-missile-complete-001-05ft-03.ogg": {
+      "name": "遠程飛彈完整・05ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic missile complete 05ft magic missile 魔法飛彈"
+    },
+    "sounds/ranged-magic-missile-complete-001-15ft-03.ogg": {
+      "name": "遠程飛彈完整・15ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic missile complete 15ft magic missile 魔法飛彈"
+    },
+    "sounds/ranged-magic-missile-complete-001-30ft-03.ogg": {
+      "name": "遠程飛彈完整・30ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic missile complete 30ft magic missile 魔法飛彈"
+    },
+    "sounds/ranged-magic-missile-complete-001-60ft-03.ogg": {
+      "name": "遠程飛彈完整・60ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic missile complete 60ft magic missile 魔法飛彈"
+    },
+    "sounds/ranged-magic-missile-complete-001-90ft-03.ogg": {
+      "name": "遠程飛彈完整・90ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic missile complete 90ft magic missile 魔法飛彈"
+    },
+    "sounds/ranged-magic-missile-only-001-05ft-03.ogg": {
+      "name": "遠程飛彈飛行・05ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic missile only 05ft magic missile 魔法飛彈"
+    },
+    "sounds/ranged-magic-missile-only-001-15ft-03.ogg": {
+      "name": "遠程飛彈飛行・15ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic missile only 15ft magic missile 魔法飛彈"
+    },
+    "sounds/ranged-magic-missile-only-001-30ft-03.ogg": {
+      "name": "遠程飛彈飛行・30ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic missile only 30ft magic missile 魔法飛彈"
+    },
+    "sounds/ranged-magic-missile-only-001-60ft-03.ogg": {
+      "name": "遠程飛彈飛行・60ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic missile only 60ft magic missile 魔法飛彈"
+    },
+    "sounds/ranged-magic-missile-only-001-90ft-03.ogg": {
+      "name": "遠程飛彈飛行・90ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic missile only 90ft magic missile 魔法飛彈"
+    },
+    "sounds/ranged-magic-projectile-001-05ft-03.ogg": {
+      "name": "魔法投射物・05ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic projectile 05ft magic projectile 投射"
+    },
+    "sounds/ranged-magic-projectile-001-15ft-03.ogg": {
+      "name": "魔法投射物・15ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic projectile 15ft magic projectile 投射"
+    },
+    "sounds/ranged-magic-projectile-001-30ft-03.ogg": {
+      "name": "魔法投射物・30ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic projectile 30ft magic projectile 投射"
+    },
+    "sounds/ranged-magic-projectile-001-60ft-03.ogg": {
+      "name": "魔法投射物・60ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic projectile 60ft magic projectile 投射"
+    },
+    "sounds/ranged-magic-projectile-001-90ft-03.ogg": {
+      "name": "魔法投射物・90ft",
+      "category": "元素與攻擊法術",
+      "tags": "ranged magic projectile 90ft magic projectile 投射"
+    },
+    "sounds/rasping-whispers-001.ogg": {
+      "name": "沙啞詭異低語",
+      "category": "咒語詠唱",
+      "tags": "rasping whispers whisper eerie 低語 詭異"
+    },
+    "sounds/ray-of-frost-003.ogg": {
+      "name": "冷凍射線",
+      "category": "元素與攻擊法術",
+      "tags": "ray of frost ray frost cold 冷凍 寒冰"
+    },
+    "sounds/releaselight.mp3": {
+      "name": "釋放聖光",
+      "category": "施法與法陣",
+      "tags": "releaselight light radiant 聖光"
+    },
+    "sounds/reload.mp3": {
+      "name": "武器裝填上膛",
+      "category": "弓箭與槍械",
+      "tags": "reload reload gun 裝填 上膛"
+    },
+    "sounds/rend-slash-cold-001.ogg": {
+      "name": "撕裂斬・寒冰",
+      "category": "近戰與打擊",
+      "tags": "rend slash cold slash cold 冰斬"
+    },
+    "sounds/rend-slash-fire-001.ogg": {
+      "name": "撕裂斬・烈焰",
+      "category": "近戰與打擊",
+      "tags": "rend slash fire slash fire 炎斬"
+    },
+    "sounds/revolver-prepare-001-01.ogg": {
+      "name": "左輪拔槍上膛 01",
+      "category": "弓箭與槍械",
+      "tags": "revolver prepare revolver gun 左輪 上膛"
+    },
+    "sounds/revolver-prepare-001-02.ogg": {
+      "name": "左輪拔槍上膛 02",
+      "category": "弓箭與槍械",
+      "tags": "revolver prepare revolver gun 左輪 上膛"
+    },
+    "sounds/revolver-prepare-001-03.ogg": {
+      "name": "左輪拔槍上膛 03",
+      "category": "弓箭與槍械",
+      "tags": "revolver prepare revolver gun 左輪 上膛"
+    },
+    "sounds/revolver-prepare-001-04.ogg": {
+      "name": "左輪拔槍上膛 04",
+      "category": "弓箭與槍械",
+      "tags": "revolver prepare revolver gun 左輪 上膛"
+    },
+    "sounds/revolver-prepare-001-05.ogg": {
+      "name": "左輪拔槍上膛 05",
+      "category": "弓箭與槍械",
+      "tags": "revolver prepare 05 revolver gun 左輪 上膛"
+    },
+    "sounds/revolver-single-fire-001-01.ogg": {
+      "name": "左輪單發開槍 01",
+      "category": "弓箭與槍械",
+      "tags": "revolver single fire revolver gun 左輪 開槍"
+    },
+    "sounds/revolver-single-fire-001-02.ogg": {
+      "name": "左輪單發開槍 02",
+      "category": "弓箭與槍械",
+      "tags": "revolver single fire revolver gun 左輪 開槍"
+    },
+    "sounds/revolver-single-fire-001-03.ogg": {
+      "name": "左輪單發開槍 03",
+      "category": "弓箭與槍械",
+      "tags": "revolver single fire revolver gun 左輪 開槍"
+    },
+    "sounds/revolver-single-fire-001-04.ogg": {
+      "name": "左輪單發開槍 04",
+      "category": "弓箭與槍械",
+      "tags": "revolver single fire revolver gun 左輪 開槍"
+    },
+    "sounds/revolver-single-fire-001-05.ogg": {
+      "name": "左輪單發開槍 05",
+      "category": "弓箭與槍械",
+      "tags": "revolver single fire 05 revolver gun 左輪 開槍"
+    },
+    "sounds/river-1.mp3": {
+      "name": "河流奔流 01",
+      "category": "自然與環境",
+      "tags": "river 1 river water 河流"
+    },
+    "sounds/river-2.mp3": {
+      "name": "河流奔流 02",
+      "category": "自然與環境",
+      "tags": "river 2 river water 河流"
+    },
+    "sounds/river-3.mp3": {
+      "name": "河流奔流 03",
+      "category": "自然與環境",
+      "tags": "river 3 river water 河流"
+    },
+    "sounds/rock.mp3": {
+      "name": "落石滾動 01",
+      "category": "道具與場景",
+      "tags": "rock rock stone 石頭"
+    },
+    "sounds/rock1.mp3": {
+      "name": "落石滾動 02",
+      "category": "道具與場景",
+      "tags": "rock1 rock stone 石頭"
+    },
+    "sounds/rooster-1.mp3": {
+      "name": "公雞啼鳴",
+      "category": "怪物與野獸",
+      "tags": "rooster 1 rooster chicken 雞"
+    },
+    "sounds/sacred-flame-caster-01.ogg": {
+      "name": "聖火術・施法",
+      "category": "施法與法陣",
+      "tags": "sacred flame caster sacred flame 聖火"
+    },
+    "sounds/sacred-flame-target-01.ogg": {
+      "name": "聖火術・降臨",
+      "category": "施法與法陣",
+      "tags": "sacred flame target sacred flame 聖火"
+    },
+    "sounds/scorching-ray-001-05ft.ogg": {
+      "name": "灼熱射線・05ft",
+      "category": "元素與攻擊法術",
+      "tags": "scorching ray 05ft scorching ray fire 灼熱射線 火焰"
+    },
+    "sounds/scorching-ray-001-15ft.ogg": {
+      "name": "灼熱射線・15ft",
+      "category": "元素與攻擊法術",
+      "tags": "scorching ray 15ft scorching ray fire 灼熱射線 火焰"
+    },
+    "sounds/scorching-ray-001-30ft.ogg": {
+      "name": "灼熱射線・30ft",
+      "category": "元素與攻擊法術",
+      "tags": "scorching ray 30ft scorching ray fire 灼熱射線 火焰"
+    },
+    "sounds/scorching-ray-001-60ft.ogg": {
+      "name": "灼熱射線・60ft",
+      "category": "元素與攻擊法術",
+      "tags": "scorching ray 60ft scorching ray fire 灼熱射線 火焰"
+    },
+    "sounds/scorching-ray-001-90ft.ogg": {
+      "name": "灼熱射線・90ft",
+      "category": "元素與攻擊法術",
+      "tags": "scorching ray 90ft scorching ray fire 灼熱射線 火焰"
+    },
+    "sounds/seeking.mp3": {
+      "name": "魔力追蹤鎖定",
+      "category": "施法與法陣",
+      "tags": "seeking magic 魔法"
+    },
+    "sounds/shatter.mp3": {
+      "name": "粉碎音波震碎",
+      "category": "元素與攻擊法術",
+      "tags": "shatter shatter 粉碎 碎裂"
+    },
+    "sounds/shield-hit-1.mp3": {
+      "name": "盾牌格擋受擊 01",
+      "category": "近戰與打擊",
+      "tags": "shield hit 1 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-hit-10.mp3": {
+      "name": "盾牌格擋受擊 10",
+      "category": "近戰與打擊",
+      "tags": "shield hit 10 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-hit-11.mp3": {
+      "name": "盾牌格擋受擊 11",
+      "category": "近戰與打擊",
+      "tags": "shield hit 11 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-hit-12.mp3": {
+      "name": "盾牌格擋受擊 12",
+      "category": "近戰與打擊",
+      "tags": "shield hit 12 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-hit-3.mp3": {
+      "name": "盾牌格擋受擊 03",
+      "category": "近戰與打擊",
+      "tags": "shield hit 3 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-hit-4.mp3": {
+      "name": "盾牌格擋受擊 04",
+      "category": "近戰與打擊",
+      "tags": "shield hit 4 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-hit-5.mp3": {
+      "name": "盾牌格擋受擊 05",
+      "category": "近戰與打擊",
+      "tags": "shield hit 5 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-hit-6.mp3": {
+      "name": "盾牌格擋受擊 06",
+      "category": "近戰與打擊",
+      "tags": "shield hit 6 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-hit-7.mp3": {
+      "name": "盾牌格擋受擊 07",
+      "category": "近戰與打擊",
+      "tags": "shield hit 7 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-hit-8.mp3": {
+      "name": "盾牌格擋受擊 08",
+      "category": "近戰與打擊",
+      "tags": "shield hit 8 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-hit-9.mp3": {
+      "name": "盾牌格擋受擊 09",
+      "category": "近戰與打擊",
+      "tags": "shield hit 9 shield block hit 盾牌 格擋"
+    },
+    "sounds/shield-spell-v1-intro-03.ogg": {
+      "name": "護盾術・展開",
+      "category": "施法與法陣",
+      "tags": "shield spell intro shield spell 護盾"
+    },
+    "sounds/shield-spell-v1-outro-03.ogg": {
+      "name": "護盾術・消散",
+      "category": "施法與法陣",
+      "tags": "shield spell outro shield spell 護盾 結束"
+    },
+    "sounds/shield.mp3": {
+      "name": "舉盾格擋",
+      "category": "近戰與打擊",
+      "tags": "shield shield 盾牌"
+    },
+    "sounds/shocking-grasp-001.ogg": {
+      "name": "電爪觸擊 01",
+      "category": "元素與攻擊法術",
+      "tags": "shocking grasp shocking grasp lightning 電爪 閃電"
+    },
+    "sounds/shocking-grasp-002.ogg": {
+      "name": "電爪觸擊 02",
+      "category": "元素與攻擊法術",
+      "tags": "shocking grasp shocking grasp lightning 電爪 閃電"
+    },
+    "sounds/shocking-grasp-003.ogg": {
+      "name": "電爪觸擊 03",
+      "category": "元素與攻擊法術",
+      "tags": "shocking grasp shocking grasp lightning 電爪 閃電"
+    },
+    "sounds/shocking-grasp-004.ogg": {
+      "name": "電爪觸擊 04",
+      "category": "元素與攻擊法術",
+      "tags": "shocking grasp shocking grasp lightning 電爪 閃電"
+    },
+    "sounds/shocking-grasp-005.ogg": {
+      "name": "電爪觸擊 05",
+      "category": "元素與攻擊法術",
+      "tags": "shocking grasp 005 shocking grasp lightning 電爪 閃電"
+    },
+    "sounds/shot2.mp3": {
+      "name": "火槍擊發 02",
+      "category": "弓箭與槍械",
+      "tags": "shot2 gun shot 槍 射擊"
+    },
+    "sounds/shot3.mp3": {
+      "name": "火槍擊發 03",
+      "category": "弓箭與槍械",
+      "tags": "shot3 gun shot 槍 射擊"
+    },
+    "sounds/slashkut.mp3": {
+      "name": "利刃切開",
+      "category": "近戰與打擊",
+      "tags": "slashkut melee hit 近戰"
+    },
+    "sounds/sleep-v1-001.ogg": {
+      "name": "催眠術",
+      "category": "施法與法陣",
+      "tags": "sleep sleep 催眠"
+    },
+    "sounds/slice1.mp3": {
+      "name": "快斬 01",
+      "category": "近戰與打擊",
+      "tags": "slice1 melee hit 近戰"
+    },
+    "sounds/slice2.mp3": {
+      "name": "快斬 02",
+      "category": "近戰與打擊",
+      "tags": "slice2 melee hit 近戰"
+    },
+    "sounds/sliceinflsh.mp3": {
+      "name": "利刃入肉",
+      "category": "近戰與打擊",
+      "tags": "sliceinflsh melee hit 近戰"
+    },
+    "sounds/smalldagger.mp3": {
+      "name": "小刀快刺",
+      "category": "近戰與打擊",
+      "tags": "smalldagger dagger knife 匕首"
+    },
+    "sounds/smash.mp3": {
+      "name": "猛力砸擊 01",
+      "category": "近戰與打擊",
+      "tags": "smash melee hit 近戰"
+    },
+    "sounds/smashin.mp3": {
+      "name": "猛力砸入 02",
+      "category": "近戰與打擊",
+      "tags": "smashin melee hit 近戰"
+    },
+    "sounds/smashto.mp3": {
+      "name": "重錘粉碎 03",
+      "category": "近戰與打擊",
+      "tags": "smashto melee hit 近戰"
+    },
+    "sounds/snoring-humanoid-001.ogg": {
+      "name": "打呼熟睡聲",
+      "category": "人物與動作",
+      "tags": "snoring humanoid snore sleep 打呼"
+    },
+    "sounds/spear-001-00.ogg": {
+      "name": "長槍突刺 01",
+      "category": "近戰與打擊",
+      "tags": "spear spear thrust 長槍 突刺"
+    },
+    "sounds/spear-001-01.ogg": {
+      "name": "長槍突刺 02",
+      "category": "近戰與打擊",
+      "tags": "spear spear thrust 長槍 突刺"
+    },
+    "sounds/spear-001-02.ogg": {
+      "name": "長槍突刺 03",
+      "category": "近戰與打擊",
+      "tags": "spear spear thrust 長槍 突刺"
+    },
+    "sounds/spear-001-03.ogg": {
+      "name": "長槍突刺 04",
+      "category": "近戰與打擊",
+      "tags": "spear spear thrust 長槍 突刺"
+    },
+    "sounds/spear-001-04.ogg": {
+      "name": "長槍突刺 05",
+      "category": "近戰與打擊",
+      "tags": "spear spear thrust 長槍 突刺"
+    },
+    "sounds/spear-001-05.ogg": {
+      "name": "長槍突刺 06",
+      "category": "近戰與打擊",
+      "tags": "spear 05 spear thrust 長槍 突刺"
+    },
+    "sounds/spell-impact-1.mp3": {
+      "name": "法術命中爆響 01",
+      "category": "元素與攻擊法術",
+      "tags": "spell impact 1 spell impact 命中 法術"
+    },
+    "sounds/spell-impact-2.mp3": {
+      "name": "法術命中爆響 02",
+      "category": "元素與攻擊法術",
+      "tags": "spell impact 2 spell impact 命中 法術"
+    },
+    "sounds/spell-impact-3.mp3": {
+      "name": "法術命中爆響 03",
+      "category": "元素與攻擊法術",
+      "tags": "spell impact 3 spell impact 命中 法術"
+    },
+    "sounds/spell-impact-4.mp3": {
+      "name": "法術命中爆響 04",
+      "category": "元素與攻擊法術",
+      "tags": "spell impact 4 spell impact 命中 法術"
+    },
+    "sounds/spell-impact-5.mp3": {
+      "name": "法術命中爆響 05",
+      "category": "元素與攻擊法術",
+      "tags": "spell impact 5 spell impact 命中 法術"
+    },
+    "sounds/spell-impact-6.mp3": {
+      "name": "法術命中爆響 06",
+      "category": "元素與攻擊法術",
+      "tags": "spell impact 6 spell impact 命中 法術"
+    },
+    "sounds/spell-impact-lightning-1.mp3": {
+      "name": "雷電法術命中 01",
+      "category": "元素與攻擊法術",
+      "tags": "spell impact lightning 1 spell impact lightning 雷電 命中"
+    },
+    "sounds/spell-impact-lightning-2.mp3": {
+      "name": "雷電法術命中 02",
+      "category": "元素與攻擊法術",
+      "tags": "spell impact lightning 2 spell impact lightning 雷電 命中"
+    },
+    "sounds/spell-impact-lightning-3.mp3": {
+      "name": "雷電法術命中 03",
+      "category": "元素與攻擊法術",
+      "tags": "spell impact lightning 3 spell impact lightning 雷電 命中"
+    },
+    "sounds/spell-impact-lightning-4.mp3": {
+      "name": "雷電法術命中 04",
+      "category": "元素與攻擊法術",
+      "tags": "spell impact lightning 4 spell impact lightning 雷電 命中"
+    },
+    "sounds/spell-whoosh-1.mp3": {
+      "name": "法術破風呼嘯 01",
+      "category": "元素與攻擊法術",
+      "tags": "spell whoosh 1 spell whoosh 破風"
+    },
+    "sounds/spell-whoosh-2.mp3": {
+      "name": "法術破風呼嘯 02",
+      "category": "元素與攻擊法術",
+      "tags": "spell whoosh 2 spell whoosh 破風"
+    },
+    "sounds/spell-whoosh-3.mp3": {
+      "name": "法術破風呼嘯 03",
+      "category": "元素與攻擊法術",
+      "tags": "spell whoosh 3 spell whoosh 破風"
+    },
+    "sounds/spell-whoosh-4.mp3": {
+      "name": "法術破風呼嘯 04",
+      "category": "元素與攻擊法術",
+      "tags": "spell whoosh 4 spell whoosh 破風"
+    },
+    "sounds/spiderattack.mp3": {
+      "name": "巨蛛撲咬",
+      "category": "怪物與野獸",
+      "tags": "spiderattack spider 蜘蛛"
+    },
+    "sounds/squeaky-door-open-1.mp3": {
+      "name": "嘎吱開門 01",
+      "category": "道具與場景",
+      "tags": "squeaky door open 1 squeaky door 開門 嘎吱"
+    },
+    "sounds/squeaky-door-open-2.mp3": {
+      "name": "嘎吱開門 02",
+      "category": "道具與場景",
+      "tags": "squeaky door open 2 squeaky door 開門 嘎吱"
+    },
+    "sounds/squeaky-door-open-3.mp3": {
+      "name": "嘎吱開門 03",
+      "category": "道具與場景",
+      "tags": "squeaky door open 3 squeaky door 開門 嘎吱"
+    },
+    "sounds/squeaky-door-open-slow-1.mp3": {
+      "name": "嘎吱緩慢開門 01",
+      "category": "道具與場景",
+      "tags": "squeaky door open slow 1 squeaky door 開門 嘎吱"
+    },
+    "sounds/stream-1.mp3": {
+      "name": "溪流潺潺 01",
+      "category": "自然與環境",
+      "tags": "stream 1 stream water 溪流"
+    },
+    "sounds/stream-2.mp3": {
+      "name": "溪流潺潺 02",
+      "category": "自然與環境",
+      "tags": "stream 2 stream water 溪流"
+    },
+    "sounds/stream-3.mp3": {
+      "name": "溪流潺潺 03",
+      "category": "自然與環境",
+      "tags": "stream 3 stream water 溪流"
+    },
+    "sounds/swing.mp3": {
+      "name": "武器揮舞",
+      "category": "近戰與打擊",
+      "tags": "swing melee hit 近戰"
+    },
+    "sounds/sword-001-00.ogg": {
+      "name": "長劍斬擊 01",
+      "category": "近戰與打擊",
+      "tags": "sword sword slash 長劍 斬"
+    },
+    "sounds/sword-001-01.ogg": {
+      "name": "長劍斬擊 02",
+      "category": "近戰與打擊",
+      "tags": "sword sword slash 長劍 斬"
+    },
+    "sounds/sword-001-02.ogg": {
+      "name": "長劍斬擊 03",
+      "category": "近戰與打擊",
+      "tags": "sword sword slash 長劍 斬"
+    },
+    "sounds/sword-001-03.ogg": {
+      "name": "長劍斬擊 04",
+      "category": "近戰與打擊",
+      "tags": "sword sword slash 長劍 斬"
+    },
+    "sounds/sword-001-04.ogg": {
+      "name": "長劍斬擊 05",
+      "category": "近戰與打擊",
+      "tags": "sword sword slash 長劍 斬"
+    },
+    "sounds/sword-001-05.ogg": {
+      "name": "長劍斬擊 06",
+      "category": "近戰與打擊",
+      "tags": "sword 05 sword slash 長劍 斬"
+    },
+    "sounds/swordfight-1.mp3": {
+      "name": "刀劍交鋒 02",
+      "category": "近戰與打擊",
+      "tags": "swordfight 1 sword fight clash 交鋒 拼劍"
+    },
+    "sounds/swordfight-2.mp3": {
+      "name": "刀劍交鋒 03",
+      "category": "近戰與打擊",
+      "tags": "swordfight 2 sword fight clash 交鋒 拼劍"
+    },
+    "sounds/swordfight-3.mp3": {
+      "name": "刀劍交鋒 04",
+      "category": "近戰與打擊",
+      "tags": "swordfight 3 sword fight clash 交鋒 拼劍"
+    },
+    "sounds/swordfight-yells-1.mp3": {
+      "name": "白刃戰吶喊交鋒",
+      "category": "近戰與打擊",
+      "tags": "swordfight yells 1 sword fight yell 交鋒 吶喊"
+    },
+    "sounds/swordfight.mp3": {
+      "name": "刀劍交鋒 01",
+      "category": "近戰與打擊",
+      "tags": "swordfight sword fight clash 交鋒 拼劍"
+    },
+    "sounds/swordout.mp3": {
+      "name": "拔劍出鞘 01",
+      "category": "近戰與打擊",
+      "tags": "swordout sword draw 拔劍"
+    },
+    "sounds/swordslash1.mp3": {
+      "name": "利劍橫斬 01",
+      "category": "近戰與打擊",
+      "tags": "swordslash1 sword slash 劍斬"
+    },
+    "sounds/swordslash2.mp3": {
+      "name": "利劍橫斬 02",
+      "category": "近戰與打擊",
+      "tags": "swordslash2 sword slash 劍斬"
+    },
+    "sounds/swordslash3.mp3": {
+      "name": "利劍橫斬 03",
+      "category": "近戰與打擊",
+      "tags": "swordslash3 sword slash 劍斬"
+    },
+    "sounds/swordslash4.mp3": {
+      "name": "利劍橫斬 04",
+      "category": "近戰與打擊",
+      "tags": "swordslash4 sword slash 劍斬"
+    },
+    "sounds/swordslash5.mp3": {
+      "name": "利劍橫斬 05",
+      "category": "近戰與打擊",
+      "tags": "swordslash5 sword slash 劍斬"
+    },
+    "sounds/swordslash6.mp3": {
+      "name": "利劍橫斬 06",
+      "category": "近戰與打擊",
+      "tags": "swordslash6 sword slash 劍斬"
+    },
+    "sounds/swordsmashin.mp3": {
+      "name": "重劍劈入",
+      "category": "近戰與打擊",
+      "tags": "swordsmashin sword smash 重劍"
+    },
+    "sounds/throw-hit-1.mp3": {
+      "name": "投擲物命中",
+      "category": "近戰與打擊",
+      "tags": "throw hit 1 melee hit 近戰"
+    },
+    "sounds/thunder-1.mp3": {
+      "name": "轟雷巨響 01",
+      "category": "元素與攻擊法術",
+      "tags": "thunder 1 thunder 雷鳴 雷聲"
+    },
+    "sounds/thunder-2.mp3": {
+      "name": "轟雷巨響 02",
+      "category": "元素與攻擊法術",
+      "tags": "thunder 2 thunder 雷鳴 雷聲"
+    },
+    "sounds/thunder-3.mp3": {
+      "name": "轟雷巨響 03",
+      "category": "元素與攻擊法術",
+      "tags": "thunder 3 thunder 雷鳴 雷聲"
+    },
+    "sounds/thunder-4.mp3": {
+      "name": "轟雷巨響 04",
+      "category": "元素與攻擊法術",
+      "tags": "thunder 4 thunder 雷鳴 雷聲"
+    },
+    "sounds/thunder-5.mp3": {
+      "name": "轟雷巨響 05",
+      "category": "元素與攻擊法術",
+      "tags": "thunder 5 thunder 雷鳴 雷聲"
+    },
+    "sounds/thunder-6.mp3": {
+      "name": "轟雷巨響 06",
+      "category": "元素與攻擊法術",
+      "tags": "thunder 6 thunder 雷鳴 雷聲"
+    },
+    "sounds/thunder-7.mp3": {
+      "name": "轟雷巨響 07",
+      "category": "元素與攻擊法術",
+      "tags": "thunder 7 thunder 雷鳴 雷聲"
+    },
+    "sounds/thunderclap-001.ogg": {
+      "name": "雷鳴掌",
+      "category": "元素與攻擊法術",
+      "tags": "thunderclap thunderclap 雷鳴"
+    },
+    "sounds/toll-the-dead-001.ogg": {
+      "name": "亡者喪鐘 01",
+      "category": "元素與攻擊法術",
+      "tags": "toll the dead toll dead necrotic 喪鐘 死靈"
+    },
+    "sounds/toll-the-dead-002.ogg": {
+      "name": "亡者喪鐘 02",
+      "category": "元素與攻擊法術",
+      "tags": "toll the dead toll dead necrotic 喪鐘 死靈"
+    },
+    "sounds/tree-falling-1.mp3": {
+      "name": "巨樹倒塌 01",
+      "category": "自然與環境",
+      "tags": "tree falling 1 tree falling 倒樹 森林"
+    },
+    "sounds/tree-falling-2.mp3": {
+      "name": "巨樹倒塌 02",
+      "category": "自然與環境",
+      "tags": "tree falling 2 tree falling 倒樹 森林"
+    },
+    "sounds/water-drips-1.mp3": {
+      "name": "清脆水滴聲",
+      "category": "自然與環境",
+      "tags": "water drips 1 water drip 水滴"
+    },
+    "sounds/water-drips-echo-1.mp3": {
+      "name": "洞穴回音水滴 01",
+      "category": "自然與環境",
+      "tags": "water drips echo 1 water drip cave 洞穴 水滴"
+    },
+    "sounds/water-drips-echo-2.mp3": {
+      "name": "洞穴回音水滴 02",
+      "category": "自然與環境",
+      "tags": "water drips echo 2 water drip cave 洞穴 水滴"
+    },
+    "sounds/water-drips-echo-3.mp3": {
+      "name": "洞穴回音水滴 03",
+      "category": "自然與環境",
+      "tags": "water drips echo 3 water drip cave 洞穴 水滴"
+    },
+    "sounds/water-splash-1.mp3": {
+      "name": "水花飛濺 01",
+      "category": "自然與環境",
+      "tags": "water splash 1 water splash 落水 水花"
+    },
+    "sounds/water-splash-2.mp3": {
+      "name": "水花飛濺 02",
+      "category": "自然與環境",
+      "tags": "water splash 2 water splash 落水 水花"
+    },
+    "sounds/water-splash-3.mp3": {
+      "name": "水花飛濺 03",
+      "category": "自然與環境",
+      "tags": "water splash 3 water splash 落水 水花"
+    },
+    "sounds/water-splash-4.mp3": {
+      "name": "水花飛濺 04",
+      "category": "自然與環境",
+      "tags": "water splash 4 water splash 落水 水花"
+    },
+    "sounds/water1.mp3": {
+      "name": "水流聲",
+      "category": "自然與環境",
+      "tags": "water1 water 水流"
+    },
+    "sounds/waterfall-1.mp3": {
+      "name": "瀑布轟鳴 01",
+      "category": "自然與環境",
+      "tags": "waterfall 1 waterfall water 瀑布"
+    },
+    "sounds/waterfall-2.mp3": {
+      "name": "瀑布轟鳴 02",
+      "category": "自然與環境",
+      "tags": "waterfall 2 waterfall water 瀑布"
+    },
+    "sounds/wind-1.mp3": {
+      "name": "狂風呼嘯 02",
+      "category": "自然與環境",
+      "tags": "wind 1 wind 風"
+    },
+    "sounds/wind-2.mp3": {
+      "name": "狂風呼嘯 03",
+      "category": "自然與環境",
+      "tags": "wind 2 wind 風"
+    },
+    "sounds/wind.mp3": {
+      "name": "狂風呼嘯 01",
+      "category": "自然與環境",
+      "tags": "wind wind 風"
+    },
+    "sounds/wolf-growl-1.mp3": {
+      "name": "野狼低咆 01",
+      "category": "怪物與野獸",
+      "tags": "wolf growl 1 wolf 狼"
+    },
+    "sounds/wolf-howl-1.mp3": {
+      "name": "野狼長嚎 01",
+      "category": "怪物與野獸",
+      "tags": "wolf howl 1 wolf howl 狼嚎"
+    },
+    "sounds/wolf-howl-2.mp3": {
+      "name": "野狼長嚎 02",
+      "category": "怪物與野獸",
+      "tags": "wolf howl 2 wolf howl 狼嚎"
+    },
+    "sounds/wooden-close-clean-01.ogg": {
+      "name": "木門關上",
+      "category": "道具與場景",
+      "tags": "wooden close clean wood door close 木門"
+    },
+    "sounds/wooden-lock-clean-01.ogg": {
+      "name": "木門上鎖",
+      "category": "道具與場景",
+      "tags": "wooden lock clean wood door lock 上鎖"
+    },
+    "sounds/wooden-open-clean-01.ogg": {
+      "name": "木門開啟",
+      "category": "道具與場景",
+      "tags": "wooden open clean wood door open 開門"
+    },
+    "sounds/wooden-test-clean-01.ogg": {
+      "name": "木門推試卡住",
+      "category": "道具與場景",
+      "tags": "wooden test clean wood door locked 上鎖"
+    },
+    "sounds/wooden-unlock-clean-01.ogg": {
+      "name": "木門解鎖",
+      "category": "道具與場景",
+      "tags": "wooden unlock clean wood door unlock 開鎖"
+    },
+    "sounds/word.mp3": {
+      "name": "真言敕令",
+      "category": "咒語詠唱",
+      "tags": "word word power 真言 咒語"
+    },
+    "sounds/zombie-1.mp3": {
+      "name": "殭屍嘶叫 01",
+      "category": "怪物與野獸",
+      "tags": "zombie 1 zombie undead 殭屍 不死"
+    },
+    "sounds/zombie-2.mp3": {
+      "name": "殭屍嘶叫 02",
+      "category": "怪物與野獸",
+      "tags": "zombie 2 zombie undead 殭屍 不死"
+    },
+    "sounds/zombie-3.mp3": {
+      "name": "殭屍嘶叫 03",
+      "category": "怪物與野獸",
+      "tags": "zombie 3 zombie undead 殭屍 不死"
+    },
+    "sounds/zombie-4.mp3": {
+      "name": "殭屍嘶叫 04",
+      "category": "怪物與野獸",
+      "tags": "zombie 4 zombie undead 殭屍 不死"
+    },
+    "sounds/zombie-5.mp3": {
+      "name": "殭屍嘶叫 05",
+      "category": "怪物與野獸",
+      "tags": "zombie 5 zombie undead 殭屍 不死"
+    },
+    "sounds/zombie-6.mp3": {
+      "name": "殭屍嘶叫 06",
+      "category": "怪物與野獸",
+      "tags": "zombie 6 zombie undead 殭屍 不死"
+    },
+    "sounds/zombie-7.mp3": {
+      "name": "殭屍嘶叫 07",
+      "category": "怪物與野獸",
+      "tags": "zombie 7 zombie undead 殭屍 不死"
+    }
+  }
+}
